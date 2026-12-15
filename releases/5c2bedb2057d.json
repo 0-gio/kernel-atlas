@@ -1,0 +1,56 @@
+{
+  "vendor": "NETGEAR",
+  "url": "https://github.com/dan82840/Netgear-RBR40/tree/1d059529bcdc6dda08c147bbb01d253c24e9268c",
+  "download": "https://codeload.github.com/dan82840/Netgear-RBR40/tar.gz/1d059529bcdc6dda08c147bbb01d253c24e9268c",
+  "version": "1d059529bcdc6dda08c147bbb01d253c24e9268c",
+  "bytes": "374272130",
+  "models": [
+    "Orbi RBR40"
+  ],
+  "chips": [
+    "IPQ4019"
+  ],
+  "model": "Orbi RBR40",
+  "sha256": "86f5b61cc74ceb3c63761016d94afb7c6fdc63ed2c5963a1641274584bee0b73",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "Netgear-RBR40-1d059529bcdc6dda08c147bbb01d253c24e9268c/git_home/busybox.git",
+      "tree": "dbe44171f39a81b2cfd965d2c3f2ded000e5b48d",
+      "version": "1.24.1",
+      "commit": "8384565863dcffcd9452031ee8076765509ff084"
+    },
+    {
+      "project": "iproute2",
+      "path": "Netgear-RBR40-1d059529bcdc6dda08c147bbb01d253c24e9268c/dl/iproute2-3.3.0.tar.bz2!iproute2-3.3.0",
+      "tree": "9ab8e8cc2533e6bbdf256541509f74439976f450",
+      "commit": "f36e94f509792445e61e705ffff960afef4ca44a"
+    },
+    {
+      "project": "linux",
+      "path": "Netgear-RBR40-1d059529bcdc6dda08c147bbb01d253c24e9268c/git_home/linux.git",
+      "tree": "7fabf32323671a4574f89e9358caa4842add1395",
+      "version": "3.14.43",
+      "profile": "arm/qcom_defconfig",
+      "commit": "1ac91791c7906777bf8d84fee0ec4745766d44c6"
+    },
+    {
+      "project": "u-boot",
+      "path": "Netgear-RBR40-1d059529bcdc6dda08c147bbb01d253c24e9268c/dl/u-boot-2013.07-rc1.tar.bz2!u-boot-2013.07-rc1",
+      "tree": "89605476f780ed6c915217af7232b4208835280a",
+      "version": "2013.07",
+      "profile": "qemu_mips_config",
+      "commit": "1c0daa27181d639232fcc2d5e3d893cc68d5f0dd"
+    },
+    {
+      "project": "u-boot",
+      "path": "Netgear-RBR40-1d059529bcdc6dda08c147bbb01d253c24e9268c/git_home/u-boot.git",
+      "tree": "6b3a05e2f2d4ad7f79c4d689ebe0f624dba93997",
+      "version": "2012.07",
+      "profile": "ipq40xx_cdp_config",
+      "commit": "db07175ed0e15d70457fd8a6197dcd391c7ff7f1"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "55f98c9a21e13bc3c666618b3054eb472eee518f"
+}

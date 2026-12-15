@@ -1,0 +1,28 @@
+{
+  "vendor": "TP-Link",
+  "url": "https://static.tp-link.com/upload/gpl-code/2022/202212/20221227/X73-DSL_GPL.tar.gz",
+  "download": "https://static.tp-link.com/upload/gpl-code/2022/202212/20221227/X73-DSL_GPL.tar.gz",
+  "version": "X73-DSL_GPL.tar.gz",
+  "bytes": "255497121",
+  "models": [
+    "Deco X73-DSL"
+  ],
+  "chips": [
+    "IPQ5018"
+  ],
+  "model": "Deco X73-DSL",
+  "sha256": "3d8b0712680cfb3ba35846e4f2e7b8d77f2b747bb412b0e1c72be8a07b7b9fb1",
+  "components": [
+    {
+      "project": "linux",
+      "path": "X73-DSL_GPL/qca/src/linux-4.4",
+      "tree": "20eace12cf005ea596058bfaae596b82c1081a05",
+      "version": "4.4.60",
+      "profile": "shipped",
+      "commit": "0d0ab1a79defe5cb7bf96d09ce57990b1bcb5199"
+    }
+  ],
+  "configs": {},
+  "issue": "Incomplete X73-DSL publication. All bytes after offset 24408064 are zero. Only complete entries before the damaged tar header were recovered.",
+  "atlas_revision": "55f98c9a21e13bc3c666618b3054eb472eee518f"
+}

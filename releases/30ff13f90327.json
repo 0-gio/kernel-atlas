@@ -1,0 +1,63 @@
+{
+  "vendor": "Buffalo",
+  "url": "https://dl.buffalo.jp/php/los.php?to=gpl/wireless/gpl_wtr-series_v2.92.tar.xz",
+  "download": "https://dl.buffalo.jp/php/los.php?to=gpl/wireless/gpl_wtr-series_v2.92.tar.xz",
+  "version": "gpl_wtr-series_v2.92.tar.xz",
+  "bytes": "183977936",
+  "models": [
+    "WTR-M2133HP"
+  ],
+  "chips": [
+    "IPQ4019"
+  ],
+  "model": "WTR-M2133HP",
+  "sha256": "d7eb31245f2bdec2d28781f9ca13b9eff084ffa53b5ed45420ae08f4491632c9",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "gpl_wtr-series_v2.92/apps/busybox-1.00.tar.bz2!busybox-1.00",
+      "tree": "3765a877a93c792964ae23a4fe9c1d27f976803d",
+      "commit": "4a1379b4bd3475c810b0655e1a3bf63d58ede896"
+    },
+    {
+      "project": "iproute2",
+      "path": "gpl_wtr-series_v2.92/apps/iproute2-2.6.15-060110.tar.gz!iproute2-2.6.15-060110",
+      "tree": "152c6d16779db211cc51f561db4782e0568f89d0",
+      "commit": "bbafc74c271ccb067e22dadf7860142875370db6"
+    },
+    {
+      "project": "linux",
+      "path": "gpl_wtr-series_v2.92/qca_networking2016spf4.0.tar.xz!qsdk/qca/src/linux-3.14",
+      "tree": "f96f2d257f1bfa95dbf7bc676066586fa6f6e61a",
+      "version": "3.14.77",
+      "profile": "arm/qcom_defconfig",
+      "commit": "98d61dce47159df9aa0f7fe3286d5da71c75a1d8"
+    },
+    {
+      "project": "u-boot",
+      "path": "gpl_wtr-series_v2.92/qca_networking2016spf4.0.tar.xz!qsdk/dl/u-boot-2014.10.tar.bz2!u-boot-2014.10",
+      "tree": "49b2bb6b2d5cdf409d5c457a0ab39c7bd3dc9dcf",
+      "version": "2014.10",
+      "profile": "qemu_mips_defconfig",
+      "commit": "64722243d044d88d5e0d7f02dec665df66f03860"
+    },
+    {
+      "project": "u-boot",
+      "path": "gpl_wtr-series_v2.92/qca_networking2016spf4.0.tar.xz!qsdk/qca/src/u-boot",
+      "tree": "90a63fb1a15a57ede00295116404243f814d2099",
+      "version": "2012.07",
+      "profile": "qemu_mips_config",
+      "commit": "45ea0d90a7deb46013823a233700e6463a706563"
+    },
+    {
+      "project": "u-boot",
+      "path": "gpl_wtr-series_v2.92/qca_networking2016spf4.0.tar.xz!qsdk/qca/src/uboot-1.0",
+      "tree": "1a0e9fe15f83f32695735b56b9a3c9e7cc8ce963",
+      "version": "2012.07",
+      "profile": "ipq40xx_cdp_config",
+      "commit": "878812c5fee902d1ce05db8ade8ae7ce703233d3"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "55f98c9a21e13bc3c666618b3054eb472eee518f"
+}

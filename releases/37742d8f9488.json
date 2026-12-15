@@ -1,0 +1,48 @@
+{
+  "vendor": "Linksys",
+  "url": "https://downloads.linksys.com/support/assets/gpl/WHW01_v1.1.13.215389.tgz",
+  "download": "https://downloads.linksys.com/support/assets/gpl/WHW01_v1.1.13.215389.tgz",
+  "version": "WHW01_v1.1.13.215389.tgz",
+  "bytes": "396310207",
+  "models": [
+    "Velop (WHW01)"
+  ],
+  "chips": [
+    "IPQ4018"
+  ],
+  "model": "Velop (WHW01)",
+  "sha256": "e2940e67e8d816dfb9b202ac45ac88eac2f449e51e77a93e0a242c74730f096d",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "publication/src/busybox/busybox-1.19.4.tar.bz2!busybox-1.19.4",
+      "tree": "11793447075d012f20bcd4bb1a8291d86f94520a",
+      "version": "1.19.4",
+      "commit": "2acc55916b3a4455064dbbca4ceec709b35008a1"
+    },
+    {
+      "project": "iproute2",
+      "path": "publication/src/iproute2/iproute2-3.11.0.tar.xz!iproute2-3.11.0",
+      "tree": "8db23011f3a244c75d97f75cc291b7fbd82ad0c1",
+      "commit": "0772f3cb339ce56370e52622477b0b6571655457"
+    },
+    {
+      "project": "linux",
+      "path": "publication/src/linux/linux-3.14.77.tar.xz!linux-3.14.77",
+      "tree": "a7b6d9cb276236c8851ffdf4be3dc6644b7aea4d",
+      "version": "3.14.77",
+      "profile": "arm/multi_v7_defconfig",
+      "commit": "2c3df1fa8d8820bf6fb31cb70bddce55ffea6b74"
+    },
+    {
+      "project": "u-boot",
+      "path": "publication/src/uboot-envtools/u-boot-2013.10.tar.bz2!u-boot-2013.10",
+      "tree": "ed2b3e6d1dee83e66b7d87db013630c70a24f873",
+      "version": "2013.10",
+      "profile": "qemu_mips_config",
+      "commit": "85b6dede98b68374120b7f52995009c8e3b13281"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "55f98c9a21e13bc3c666618b3054eb472eee518f"
+}

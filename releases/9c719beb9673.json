@@ -1,0 +1,35 @@
+{
+  "vendor": "TP-Link",
+  "url": "https://static.tp-link.com/upload/gpl-code/2023/202301/20230113/GPL_AX72v1.tar.gz",
+  "download": "https://static.tp-link.com/upload/gpl-code/2023/202301/20230113/GPL_AX72v1.tar.gz",
+  "version": "GPL_AX72v1.tar.gz",
+  "bytes": "359567696",
+  "models": [
+    "Archer AX72"
+  ],
+  "chips": [
+    "IPQ5018"
+  ],
+  "model": "Archer AX72",
+  "sha256": "3d40cb4057ff1314b06e0e68dd16d125291d7badfc681f8f043991a2cc7c8d3e",
+  "components": [
+    {
+      "project": "linux",
+      "path": "GPL_AX72v1/QCA51X/ilq-11-3_cs_qca/qca/src/linux-4.4",
+      "tree": "95c8669cf98c07600502fa40a3b8a1accf7fedce",
+      "version": "4.4.60",
+      "profile": "arm64/defconfig",
+      "commit": "4f867e1d1dfbc01e57804dcc1540809e4da3436c"
+    },
+    {
+      "project": "u-boot",
+      "path": "GPL_AX72v1/QCA51X/ilq-11-3_cs_qca/qca/src/u-boot-2016",
+      "tree": "6ef9062c4429cb74bf44563d4b9ac5e302a27095",
+      "version": "2016.01",
+      "profile": "ipq5018_defconfig",
+      "commit": "9dc49b826095f67b6b6b670a7f5a71d39e33ef04"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "55f98c9a21e13bc3c666618b3054eb472eee518f"
+}

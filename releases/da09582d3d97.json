@@ -1,0 +1,38 @@
+{
+  "vendor": "TP-Link",
+  "url": "https://static.tp-link.com/upload/gpl-code/2022/202209/20220908/er605v2_gpl.tar.gz",
+  "download": "https://static.tp-link.com/upload/gpl-code/2022/202209/20220908/er605v2_gpl.tar.gz",
+  "version": "er605v2_gpl.tar.gz",
+  "bytes": "210423198",
+  "models": [
+    "Omada ER605 v2"
+  ],
+  "chips": [
+    "MT7621AT"
+  ],
+  "model": "Omada ER605 v2",
+  "sha256": "97ea942141c673d0ac888c4e520e7814de582387962948df4d5999c8204d6691",
+  "components": [
+    {
+      "project": "linux",
+      "path": "linux-3.10.108",
+      "tree": "a56d0696476412f882a32ff2a0fbd8bc0666addf",
+      "version": "3.10.108",
+      "package": "40f0bdc5baf242a8f49d0d3b2714bf1bc8109569",
+      "package_path": "target/linux/{generic,ramips}",
+      "profile": "mt7621",
+      "config": "0d07b67ceff47e845c27de5ea65780417a0941d427a5c05710566479fa824dd3",
+      "overlay": "3.10.108",
+      "commit": "f7abdfa52885e25ac3e0ed60b90a64df8cb9a8ef",
+      "package_commit": "57c4af3a551d236397f13fc5afc6814c733d7e13"
+    }
+  ],
+  "configs": {
+    "mt7621/linux.config": "0d07b67ceff47e845c27de5ea65780417a0941d427a5c05710566479fa824dd3"
+  },
+  "base_url": "https://cdn.kernel.org/pub/linux/kernel/v3.x/linux-3.10.108.tar.xz",
+  "base_sha256": "3849ea8119517f605f9d53c57dd6c539af8d584c2f1d9031f4f56283af3409a5",
+  "overlay": true,
+  "issue": "The vendor patches assume a modified MediaTek base. Linux is the pristine base candidate. The packages branch preserves the vendor target files. CI checks patch application before compilation.",
+  "atlas_revision": "55f98c9a21e13bc3c666618b3054eb472eee518f"
+}

@@ -1,0 +1,56 @@
+{
+  "vendor": "NETGEAR",
+  "url": "https://github.com/changcs/netgear-rbr20-rbs20-open-source-code/tree/dfa9f63a1cfa23f30963c7ac679904a1d91efa9f",
+  "download": "https://codeload.github.com/changcs/netgear-rbr20-rbs20-open-source-code/tar.gz/dfa9f63a1cfa23f30963c7ac679904a1d91efa9f",
+  "version": "dfa9f63a1cfa23f30963c7ac679904a1d91efa9f",
+  "bytes": "566991113",
+  "models": [
+    "Orbi RBR20"
+  ],
+  "chips": [
+    "IPQ4019"
+  ],
+  "model": "Orbi RBR20",
+  "sha256": "c12952fec1f801f70be98a9843cfb7428ae30555de6f7e26444e0d90afd3965c",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "netgear-rbr20-rbs20-open-source-code-dfa9f63a1cfa23f30963c7ac679904a1d91efa9f/git_home/busybox.git",
+      "tree": "e725111ff40e1a871e1fc62d31de3f4dd518d3f8",
+      "version": "1.24.1",
+      "commit": "0ff2bda11cc7b9c9d3eb0f274d783d6244115e63"
+    },
+    {
+      "project": "iproute2",
+      "path": "netgear-rbr20-rbs20-open-source-code-dfa9f63a1cfa23f30963c7ac679904a1d91efa9f/dl/iproute2-4.0.0.tar.xz!iproute2-4.0.0",
+      "tree": "562542c41257cd84972b44be075618c2a0a4debe",
+      "commit": "52a88fb6f320b708901a3df871ae50bf28d2f6ce"
+    },
+    {
+      "project": "linux",
+      "path": "netgear-rbr20-rbs20-open-source-code-dfa9f63a1cfa23f30963c7ac679904a1d91efa9f/dl/linux-3.14.77.tar.xz!linux-3.14.77",
+      "tree": "a7b6d9cb276236c8851ffdf4be3dc6644b7aea4d",
+      "version": "3.14.77",
+      "profile": "arm/multi_v7_defconfig",
+      "commit": "487f7e3d1c4e056ea69d37e397362cc3ff88d89e"
+    },
+    {
+      "project": "u-boot",
+      "path": "netgear-rbr20-rbs20-open-source-code-dfa9f63a1cfa23f30963c7ac679904a1d91efa9f/dl/u-boot-2014.10.tar.bz2!u-boot-2014.10",
+      "tree": "49b2bb6b2d5cdf409d5c457a0ab39c7bd3dc9dcf",
+      "version": "2014.10",
+      "profile": "qemu_mips_defconfig",
+      "commit": "4e861d6ba6c00e6631e0fe1e4a555a6be14fcf05"
+    },
+    {
+      "project": "u-boot",
+      "path": "netgear-rbr20-rbs20-open-source-code-dfa9f63a1cfa23f30963c7ac679904a1d91efa9f/git_home/u-boot.git",
+      "tree": "f5aa6778efa11f5726b7894ab47ffe00f201da49",
+      "version": "2012.07",
+      "profile": "ipq40xx_cdp_config",
+      "commit": "9bb453ef06749e46996efc56406a1893d771b12a"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "55f98c9a21e13bc3c666618b3054eb472eee518f"
+}

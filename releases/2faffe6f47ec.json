@@ -1,0 +1,48 @@
+{
+  "vendor": "Linksys",
+  "url": "https://downloads.linksys.com/downloads/gpl/EA6350_v3.1.10.191322_GPL.tar.gz",
+  "download": "https://downloads.linksys.com/downloads/gpl/EA6350_v3.1.10.191322_GPL.tar.gz",
+  "version": "EA6350_v3.1.10.191322_GPL.tar.gz",
+  "bytes": "464804309",
+  "models": [
+    "EA6350 v3"
+  ],
+  "chips": [
+    "IPQ4018"
+  ],
+  "model": "EA6350 v3",
+  "sha256": "36bf30fc21ea17f9804fcc2a823d8e21ac2d4636139d0093424623214e43f5ac",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "publication/src/busybox/busybox-1.19.4.tar.bz2!busybox-1.19.4",
+      "tree": "11793447075d012f20bcd4bb1a8291d86f94520a",
+      "version": "1.19.4",
+      "commit": "d95f50620cb7c1ded1718e70b3361f01e528ed22"
+    },
+    {
+      "project": "iproute2",
+      "path": "publication/src/iproute2/iproute2-3.11.0.tar.xz!iproute2-3.11.0",
+      "tree": "8db23011f3a244c75d97f75cc291b7fbd82ad0c1",
+      "commit": "8485b6401284b379a65c2ab057f0ccb3499df4b7"
+    },
+    {
+      "project": "linux",
+      "path": "publication/src/linux/linux-3.14.43.tar.xz!linux-3.14.43",
+      "tree": "d44c0c9b4d09cb4c100ec66a55e34241c8414965",
+      "version": "3.14.43",
+      "profile": "arm/multi_v7_defconfig",
+      "commit": "1206507eb85dda8665b98f62a6c0b69997256b72"
+    },
+    {
+      "project": "u-boot",
+      "path": "publication/src/uboot-envtools/u-boot-2013.10.tar.bz2!u-boot-2013.10",
+      "tree": "ed2b3e6d1dee83e66b7d87db013630c70a24f873",
+      "version": "2013.10",
+      "profile": "qemu_mips_config",
+      "commit": "6bb45a5c2ead25ee21715e70c05f3db27337480c"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "55f98c9a21e13bc3c666618b3054eb472eee518f"
+}

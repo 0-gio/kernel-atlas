@@ -1,0 +1,56 @@
+{
+  "vendor": "NETGEAR",
+  "url": "https://github.com/hzjnet/qsdk-Netgear-Orbi-RBR50-RBS50-RBK53--erichiggins/tree/c716e1336349acaa620f0581667892e54e5117f1",
+  "download": "https://codeload.github.com/hzjnet/qsdk-Netgear-Orbi-RBR50-RBS50-RBK53--erichiggins/tar.gz/c716e1336349acaa620f0581667892e54e5117f1",
+  "version": "c716e1336349acaa620f0581667892e54e5117f1",
+  "bytes": "553721538",
+  "models": [
+    "Orbi RBR50"
+  ],
+  "chips": [
+    "IPQ4019"
+  ],
+  "model": "Orbi RBR50",
+  "sha256": "1ffb391346858e9d433e825f6203f069921a7503e40b96b778fd9710681c2fa9",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "qsdk-Netgear-Orbi-RBR50-RBS50-RBK53--erichiggins-c716e1336349acaa620f0581667892e54e5117f1/git_home/busybox.git",
+      "tree": "e725111ff40e1a871e1fc62d31de3f4dd518d3f8",
+      "version": "1.24.1",
+      "commit": "17c6d9eda159c8e1b45663eebf6c54de9649df88"
+    },
+    {
+      "project": "iproute2",
+      "path": "qsdk-Netgear-Orbi-RBR50-RBS50-RBK53--erichiggins-c716e1336349acaa620f0581667892e54e5117f1/dl/iproute2-4.0.0.tar.xz!iproute2-4.0.0",
+      "tree": "562542c41257cd84972b44be075618c2a0a4debe",
+      "commit": "042acd80580fdce31b65f21bffc6af44c21a55e4"
+    },
+    {
+      "project": "linux",
+      "path": "qsdk-Netgear-Orbi-RBR50-RBS50-RBK53--erichiggins-c716e1336349acaa620f0581667892e54e5117f1/dl/linux-3.14.77.tar.xz!linux-3.14.77",
+      "tree": "a7b6d9cb276236c8851ffdf4be3dc6644b7aea4d",
+      "version": "3.14.77",
+      "profile": "arm/multi_v7_defconfig",
+      "commit": "7429adf44295c343b5edb97833e22c81a5ba91c7"
+    },
+    {
+      "project": "u-boot",
+      "path": "qsdk-Netgear-Orbi-RBR50-RBS50-RBK53--erichiggins-c716e1336349acaa620f0581667892e54e5117f1/dl/u-boot-2014.10.tar.bz2!u-boot-2014.10",
+      "tree": "49b2bb6b2d5cdf409d5c457a0ab39c7bd3dc9dcf",
+      "version": "2014.10",
+      "profile": "qemu_mips_defconfig",
+      "commit": "d45f4a649d95fd9df9c8109f5bb21e056ae59bda"
+    },
+    {
+      "project": "u-boot",
+      "path": "qsdk-Netgear-Orbi-RBR50-RBS50-RBK53--erichiggins-c716e1336349acaa620f0581667892e54e5117f1/git_home/u-boot.git",
+      "tree": "3b95fd27a7677c84ec756f279b4293bd6437d0d9",
+      "version": "2012.07",
+      "profile": "ipq40xx_cdp_config",
+      "commit": "1ff4d3114f11cc083691dc89d9102ab8844b6442"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "55f98c9a21e13bc3c666618b3054eb472eee518f"
+}
