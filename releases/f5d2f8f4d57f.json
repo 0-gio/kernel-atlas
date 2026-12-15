@@ -11,8 +11,35 @@
       "tree": "b7b712b36742fc5b69b87cbfa35c3e7325f44e11",
       "version": "2.6.39",
       "commit": "67924b4a5dcfc5c44afc8c07cf56f0b70ca8de9f"
+    },
+    {
+      "project": "busybox",
+      "path": "GPL/gcc.tar.gz!sources/busybox-1.29.3/busybox-1.29.3.tar.bz2!busybox-1.29.3",
+      "tree": "d5e6553813860efc2a32b3faceb608c14e15d183",
+      "version": "1.29.3",
+      "package": "d9f6e4fc2f102c93faaaf995375b24f482407dfe",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-install.sh-don-t-clobber-dangling-symlinks.patch",
+        "0004-udhcpc-check-that-4-byte-options-are-indeed-4-byte-closes-11506.patch",
+        "0005-udhcpc-when-decoding-DHCP_SUBNET-ensure-it-is-4-bytes-long.patch",
+        "0006-avm-telnetd.patch",
+        "0007-avm-relro.patch"
+      ],
+      "commit": "0669a8a4381eccbb72e197f6dc51f26dd33839ae",
+      "package_commit": "ac6198ef2296dd6350b13e0ccf68e798966051f7"
+    },
+    {
+      "project": "iproute2",
+      "path": "GPL/GPL-iproute2.tar.gz!.",
+      "tree": "e020e86643b702119e334c914f67e75206033f88",
+      "commit": "19cd6f1e5b6b1777b02909d835f249788afe6fb1"
     }
   ],
-  "configs": {},
-  "atlas_revision": "ba0892dd36868c954ce9c0994a922d0b480e9ddd"
+  "configs": {
+    "GPL/gcc.tar.gz!conf/busybox.config.armp6": "4b60b244537b5a0586e4dac471e8be154722465a0997ba7f00ec764d386c55ec"
+  },
+  "atlas_revision": "ba0892dd36868c954ce9c0994a922d0b480e9ddd",
+  "supplement_revision": "eb4958bdb880130dcaff49b53833d8d644d5bc15"
 }

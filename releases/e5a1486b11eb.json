@@ -19,6 +19,12 @@
       "version": "2.6.28",
       "commit": "8b79c266524f0486bc3e5481e15e6dd454dfdb3d",
       "publication_revision": "ffef69593bbad96b5642b3c5d019398e05084b43"
+    },
+    {
+      "project": "iproute2",
+      "path": "GPL/GPL-iproute2.tar.gz!.",
+      "tree": "81ac2c084f2e9a153aab0599ecce3074a60ea83c",
+      "commit": "31fd59d7365b3bb443e92c49fd24bf0a95a3745a"
     }
   ],
   "configs": {
@@ -35,5 +41,6 @@
     "GPL/GPL-gcc.tar.gz!busybox.config.wasp": "4d75f71f7e91b5c660fb19ddf6828f51588352683deee30493d9c0451529e0fb",
     "GPL/GPL-gcc.tar.gz!busybox.config.x86": "e5393fee3e968189ad7dc04ad4f6e918590e64d372ad64bee5ece6613814a106"
   },
-  "atlas_revision": "9a68fa76860ecb54a53c9568a1801c15fdb7c959"
+  "atlas_revision": "9a68fa76860ecb54a53c9568a1801c15fdb7c959",
+  "supplement_revision": "eb4958bdb880130dcaff49b53833d8d644d5bc15"
 }
