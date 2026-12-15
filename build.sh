@@ -224,7 +224,7 @@ HEADER
     fi
     if [[ -d brcm_sdk/bcmdrivers && -f brcm_sdk/shared/opensource/boardparms/bcm963xx/pinmux_table_63178.c ]] && grep -qx CONFIG_BCM_CHIP_NUMBER=63178 .config; then
         # The SDK uses BRCM_CHIP to select its pinmux table and BCM_KF to link board drivers.
-        export BRCM_CHIP=63178 BCM_KF=y KERNEL_DIR="$PWD" SHARED_DIR=brcm_sdk/shared
+        export BRCM_CHIP=63178 BCM_KF=y KERNEL_DIR="$PWD" SHARED_DIR=brcm_sdk/shared BRCMDRIVERS_DIR=brcm_sdk/bcmdrivers
         export INC_BRCMSHARED_PUB_PATH="$PWD/brcm_sdk/shared/opensource/include"
         export INC_BRCMDRIVER_PUB_PATH="$PWD/brcm_sdk/bcmdrivers/opensource/include"
     fi
@@ -238,10 +238,10 @@ HEADER
     if [[ $(get tree) == b126ec25bba482fcf56ae80184173d3fec0c2cd5 ]]; then
         supplemental_file cd8bece2b97aeba6083b1ca16e40483cf64687e6 scripts/Makefile.lib 7cf75cc4f849dfe8a75a05a604809c2ec5a19bed
     fi
-    # Some 2.6.13 releases omit lzma_decode.a. Build the later AVM decoder
+    # Some early releases omit lzma_decode.a. Build the later AVM decoder
     # only against the exact header shipped with that implementation.
-    if [[ $(get version) == 2.6.13 && ! -e fs/squashfs/lzma_decode.a ]] &&
-            grep -qx 'squashfs-objs := inode.o lzma_decode.a' fs/squashfs/Makefile; then
+    if [[ $(get version) =~ ^2[.](4[.]17|6[.]13)$ && ! -e fs/squashfs/lzma_decode.a ]] &&
+            grep -Eq '^(squashfs-objs|obj-y)[[:space:]]*:= inode[.]o lzma_decode[.]a$' fs/squashfs/Makefile; then
         test "$(git hash-object include/linux/LzmaDecode.h)" = 35e37ed0dfe1e8394874b98995744be3afadae52
         supplemental_file b5baa7743875f4f11ec175455b514b0dafc265a8 fs/squashfs/LzmaDecode.c 842963227583a6053500dcdaaf989d1fe8fd4582
         sed -i 's/lzma_decode[.]a/LzmaDecode.o/' fs/squashfs/Makefile
@@ -357,9 +357,11 @@ HEADER
                 sed -i 's/(unsigned short \*) \*block_p = block_listp;/*block_p = (char *)block_listp;/;s/(struct squashfs_fragment_cache \*) msBlk->fragment_index = NULL;/NULL; msBlk->fragment_index = NULL;/;s/(void \*) s->u.squashfs_sb.uid =/NULL; s->u.squashfs_sb.uid = NULL;/' fs/squashfs/inode.c
             fi
             sed -i 's/(u32)tot_len += len;/tot_len += len;/' fs/read_write.c
-            sed -i '/^#include <net\/sock.h>/a#include <net/snmp.h>' include/net/icmp.h
+            sed -i '/^#include <net\/sock.h>/a#include <net/snmp.h>' include/net/{icmp,ipv6}.h
             sed -i -E 's/\*\(\((__u[0-9]+)\*\)buf\)\+\+, adr\+z\);/*(const \1*)buf, adr+z); buf += sizeof(\1);/' drivers/mtd/chips/cfi_cmdset_0001.c
-            perl -0777 -i -pe 's/(printk\(\w+\s+)__FUNCTION__(\s*(?:"[^"]*"\s*)+)(?=[,)])/$1"%s"$2, __func__/g' net/8021q/vlan{,proc}.c
+            perl -0777 -i -pe 's/(printk\(\w+\s+)__FUNCTION__(\s*(?:"[^"]*"\s*)+)(?=[,)])/$1"%s"$2, __func__/g' net/8021q/vlan{,proc,_dev}.c
+            sed -i 's/panic(__FUNCTION__ ": unable to allocate root device");/panic("%s: unable to allocate root device", __func__);/' fs/super.c
+            sed -i '/__FUNCTION__/s/" __FUNCTION__ "/%s/; /(%d):%s/s/__LINE__);/__LINE__, __func__);/' include/linux/rtnetlink.h
             # The original build assumes a little-endian linker by default.
             if grep -qx CONFIG_CPU_LITTLE_ENDIAN=y .config; then
                 sed -i -E '/^(LD|AS)[[:space:]]*=[[:space:]]*\$\(CROSS_COMPILE\)(ld|as)$/s/$/ -EL/' Makefile
