@@ -346,6 +346,7 @@ HEADER
     kmake() { make -s ARCH="$arch" CC="$target_cc" CROSS_COMPILE="$target-" HOSTCFLAGS="-O2 -fcommon" "$@"; }
     case "$(get version)" in
         2.4.*)
+            sed -i 's/__FILE__ ":"__FUNCTION__, __LINE__/__FILE__, __LINE__/g' include/asm-mips/system.h
             sed -i 's/extern void save_fp(void\*);/extern void save_fp(struct task_struct *);/' arch/mips/kernel/process.c
             # GCC no longer accepts casts as assignment targets in get_user.
             sed -i -E '/__get_user_(no)?check\(\(__typeof__/s/\(__typeof__\(\*\(ptr\)\)\)\(x\)/(x)/' include/asm-mips/uaccess.h
