@@ -119,6 +119,9 @@ __asm__(".set hardfloat");
 #endif
 HEADER
         export KAFLAGS="-include $work/legacy-fpu.h" KCFLAGS="-include $work/legacy-fpu.h"
+        if [[ -f arch/mips/kernel/r4k_fpu.S ]]; then
+            sed -i '/^LEAF(_save_fp_context)/i.set hardfloat' arch/mips/kernel/r4k_fpu.S
+        fi
     fi
     if [[ -f kernel/timeconst.pl ]]; then sed -i 's/!defined(@val)/!@val/' kernel/timeconst.pl; fi
     if grep -qx CONFIG_CPU_MIPS_74K=y .config; then
@@ -178,9 +181,17 @@ HEADER
     if [[ -f arch/mips/Makefile ]]; then
         sed -i -E 's/(^|[[:space:]])-Werror([[:space:]]|$)/\1\2/g; s/-Werror-implicit-function-declaration/-Wimplicit-function-declaration/g' Makefile arch/mips/Makefile
     fi
-    for sub in capi_codec avm_dect; do
-        if [[ -f drivers/isdn/Kconfig && ! -f drivers/isdn/$sub/Kconfig ]] && ! grep -Ei "^CONFIG_.*${sub}.*=y" .config; then
-            sed -i "\\|^[[:space:]]*source \"drivers/isdn/$sub/Kconfig\"|d" drivers/isdn/Kconfig
+    # Ignore missing Kconfig entries only for drivers outside vmlinux.
+    for entry in isdn/capi_codec:CAPI_CODEC isdn/avm_dect:AVM_DECT \
+            isdn/isdn_fon5:ISDN_CAPI_ISDN_NT_PCMLINK char/dect_io:AVM_DECT_IO \
+            char/Piglet_noemif:AVM_PIGLET_NOEMIF char/ubik2:UBIK2; do
+        sub=drivers/${entry%:*}
+        if [[ ! -f $sub/Kconfig ]] && ! grep -qx "CONFIG_${entry#*:}=y" .config; then
+            for menu in drivers/isdn/Kconfig drivers/isdn/hardware/avm/Kconfig drivers/char/Kconfig; do
+                if [[ -f $menu ]]; then
+                    sed -i "\\|^[[:space:]]*source \"$sub/Kconfig\"|d" "$menu"
+                fi
+            done
         fi
     done
     switch=drivers/net/avm_cpmac/switch/ifx/common/swi_ifx_common
@@ -194,15 +205,18 @@ HEADER
         fi
     done
     # Early AVM wrapper directories store Linux-facing headers alongside drivers.
-    for h in drivers/char/avm_{new,power}/linux_avm_*.h drivers/net/avm_cpmac/linux_avm_cpmac.h drivers/char/avm_new/linux_ar7wdt.h drivers/isdn/capi_oslib/linux_*.h drivers/char/avm_net_trace/avm_net_trace.h; do
+    for h in drivers/char/avm_{new,power}/linux_avm_*.h drivers/net/avm_cpmac/linux_avm_cpmac.h drivers/char/avm_new/linux_ar7wdt.h drivers/isdn/capi_oslib/linux_*.h drivers/char/avm_net_trace/avm_net_trace*.h; do
         dest=include/linux/$(basename "$h" | sed 's/^linux_//')
         if [[ -f "$h" && ! -e "$dest" ]]; then cp --remove-destination "$h" "$dest"; fi
     done
-    for d in drivers/char/avm_new drivers/char/avm_power drivers/char/Piglet_noemif drivers/char/dect_io drivers/isdn/capi_oslib; do
-        if [[ -f "$d/Makefile.26" && ! -e "$d/Makefile" && $(get version) == 2.6.* ]]; then
-            cp --remove-destination "$d/Makefile.26" "$d/Makefile"
-        fi
-    done
+    if [[ $(get version) == 2.6.* ]]; then
+        # The AVM wrapper usually links Makefile to Makefile.26 by absolute path.
+        for rules in drivers/*/*/Makefile.26; do
+            if [[ -f "$rules" && ! -e ${rules%.26} ]]; then
+                cp --remove-destination "$rules" "${rules%.26}"
+            fi
+        done
+    fi
     if [[ -f drivers/char/dect_io/Makefile ]]; then
         # The filesystem header export is outside the kernel build.
         sed -i '/^extra-y.*:= *dio_fpapi.h[[:space:]]*$/d' drivers/char/dect_io/Makefile
@@ -213,6 +227,7 @@ HEADER
     if grep -qx CONFIG_CPU_RLX5281=y .config; then
         # The RLX startup code uses the three-operand CP0 form.
         export KAFLAGS="${KAFLAGS:-} -Wa,-mips32"
+        export KCFLAGS="${KCFLAGS:-} -Wa,-mips32"
     fi
     for d in arch/mips arch/arm brcm_sdk; do
         if [[ -d "$d" ]]; then
@@ -314,7 +329,8 @@ busybox)
         make oldconfig < <(yes '')
     fi
     sed -i -E 's/^(CONFIG_EXTRA_(CFLAGS|LDFLAGS))=.*/\1=""/' .config
-    if grep -qx CONFIG_FEATURE_INETD_RPC=y .config && [[ -f Makefile.flags ]]; then
+    if [[ -f Makefile.flags ]] && { grep -qx CONFIG_FEATURE_INETD_RPC=y .config ||
+            grep -q '^#include <rpc/rpc.h>' util-linux/mount.c 2>/dev/null; }; then
         echo 'CFLAGS += -I/usr/include/tirpc' >> Makefile.flags
         echo 'LDLIBS += tirpc' >> Makefile.flags
     fi

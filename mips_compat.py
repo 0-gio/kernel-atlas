@@ -60,3 +60,14 @@ for header in ('include/asm-mips/div64.h', 'arch/mips/include/asm/div64.h'):
         print('Computing high-word quotient and remainder in C')
         text = text[:start] + '{ __upper = __high % __base; __high /= __base; }' + text[end:]
         path.write_bytes(text.encode('latin1'))
+
+# A vendor __ndelay references the other function's argument. Widen
+# before multiplying so shifting by 32 on this 32-bit target is defined.
+delay_c = Path('arch/mips/lib/delay.c')
+if delay_c.is_file() and not delay_c.is_symlink():
+    text = delay_c.read_bytes().decode('latin1')
+    broken = '__delay((us * 0x00000005 * HZ * lpj) >> 32);'
+    if broken in text and 'void __ndelay(unsigned long ns)' in text:
+        text = text.replace(broken, '__delay(((unsigned long long)ns * 0x00000005 * HZ * lpj) >> 32);')
+        text = text.replace('__delay((us * 0x000010c7', '__delay(((unsigned long long)us * 0x000010c7')
+        delay_c.write_bytes(text.encode('latin1'))
