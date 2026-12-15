@@ -92,8 +92,8 @@ linux)
     elif grep -Eq '^CONFIG_(X86|X86_32)=y' .config; then arch=x86; target=i386-linux
     else echo 'Unknown architecture'; exit 1; fi
     gcc=8.5.0
-    case "$(get version)" in
-        2.*|3.*)
+    case "$(get version)-$arch" in
+        2.*|3.*|4.4.60-arm)
             gcc=4.9.4
             curl -fsSL --retry 4 --retry-all-errors --connect-timeout 20 https://archive.debian.org/debian/pool/main/m/mpfr4/libmpfr4_3.1.5-1_amd64.deb -o ../mpfr.deb
             echo "95730a4709b898ffaf677f9b3ab6f6ebef5a96866589a8cf5f775448b3413a98  ../mpfr.deb" | sha256sum -c -
@@ -178,7 +178,7 @@ HEADER
     done
     for d in drivers/char/avm_new drivers/char/avm_power; do
         if [[ -f "$d/Makefile.26" && ! -e "$d/Makefile" && $(get version) == 2.6.* ]]; then
-            cp "$d/Makefile.26" "$d/Makefile"
+            cp --remove-destination "$d/Makefile.26" "$d/Makefile"
         fi
     done
     if [[ -f arch/mips/ur8/setup.c ]] && grep -q '^int __init ur8_pci_init' arch/mips/ur8/ur8_pci_generic.c; then
@@ -190,9 +190,25 @@ HEADER
     fi
     for d in arch/mips arch/arm brcm_sdk; do
         if [[ -d "$d" ]]; then
-            find "$d" -name Makefile -type f -exec sed -i -E 's/(^|[[:space:]])-Werror([[:space:]]|$)/\1\2/g' {} +
+            find "$d" \( -name Makefile -o -name Kbuild \) -type f -exec sed -i -E 's/(^|[[:space:]])-Werror([[:space:]]|$)/\1\2/g' {} +
         fi
     done
+    if [[ -f brcm_sdk/bcmdrivers/Kconfig.autogen ]]; then
+        sed -i 's|/GU/KERNEL_brcma9_build/src/main/linux/brcm_sdk/|brcm_sdk/|g' brcm_sdk/bcmdrivers/Kconfig.autogen
+    fi
+    if [[ -f arch/mips/mips-boards/generic/time.c ]]; then
+        perl -0777 -i -pe 'if (s/^[ \t]+(static unsigned int mips_time_cpu_frequenz_change\([^;{}]+\);)$//m) { my $decl=$1; s/^static unsigned int __init estimate_cpu_frequency/$decl\n$&/m; }' arch/mips/mips-boards/generic/time.c
+    fi
+    if [[ -f include/asm-mips/pgtable.h ]]; then
+        sed -i -E 's/ffz\(~sizeof\(([a-z]+_t)\)\)/__builtin_ctzl(sizeof(\1))/g' include/asm-mips/pgtable.h
+    fi
+    # Some AVM generators require PERL5LIB to exist even if empty.
+    export PERL5LIB=""
+    events=drivers/char/avm_new
+    if [[ -f "$events/event/struct/avm_event_generate.pl" && -d "$events/include/uapi/avm/event" && ! -e "$events/include/uapi/avm/event/gen-types.h" ]]; then
+        (cd "$events/event/struct" && perl -I. avm_event_generate.pl)
+        cp --remove-destination "$events/event/struct/avm_event_gen_types.h" "$events/include/uapi/avm/event/gen-types.h"
+    fi
     # Vendor -Werror defaults predate diagnostics added by newer GCC.
     export KCFLAGS="${KCFLAGS:-} -Wno-error"
     kmake() { make -s ARCH="$arch" CC="$target_cc" CROSS_COMPILE="$target-" HOSTCFLAGS="-O2 -fcommon" "$@"; }
@@ -216,6 +232,10 @@ HEADER
 busybox)
     export CROSS= CROSS_COMPILE=
     sed -i -e 's/^config %config:/%config:/' -e 's|^/ %/:|%/:|' Makefile
+    if [[ -f Rules.mak && -f networking/inetd.c ]] && grep -q 'rpc/rpc.h' networking/inetd.c; then
+        echo 'CFLAGS += -I/usr/include/tirpc' >> Rules.mak
+        echo 'LIBRARIES += -ltirpc' >> Rules.mak
+    fi
     if [[ -f scripts/config/mkconfigs ]]; then sed -i '1s|^#!/bin/sh|#!/bin/bash|' scripts/config/mkconfigs; fi
     if [[ -f shell/ash.c ]]; then sed -i '1i#include <sys/resource.h>' shell/ash.c; fi
     if [[ -f include/libbb.h ]]; then sed -i '1i#include <sys/sysmacros.h>' include/libbb.h; fi
