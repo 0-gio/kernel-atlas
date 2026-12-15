@@ -1,0 +1,72 @@
+{
+  "vendor": "TP-Link",
+  "url": "https://static.tp-link.com/resources/gpl/C60V3_GPL_code.tar.gz",
+  "download": "https://static.tp-link.com/resources/gpl/C60V3_GPL_code.tar.gz",
+  "version": "C60V3_GPL_code.tar.gz",
+  "bytes": "1507284849",
+  "models": [
+    "Archer C60 v3.0"
+  ],
+  "chips": [
+    "QCA9561"
+  ],
+  "model": "Archer C60 v3.0",
+  "sha256": "5caf2945506b10c5f405e97d295bdf07cd60cc5a8b3f310f357d2825b2df4779",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "C60V3_GPL_code/openwrt/dl/busybox-1.19.4.tar.bz2!busybox-1.19.4",
+      "tree": "11793447075d012f20bcd4bb1a8291d86f94520a",
+      "version": "1.19.4",
+      "commit": "06ed6a46a20a0d1307ca46718e93aca1caf9fa3d"
+    },
+    {
+      "project": "iproute2",
+      "path": "C60V3_GPL_code/openwrt/dl/iproute2-3.3.0.tar.bz2!iproute2-3.3.0",
+      "tree": "9ab8e8cc2533e6bbdf256541509f74439976f450",
+      "commit": "6afab8a89c43d5779a9117ef6a72871a3303f5bf"
+    },
+    {
+      "project": "linux",
+      "path": "C60V3_GPL_code/openwrt/dl/linux-3.3.8.tar.bz2!linux-3.3.8",
+      "tree": "49e547dd4551f1df74bdd9c210962fda4f1751a8",
+      "version": "3.3.8",
+      "profile": "mips/malta_defconfig",
+      "commit": "d8bd5b830363358203433c8d4b60bbc1b16580bb"
+    },
+    {
+      "project": "linux",
+      "path": "C60V3_GPL_code/openwrt/qca/src/linux",
+      "tree": "4f948de07286b8131ea619b9b73412d5eacf1b62",
+      "version": "3.3.8",
+      "profile": "mips/malta_defconfig",
+      "commit": "75a5255d6ab85d6711f60717e312d9b5367fd6dd"
+    },
+    {
+      "project": "u-boot",
+      "path": "C60V3_GPL_code/openwrt/dl/u-boot-2010.03.tar.bz2!u-boot-2010.03",
+      "tree": "fa36514284976b6135560f9c6375e5a3dffb4584",
+      "version": "2010.03",
+      "profile": "qemu_mips_config",
+      "commit": "3b325c8e1d2bc137c8595fff5b123ed45d862722"
+    },
+    {
+      "project": "u-boot",
+      "path": "C60V3_GPL_code/openwrt/dl/u-boot-2012.04.01.tar.bz2!u-boot-2012.04.01",
+      "tree": "86b5bd6c2da366dc95f9f513d54d27b115f3681f",
+      "version": "2012.04.01",
+      "profile": "qemu_mips_config",
+      "commit": "ebb96fc156e4b7653ff67a3f634106155d7051bd"
+    },
+    {
+      "project": "u-boot",
+      "path": "C60V3_GPL_code/openwrt/qca/src/u-boot",
+      "tree": "12149cd39fbb49153603122d5ed5c99c22f43ac0",
+      "version": "2012.07",
+      "profile": "qemu_mips_config",
+      "commit": "39e66d42323ca3f3bb033c73974143428cd98982"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "c852ee903eb5c49b02cd73f53873e0bab2e915c5"
+}

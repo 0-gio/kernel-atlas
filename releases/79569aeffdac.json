@@ -1,0 +1,53 @@
+{
+  "vendor": "ASUS",
+  "url": "https://dlcdnets.asus.com/pub/ASUS/wireless/RT-AC1200GU/GPL_RT_AC1200GU_300438010732.zip?model=RT-AC1200GU",
+  "download": "https://dlcdnets.asus.com/pub/ASUS/wireless/RT-AC1200GU/GPL_RT_AC1200GU_300438010732.zip?model=RT-AC1200GU",
+  "version": "3.0.0.4.380.10732",
+  "bytes": "588610536",
+  "models": [
+    "RT-AC1200GU"
+  ],
+  "chips": [
+    "MT7621AT"
+  ],
+  "model": "RT-AC1200GU",
+  "sha256": "ce01d15d00d18cfa646d22c7b4d24c0e13d42ef01df8ab6d4e8aa430f22ef97f",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL_RT-AC1200GU_3.0.0.4.380.10732-g5506a3c.tgz!asuswrt/release/src/router/busybox",
+      "tree": "a13fa97a1a26182d8fa1b50379f2322987aa64b2",
+      "version": "1.17.4",
+      "commit": "d6dce4339d348802e53a8d08f224335007a37665"
+    },
+    {
+      "project": "iproute2",
+      "path": "GPL_RT-AC1200GU_3.0.0.4.380.10732-g5506a3c.tgz!asuswrt/release/src/router/iproute2",
+      "tree": "eab0daa5fa212ad42aea43b2c2ed2998fe38ca17",
+      "commit": "bcd70f9fee1b0db425dc0681e8b64497c4d5efb9"
+    },
+    {
+      "project": "iproute2",
+      "path": "GPL_RT-AC1200GU_3.0.0.4.380.10732-g5506a3c.tgz!asuswrt/release/src/router/iproute2-3.x",
+      "tree": "1a5a710353e32ccb188d0ec0d57cd43762934b6f",
+      "commit": "04996d315d24b34a4e750e681d0bdcb2f0c57dc6"
+    },
+    {
+      "project": "linux",
+      "path": "GPL_RT-AC1200GU_3.0.0.4.380.10732-g5506a3c.tgz!asuswrt/release/src-ra-4300/linux/linux-2.6.36.x",
+      "tree": "eca0ff9564856ec329acb6b3e6e4bf3214151610",
+      "version": "2.6.36",
+      "profile": "config_base",
+      "commit": "cab6c6859a692dfe60b99812d83071c0ce8b0e1d"
+    },
+    {
+      "project": "u-boot",
+      "path": "GPL_RT-AC1200GU_3.0.0.4.380.10732-g5506a3c.tgz!asuswrt/release/src-ra-4300/Uboot",
+      "tree": "ff6e448af5fd11e99b1f050a21e317541b3672f4",
+      "profile": "shipped",
+      "commit": "3d1dad8201e4a00ce30f0562ed863ca20d2696e1"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "c852ee903eb5c49b02cd73f53873e0bab2e915c5"
+}

@@ -1,0 +1,56 @@
+{
+  "vendor": "ASUS",
+  "url": "https://dlcdnets.asus.com/pub/ASUS/wireless/RT-AX89X/GPL_RT_AX89X_300438833812.zip?model=RT-AX89X",
+  "download": "https://dlcdnets.asus.com/pub/ASUS/wireless/RT-AX89X/GPL_RT_AX89X_300438833812.zip?model=RT-AX89X",
+  "version": "3.0.0.4.388_33812",
+  "bytes": "731133647",
+  "models": [
+    "RT-AX89X rev Bx"
+  ],
+  "chips": [
+    "IPQ8074A"
+  ],
+  "model": "RT-AX89X rev Bx",
+  "sha256": "0fde06d11094f38019f27370c5e0822a8d1e06e8996f527d205eabfbdaa365fd",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL_RT-AX89X_3.0.0.4.388.33812-gab9863d.tgz!asuswrt/release/src/router/busybox",
+      "tree": "0168316c9f52019efb7e05fa379cd08ff4f224ed",
+      "version": "1.25.1",
+      "commit": "da13dadef00f5c613cafec282dbbd972b37ebedd"
+    },
+    {
+      "project": "iproute2",
+      "path": "GPL_RT-AX89X_3.0.0.4.388.33812-gab9863d.tgz!asuswrt/release/src/router/iproute2-5.18.0",
+      "tree": "2fa852ed40e8e121cb807ddaa48d952f6cd211ed",
+      "commit": "3c563e19d718376cef73d3c61528d096459a5fd2"
+    },
+    {
+      "project": "linux",
+      "path": "GPL_RT-AX89X_3.0.0.4.388.33812-gab9863d.tgz!asuswrt/release/src-qca-ipq806x/linux/linux-4.4.x.spf11.1",
+      "tree": "56f4c9cb9639e4e5cb27551faf2216fb0379b03f",
+      "version": "4.4.60",
+      "profile": "config_base",
+      "commit": "4537241d377b737d26f32fb2bc4ab7b1cbb4a136"
+    },
+    {
+      "project": "u-boot",
+      "path": "GPL_RT-AX89X_3.0.0.4.388.33812-gab9863d.tgz!asuswrt/release/src-qca-ipq806x/uboot",
+      "tree": "a7ed3346616ed0a0f2867d0d8847b3a72acb6d9c",
+      "version": "2012.07",
+      "profile": "qemu_mips_config",
+      "commit": "737c29a92663cb2708edccb67510d1c34444bd75"
+    },
+    {
+      "project": "u-boot",
+      "path": "GPL_RT-AX89X_3.0.0.4.388.33812-gab9863d.tgz!asuswrt/release/src-qca-ipq806x/uboot_v2016.01",
+      "tree": "0ade835f83adb85172edc130b24f575fb40210db",
+      "version": "2016.01",
+      "profile": "ipq807x_defconfig",
+      "commit": "aeaf94384905c8aeda9ac092a10aa2fed3c1487b"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "c852ee903eb5c49b02cd73f53873e0bab2e915c5"
+}

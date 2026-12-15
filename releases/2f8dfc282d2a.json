@@ -1,0 +1,27 @@
+{
+  "vendor": "TP-Link",
+  "url": "https://static.tp-link.com/resources/gpl/GPL_e4r.tar.gz",
+  "download": "https://static.tp-link.com/resources/gpl/GPL_e4r.tar.gz",
+  "version": "GPL_e4r.tar.gz",
+  "bytes": "690913280",
+  "models": [
+    "Deco E4R v1"
+  ],
+  "chips": [
+    "QCA9561"
+  ],
+  "model": "Deco E4R v1",
+  "sha256": "cacca8e47bd1eedf2e32934c8af02387dc4632b3676de6916da409068e180fce",
+  "components": [
+    {
+      "project": "linux",
+      "path": "GPL_e4r/qca/src/linux-3.3.8",
+      "tree": "124032699b4f65f81282d1d6f2c37dd6f800b774",
+      "version": "3.3.8",
+      "profile": "shipped",
+      "commit": "95fce6b0291f6259229e9f719a508f2eda85972a"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "c852ee903eb5c49b02cd73f53873e0bab2e915c5"
+}

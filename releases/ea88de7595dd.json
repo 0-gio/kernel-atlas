@@ -1,0 +1,54 @@
+{
+  "vendor": "Linksys",
+  "url": "https://downloads.linksys.com/support/assets/gpl/E7350_v1.0.00.024_GPL.tgz",
+  "download": "https://downloads.linksys.com/support/assets/gpl/E7350_v1.0.00.024_GPL.tgz",
+  "version": "E7350_v1.0.00.024_GPL.tgz",
+  "bytes": "1042089016",
+  "models": [
+    "E7350 v1"
+  ],
+  "chips": [
+    "MT7621AT"
+  ],
+  "model": "E7350 v1",
+  "sha256": "d60034a4a04fa64ae4bc192320924c8f4e00a46a5c7a0a284ea20bd3cba6959d",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "E7350_v1.0.00.024_GPL/dl/busybox-1.25.1.tar.bz2!busybox-1.25.1",
+      "tree": "a21af52c6c5ca600de2033858fa7a399e6af92c1",
+      "version": "1.25.1",
+      "commit": "2c7338ec345e93fe852080012bcbbdd1ec51557d"
+    },
+    {
+      "project": "iproute2",
+      "path": "E7350_v1.0.00.024_GPL/dl/iproute2-4.16.0.tar.xz!iproute2-4.16.0",
+      "tree": "e876264a4377e2aca66200c2f6650b8bf00e1ef4",
+      "commit": "4cf1bb3938ddd0bc2bdcf93aca7fc98aad966bed"
+    },
+    {
+      "project": "iproute2",
+      "path": "E7350_v1.0.00.024_GPL/dl/iproute2-4.4.0.tar.xz!iproute2-4.4.0",
+      "tree": "ca28a772650d43815b78b7cee6ac5bf6e71bb614",
+      "commit": "95eb55350923b812e65878546a347fa1ffc90316"
+    },
+    {
+      "project": "linux",
+      "path": "E7350_v1.0.00.024_GPL/dl/linux-4.4.177.tar.xz!linux-4.4.177",
+      "tree": "e2e3a5232c8364feec75238a5313970890893f94",
+      "version": "4.4.177",
+      "profile": "mips/mt7621_defconfig",
+      "commit": "9a8ec496cd9e2777d8c5ad213eda9bc1092c3bbc"
+    },
+    {
+      "project": "u-boot",
+      "path": "E7350_v1.0.00.024_GPL/dl/u-boot-2014.10.tar.bz2!u-boot-2014.10",
+      "tree": "49b2bb6b2d5cdf409d5c457a0ab39c7bd3dc9dcf",
+      "version": "2014.10",
+      "profile": "qemu_mips_defconfig",
+      "commit": "05315fbffff2c7e45e5b70f1ab7c04b5f889c21e"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "c852ee903eb5c49b02cd73f53873e0bab2e915c5"
+}

@@ -1,0 +1,48 @@
+{
+  "vendor": "Linksys",
+  "url": "https://downloads.linksys.com/support/assets/gpl/MX6200_v1.0.14.216738.tgz",
+  "download": "https://downloads.linksys.com/support/assets/gpl/MX6200_v1.0.14.216738.tgz",
+  "version": "MX6200_v1.0.14.216738.tgz",
+  "bytes": "655749897",
+  "models": [
+    "MX6200"
+  ],
+  "chips": [
+    "IPQ5018"
+  ],
+  "model": "MX6200",
+  "sha256": "d47656f08f5a6a8ae87c2981de198a568b73a0359b3a3a41f562ad49620894fb",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "publication/src/busybox/busybox-1.25.1.tar.bz2!busybox-1.25.1",
+      "tree": "a21af52c6c5ca600de2033858fa7a399e6af92c1",
+      "version": "1.25.1",
+      "commit": "5603ed61261f4f62c6db5b775a00a959da9ed953"
+    },
+    {
+      "project": "iproute2",
+      "path": "publication/src/iproute2/iproute2-3.11.0.tar.xz!iproute2-3.11.0",
+      "tree": "8db23011f3a244c75d97f75cc291b7fbd82ad0c1",
+      "commit": "f89d396536ec8af6736dcbbf738329dcd37ca5f6"
+    },
+    {
+      "project": "linux",
+      "path": "publication/src/linux/linux-5.4.164.tar.xz!linux-5.4.164",
+      "tree": "bfb68c4cdbd9bf35c419b7db374f8c6d5263031f",
+      "version": "5.4.164",
+      "profile": "arm64/defconfig",
+      "commit": "bad10237173ce71ad1f0ff53cf85f8ba4717fd2f"
+    },
+    {
+      "project": "u-boot",
+      "path": "publication/src/uboot-envtools/u-boot-2013.10.tar.bz2!u-boot-2013.10",
+      "tree": "ed2b3e6d1dee83e66b7d87db013630c70a24f873",
+      "version": "2013.10",
+      "profile": "qemu_mips_config",
+      "commit": "f12e4e1dbba282d71f82419ab5df5f477cf2fd59"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "c852ee903eb5c49b02cd73f53873e0bab2e915c5"
+}

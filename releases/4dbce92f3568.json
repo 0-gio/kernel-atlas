@@ -1,0 +1,48 @@
+{
+  "vendor": "ASUS",
+  "url": "https://dlcdnets.asus.com/pub/ASUS/wireless/RT-AC1750U/GPL_RT_AC1750U_300438251599.zip?model=RT-AC1750U",
+  "download": "https://dlcdnets.asus.com/pub/ASUS/wireless/RT-AC1750U/GPL_RT_AC1750U_300438251599.zip?model=RT-AC1750U",
+  "version": "3.0.0.4.382.51599",
+  "bytes": "601864370",
+  "models": [
+    "RT-AC1750U"
+  ],
+  "chips": [
+    "MT7621AT"
+  ],
+  "model": "RT-AC1750U",
+  "sha256": "a85af8da876d7590118700ae05136905b6d7fdfbf17c13279aaa47eaf80e80e8",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL_RT-AC1750U_3.0.0.4_382_51599-gd18aeac.tgz!asuswrt/release/src/router/busybox-1.17.4",
+      "tree": "b7a0736c0bf817e990bc53cc16dca6e3ca033cb9",
+      "version": "1.17.4",
+      "commit": "52a8d1cf7080675fbdd9c811296869ffd0131cce"
+    },
+    {
+      "project": "iproute2",
+      "path": "GPL_RT-AC1750U_3.0.0.4_382_51599-gd18aeac.tgz!asuswrt/release/src/router/iproute2-3.x",
+      "tree": "1a5a710353e32ccb188d0ec0d57cd43762934b6f",
+      "commit": "9ddea523cb0a08250abbcad4850e5b5fb15c33ba"
+    },
+    {
+      "project": "linux",
+      "path": "GPL_RT-AC1750U_3.0.0.4_382_51599-gd18aeac.tgz!asuswrt/release/src-ra-5010/linux/linux-3.10.14.x",
+      "tree": "4b1ed5fc58deba956b5cdcf2765aeaa428999c83",
+      "version": "3.10.14",
+      "profile": "config_base",
+      "commit": "77b82eaeaa8ad0b744727c3c6a39ca8d241df6bd"
+    },
+    {
+      "project": "u-boot",
+      "path": "GPL_RT-AC1750U_3.0.0.4_382_51599-gd18aeac.tgz!asuswrt/release/src-ra-5010/Uboot",
+      "tree": "36608e0890a6ccfcb4d9c38d71ca7d65f1cf10c0",
+      "profile": "config_ac85p",
+      "note": "No matching product selection. Using the SDK AC85P reference board.",
+      "commit": "d53b18f90bdd8a15a4bcb817f85d6424b8af5e79"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "c852ee903eb5c49b02cd73f53873e0bab2e915c5"
+}

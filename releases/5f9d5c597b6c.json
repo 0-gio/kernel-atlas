@@ -1,0 +1,56 @@
+{
+  "vendor": "Linksys",
+  "url": "https://downloads.linksys.com/support/assets/gpl/E5600_v1.1.0.24_GPL.tar.gz",
+  "download": "https://downloads.linksys.com/support/assets/gpl/E5600_v1.1.0.24_GPL.tar.gz",
+  "version": "E5600_v1.1.0.24_GPL.tar.gz",
+  "bytes": "597629103",
+  "models": [
+    "E5600"
+  ],
+  "chips": [
+    "MT7621A"
+  ],
+  "model": "E5600",
+  "sha256": "a98104a65a837b43064780ed3897f36368bade9d0c58e61e426bb672d254e0d3",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "E5600-20200724-130-GPL/dl/busybox-1.23.2.tar.bz2!busybox-1.23.2",
+      "tree": "3e1e82872578773bd0d91b1dfc4232b59c58fa66",
+      "version": "1.23.2",
+      "commit": "7073b344d2607100bf1e33a693ff3c84dfb52b85"
+    },
+    {
+      "project": "iproute2",
+      "path": "E5600-20200724-130-GPL/dl/iproute2-4.0.0.tar.xz!iproute2-4.0.0",
+      "tree": "562542c41257cd84972b44be075618c2a0a4debe",
+      "commit": "7ff2aadaf86691133b099bd838f5fe1645841d9b"
+    },
+    {
+      "project": "linux",
+      "path": "E5600-20200724-130-GPL/dl/linux-3.10.108.tar.xz!linux-3.10.108",
+      "tree": "960c41c06e8edebb638467856ca0bb62c3dc5f22",
+      "version": "3.10.108",
+      "profile": "mips/malta_defconfig",
+      "commit": "74f9db351742f6c3cc11ac2127985c18ed2889fa"
+    },
+    {
+      "project": "u-boot",
+      "path": "E5600-20200724-130-GPL/dl/u-boot-2014.04.tar.bz2!u-boot-2014.04",
+      "tree": "bd53434bef40d65f798b652b8f469956eabfd02f",
+      "version": "2014.04",
+      "profile": "qemu_mips_config",
+      "commit": "4e71fab771ee9b6b92414cbf03319b6eddaf01c3"
+    },
+    {
+      "project": "u-boot",
+      "path": "E5600-20200724-130-GPL/dl/u-boot-2014.10.tar.bz2!u-boot-2014.10",
+      "tree": "49b2bb6b2d5cdf409d5c457a0ab39c7bd3dc9dcf",
+      "version": "2014.10",
+      "profile": "qemu_mips_defconfig",
+      "commit": "e0a5bf32046d5dfba9ad522dd6f07afbeb625f99"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "c852ee903eb5c49b02cd73f53873e0bab2e915c5"
+}

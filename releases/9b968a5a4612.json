@@ -1,0 +1,74 @@
+{
+  "vendor": "TP-Link",
+  "url": "https://static.tp-link.com/resources/gpl/ArcherVR200_GPL.tar.gz",
+  "download": "https://static.tp-link.com/resources/gpl/ArcherVR200_GPL.tar.gz",
+  "version": "ArcherVR200_GPL.tar.gz",
+  "bytes": "492313352",
+  "models": [
+    "Archer VR200"
+  ],
+  "chips": [
+    "PSB 80920"
+  ],
+  "model": "Archer VR200",
+  "sha256": "8010f79f3650134a1f5eb771c3419437dabc91c0f2aea72b5fd386f95f5c9ccd",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "ArcherVR200_GPL/apps/public/busybox-1.19.2",
+      "tree": "52db690b42cb2a581ed7d1be27d41b827c7790d4",
+      "version": "1.19.2",
+      "commit": "55bbcac22c6362471b392d7b9eab94560a947f73"
+    },
+    {
+      "project": "iproute2",
+      "path": "ArcherVR200_GPL/apps/public/iproute2-2.6.24-rc7",
+      "tree": "9f6417390268715d9d17ca29d1d7e7138c5d6b17",
+      "commit": "d30f1e14d156eb36b678670a3b6ef701234bc274"
+    },
+    {
+      "project": "iproute2",
+      "path": "ArcherVR200_GPL/apps/public/iproute2-2.6.39",
+      "tree": "5ac8668867c32904eb4c2d35eca0f8de837670ea",
+      "commit": "91c687a384f0f4b57c04ba5fd8362eb9e07ba814"
+    },
+    {
+      "project": "linux",
+      "path": "ArcherVR200_GPL/lantiq/build_dir/linux-ltqcpe_AC750/linux-2.6.32.42",
+      "tree": "83b56065b673764f5fce5eb6d48d30a2c9325329",
+      "version": "2.6.32",
+      "package": "79877ba4056f3f2d0583059fddfb87aaec8e539d",
+      "package_path": "ArcherVR200_GPL/lantiq/target/linux/ltqcpe/files-2.6.32/",
+      "linked_files": 670,
+      "profile": "shipped",
+      "commit": "64a52502c173d295acdce2349ff60ff7f803cd35",
+      "package_commit": "802fbfbe40310082df338feed2215c6bc87ebf99"
+    },
+    {
+      "project": "linux",
+      "path": "ArcherVR200_GPL/lantiq/dl/linux-2.6.32.42.tar.bz2!linux-2.6.32.42",
+      "tree": "ea8afe4a14cc07ef454ca04aa2de306d891bf84d",
+      "version": "2.6.32",
+      "profile": "mips/malta_defconfig",
+      "commit": "97084205baf974f4e32668f36cf974e99c7a1a4f"
+    },
+    {
+      "project": "u-boot",
+      "path": "ArcherVR200_GPL/lantiq/build_dir/linux-ltqcpe_AC750/u-boot-2010.06",
+      "tree": "a24c30ec2b0166ce33ad2d23d02011be8ded0781",
+      "version": "2010.06",
+      "profile": "qemu_mips_config",
+      "commit": "41cd216c18fa9c7b577b672148ef6a167289fb07"
+    },
+    {
+      "project": "u-boot",
+      "path": "ArcherVR200_GPL/lantiq/dl/u-boot-2010.06.tar.bz2!u-boot-2010.06",
+      "tree": "d95879d513876d874e320b42c3dd32d6d3d02f35",
+      "version": "2010.06",
+      "profile": "qemu_mips_config",
+      "commit": "1030bc98f892eb8022c1c6d003f8a9b1483ee437"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "c852ee903eb5c49b02cd73f53873e0bab2e915c5"
+}

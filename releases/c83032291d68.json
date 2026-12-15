@@ -1,0 +1,34 @@
+{
+  "vendor": "TP-Link",
+  "url": "https://static.tp-link.com/upload/gpl-code/2026/202608/20260825/GPL_Archer%20A6&C6&C6U.tar.gz",
+  "download": "https://static.tp-link.com/upload/gpl-code/2026/202608/20260825/GPL_Archer%20A6&C6&C6U.tar.gz",
+  "version": "GPL_Archer A6&C6&C6U.tar.gz",
+  "bytes": "448872663",
+  "models": [
+    "Archer C6U"
+  ],
+  "chips": [
+    "MT7621DAT"
+  ],
+  "model": "Archer C6U",
+  "sha256": "e584051d3ae2ed7ec2679ad190d7bfa45546cc6798699894e8b494e22a396c96",
+  "components": [
+    {
+      "project": "linux",
+      "path": "c6u-gpl/mtk_ApSoC_5050/linux-3.10.14.x",
+      "tree": "1a1ec29dad299ce0c6b72f974e61f52238d483a3",
+      "version": "3.10.108",
+      "profile": "shipped",
+      "commit": "cac9e167a7f8f314b262e457967d52c80003f6be"
+    },
+    {
+      "project": "u-boot",
+      "path": "c6u-gpl/mtk_ApSoC_5050/Uboot",
+      "tree": "d93f5f0d7b9931eaa78fb534a892aac4ce42f4b5",
+      "profile": "shipped",
+      "commit": "accd102b9257a91ffcb4e5bd2dfd6f90a12b4fbf"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "c852ee903eb5c49b02cd73f53873e0bab2e915c5"
+}

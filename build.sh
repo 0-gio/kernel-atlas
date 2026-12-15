@@ -223,7 +223,13 @@ linux)
         sed -i '/mt_wifi_7915_v7400\/mt_wifi\/embedded\/Kconfig/d' drivers/net/wireless/mediatek/Kconfig
     fi
     case "$(get tree)" in
+        a6a5ff7*) sed -i 's|asm/mach-ralink|asm/rt2880|g' arch/mips/ralink/Platform ;;
+        f60b537*)
+            # This vendor thread flag exists only on ARM. Keep mmput on MIPS.
+            sed -i '/^\s*if (mm_released)$/i#ifdef TIF_MM_RELEASED
+                /set_tsk_thread_flag(tsk, TIF_MM_RELEASED);/a#endif' kernel/exit.c ;;
         f96f2d2*)
+            echo CONFIG_MFD_QCOM_RPM=y >> .config
             # The IRQ flags are used outside the multi-CPU conditional.
             sed -i '/^void skb_recycler_print_all_lists(void)/,/^}/ {
                 /^\s*unsigned long flags;$/d
@@ -251,7 +257,7 @@ linux)
             ;;
     esac
     if [[ $arch == arm64 && $(get version) == 4.4.60 && $(get profile) != null ]]; then
-        sed -i -E '/^KBUILD_CFLAGS_KERNEL[[:space:]]*\+= -Werror$/d' arch/arm64/Makefile
+        find . -type f -name Makefile -exec sed -i -E '/^KBUILD_CFLAGS(_KERNEL)?[[:space:]]*\+= -Werror$/d' {} +
     fi
     install_compiler
     # GNU make 3.82+ rejects recipes combining pattern and explicit targets.
@@ -639,6 +645,10 @@ busybox)
         echo 'CFLAGS += -I/usr/include/tirpc' >> Makefile.flags
         echo 'LDLIBS += tirpc' >> Makefile.flags
     fi
+    if grep -qs 'cms_util.h' networking/ftpgetput.c; then
+        sed -i -E 's/^(CONFIG_FTP(GET|PUT))=y/# \1 is not set/' .config
+        make oldconfig < <(yes '')
+    fi
     if [[ -f scripts/mkdep.c && -f Rules.mak ]]; then rm -f scripts/mkdep; fi
     if [[ -f Makefile.flags && -f networking/nslookup_lede.c ]]; then echo 'LDLIBS += resolv' >> Makefile.flags; fi
     if grep -qs 'define GETOPT32 getopt32long' networking/wget.c &&
@@ -722,6 +732,7 @@ iproute2)
         sed -i '1i#include <linux/types.h>' lib/rt_names.c
         sed -i '/asm\/bitops.h/d' include/utils.h
     fi
+    if [[ $(get tree) == 59e90c3* ]]; then sed -i 's/^SUBDIRS=tc$/SUBDIRS=lib ip/' Makefile; fi
     make -j"$jobs" AR=ar KERNEL_INCLUDE=/usr/include EXTRA_INCLUDE_FLAGS="-fcommon -I$work/compat" CC="gcc -fcommon -I$work/compat"
     if [[ -s ip/ip ]]; then file=ip/ip
     elif grep -Eq '^IP=[[:space:]]*$' Makefile; then

@@ -38,7 +38,12 @@
       "tree": "d186f127cf70f85d85f5d6bef8868305e972bd50",
       "version": "2.6.32",
       "profile": "shipped",
-      "commit": "5f21a827b2d28a4d4711afd6239bd44b4294b5a3"
+      "commit": "5f21a827b2d28a4d4711afd6239bd44b4294b5a3",
+      "package": "044ae85c68057f6ee9d66931e88bd6bab6ba803f",
+      "package_path": "GPL_TD-W8980/lantiq/target/linux/ltqcpe/files/",
+      "linked_files": 628,
+      "package_commit": "9ccaecd1a9669d82bd126cbe9d419b72de47d752",
+      "package_revision": "2a226eecf0dbf12765bf6c92318965e69a45c98d"
     },
     {
       "project": "linux",

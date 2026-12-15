@@ -1,0 +1,105 @@
+{
+  "vendor": "TP-Link",
+  "url": "https://static.tp-link.com/resources/gpl/GPL_ArcherSeries.tar.gz",
+  "download": "https://static.tp-link.com/resources/gpl/GPL_ArcherSeries.tar.gz",
+  "version": "GPL_ArcherSeries.tar.gz",
+  "bytes": "658113223",
+  "models": [
+    "Archer D7 v1.x",
+    "Archer D7b v1.x"
+  ],
+  "chips": [
+    "QCA9558"
+  ],
+  "model": "Archer D7 v1.x, Archer D7b v1.x",
+  "sha256": "64cb68311c0e34b2be40fab6b20914672515000fff14147c8b7f532a7919e483",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL_ArcherSeries/apps/public/busybox-1.19.2",
+      "tree": "87a87aceb15a0a9e666aeac15378410b422f233d",
+      "version": "1.19.2",
+      "commit": "f410acc3ec7071a11351c9d92f26514791d2d5f4"
+    },
+    {
+      "project": "busybox",
+      "path": "GPL_ArcherSeries/board955x/dsl_remote/userspace/gpl/apps/busybox",
+      "tree": "73b0805aa32b8ca944d101a95d447780751aa6c4",
+      "version": "1.17.2",
+      "commit": "1d91a961b9af6d9211492ab818c5e0f2cffea564"
+    },
+    {
+      "project": "busybox",
+      "path": "GPL_ArcherSeries/board955x/dsl_remote/userspace/gpl/apps/busybox.tar.bz2!busybox",
+      "tree": "4446690d48e1fa2ad98be38e8d6e66e4d299b5f4",
+      "version": "1.17.2",
+      "commit": "cf36f90b35046bf12da5a6c03a50ee8f7e0dfc4f"
+    },
+    {
+      "project": "iproute2",
+      "path": "GPL_ArcherSeries/apps/public/iproute2-2.6.24-rc7",
+      "tree": "9f6417390268715d9d17ca29d1d7e7138c5d6b17",
+      "commit": "e36585ffa0113f3b90412ea398dd1d51c13f8c0d"
+    },
+    {
+      "project": "iproute2",
+      "path": "GPL_ArcherSeries/apps/public/iproute2-2.6.39",
+      "tree": "2bbc62fb5f51426df7bbc74f70a16d385e47eb0b",
+      "commit": "4c2f356c67737d3bf062499120ee8ec1addc1654"
+    },
+    {
+      "project": "iproute2",
+      "path": "GPL_ArcherSeries/board955x/dsl_remote/userspace/gpl/apps/iproute2",
+      "tree": "db8e791a23b300efb282101026c2e0d218b7397d",
+      "commit": "6d7face7f04dd5e498f9916441d1466696a4b7ec"
+    },
+    {
+      "project": "iproute2",
+      "path": "GPL_ArcherSeries/board955x/dsl_remote/userspace/gpl/apps/iproute2.tar.bz2!iproute2",
+      "tree": "bc421c447ac2312076203b4ec32092b8bbd0c1b2",
+      "commit": "0dce2b86fd286cd09794a6b2a99682eb1c6c0bf4"
+    },
+    {
+      "project": "linux",
+      "path": "GPL_ArcherSeries/board955x/build/gcc-4.3.3/dl/linux-2.6.30.5.tar.bz2!linux-2.6.30.5",
+      "tree": "7ec81a3b326f1dc63139fcab27f0c5eeeffde38b",
+      "version": "2.6.30",
+      "profile": "mips/malta_defconfig",
+      "commit": "670ecc290d145198b63c43170ca9ca230eed7544"
+    },
+    {
+      "project": "linux",
+      "path": "GPL_ArcherSeries/board955x/build/gcc-4.3.3/dl/linux-2.6.31.tar.bz2!linux-2.6.31",
+      "tree": "5caecfdd9edab50789483eb96009e9faf5f1b241",
+      "version": "2.6.31",
+      "profile": "mips/malta_defconfig",
+      "commit": "39a11250a0ec4bd6e4751772c7c3381413232763"
+    },
+    {
+      "project": "linux",
+      "path": "GPL_ArcherSeries/board955x/dsl_remote/kernel/linux",
+      "tree": "b941481f57b5133af9c3fff89c6bfe3df3a89f1b",
+      "version": "2.6.30",
+      "profile": "mips/malta_defconfig",
+      "commit": "5f72c55b5973e81ad970672121fd28201f4be2b6"
+    },
+    {
+      "project": "linux",
+      "path": "GPL_ArcherSeries/board955x/linux/kernels/mips-linux-2.6.31",
+      "tree": "55b74d167c0c28bbf3d0cc0d4cc29de0cbaecd1d",
+      "version": "2.6.31",
+      "profile": "mips/board955x_defconfig",
+      "commit": "d2bfc6cab76629ee1e778ea55b610d56fa6991cc"
+    },
+    {
+      "project": "u-boot",
+      "path": "GPL_ArcherSeries/board955x/boot/u-boot",
+      "tree": "df7b172f33f0dfc85c132227e943f5c3204fad0f",
+      "version": "1.1.4",
+      "profile": "board955x_config",
+      "commit": "6027941f139385ad218f2f54214805f12c2e1c87"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "c852ee903eb5c49b02cd73f53873e0bab2e915c5"
+}

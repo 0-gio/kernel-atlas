@@ -1,0 +1,64 @@
+{
+  "vendor": "Linksys",
+  "url": "https://downloads.linksys.com/support/assets/gpl/EA7300v2_2.0.4.208179.tar.gz",
+  "download": "https://downloads.linksys.com/support/assets/gpl/EA7300v2_2.0.4.208179.tar.gz",
+  "version": "EA7300v2_2.0.4.208179.tar.gz",
+  "bytes": "685047790",
+  "models": [
+    "EA7300 v2"
+  ],
+  "chips": [
+    "MT7621AT"
+  ],
+  "model": "EA7300 v2",
+  "sha256": "45a012d2b993d5ee86d28c6be131da7984b3a107c1e253e4f9d8027d70c63422",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "publication/src/busybox/busybox-1.15.2.tar.bz2!busybox-1.15.2",
+      "tree": "6a9b4066dcfb1ff876c729dee00e81e1173f7905",
+      "version": "1.15.2",
+      "commit": "96451e525bd217ff6094542152f6e77a13463030"
+    },
+    {
+      "project": "iproute2",
+      "path": "publication/src/iproute2/iproute2-3.1.0.tar.bz2!iproute2-3.1.0",
+      "tree": "fe077fc9ca62ddbb0e3ee4cf6b6be72e0200b627",
+      "commit": "34dec134f67102ae3207acdc81c76dfffb499688"
+    },
+    {
+      "project": "linux",
+      "path": "publication/src/linux/extracted/linux-2.6.36",
+      "tree": "77fe912b71d5d9b1e1a31ab356207d94ab6dbb8d",
+      "version": "2.6.36",
+      "profile": "shipped",
+      "commit": "5371b52c98cf215ac86a88d4084f0452b46c39bd"
+    },
+    {
+      "project": "linux",
+      "path": "publication/src/linux/linux-2.6.36.tar.bz2!linux-2.6.36",
+      "tree": "579865877539ddc598d6b5916cb509e85a972268",
+      "version": "2.6.36",
+      "profile": "mips/malta_defconfig",
+      "commit": "7dcd3fdabb385c894e5ff1e2ed033e7b39d72c90"
+    },
+    {
+      "project": "linux",
+      "path": "publication/src/mipsel-ea7300-mtk-gcc463/buildroot-gcc463-src.tar.bz2!buildroot-gcc463-src/dl/linux-2.6.36.tar.bz2!linux-2.6.36",
+      "tree": "579865877539ddc598d6b5916cb509e85a972268",
+      "version": "2.6.36",
+      "profile": "mips/malta_defconfig",
+      "commit": "b7d425c839ae0e581b2651b2cfd84b29915cc4ab"
+    },
+    {
+      "project": "linux",
+      "path": "publication/src/mipsel-ea7300-mtk-gcc463/extracted/buildroot-gcc463-src/dl/linux-2.6.36.tar.bz2!linux-2.6.36",
+      "tree": "579865877539ddc598d6b5916cb509e85a972268",
+      "version": "2.6.36",
+      "profile": "mips/malta_defconfig",
+      "commit": "ca4145822c26a9960f7912c76235e8bef25aaaee"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "c852ee903eb5c49b02cd73f53873e0bab2e915c5"
+}
