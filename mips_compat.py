@@ -17,8 +17,9 @@ for page in (Path('arch/mips/mm/page.c'), Path('arch/mips/mm/pg-r4k.c')):
         print('Emitting assembler aliases for generated MIPS page functions',n)
         page.write_bytes(text.encode('latin1'))
 
-delay=Path('include/asm-mips/delay.h')
-if delay.is_file() and not delay.is_symlink():
+for delay in (Path('include/asm-mips/delay.h'), Path('arch/mips/include/asm/delay.h')):
+    if not delay.is_file() or delay.is_symlink():
+        continue
     text=delay.read_bytes().decode('latin1')
     # GCC removed the h constraint. Compute the high word of the same
     # unsigned product when building a 32-bit target.

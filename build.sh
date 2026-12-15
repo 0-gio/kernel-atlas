@@ -119,6 +119,9 @@ __asm__(".set hardfloat");
 #endif
 HEADER
         export KAFLAGS="-include $work/legacy-fpu.h" KCFLAGS="-include $work/legacy-fpu.h"
+        if [[ -f arch/mips/kernel/r4k_switch.S ]]; then
+            sed -i '/^[[:space:]]*fpu_save_double /i.set hardfloat' arch/mips/kernel/r4k_switch.S
+        fi
         if [[ -f arch/mips/kernel/r4k_fpu.S ]]; then
             sed -i '/^LEAF(_save_fp_context)/i.set hardfloat' arch/mips/kernel/r4k_fpu.S
         fi
@@ -205,7 +208,7 @@ HEADER
         fi
     done
     # Early AVM wrapper directories store Linux-facing headers alongside drivers.
-    for h in drivers/char/avm_{new,power}/linux_avm_*.h drivers/net/avm_cpmac/linux_avm_cpmac.h drivers/char/avm_new/linux_ar7wdt.h drivers/isdn/capi_oslib/linux_*.h drivers/char/avm_net_trace/avm_net_trace*.h; do
+    for h in drivers/char/avm_{new,power}/linux_avm_*.h drivers/net/avm_cpmac/linux_{avm_cpmac,adm_reg}.h drivers/char/ubik2/linux_ubik2_interface.h drivers/char/avm_new/linux_ar7wdt.h drivers/isdn/capi_oslib/linux_*.h drivers/char/avm_net_trace/avm_net_trace*.h; do
         dest=include/linux/$(basename "$h" | sed 's/^linux_//')
         if [[ -f "$h" && ! -e "$dest" ]]; then cp --remove-destination "$h" "$dest"; fi
     done
@@ -271,6 +274,7 @@ HEADER
             fi
             sed -i '/^ALL_SUB_DIRS.*:=/s/$(subdir-m) $(subdir-n) $(subdir-)//' Rules.make
             kmake dep "${modules[@]}" ;;
+        3.4.11) kmake oldnoconfig ;;
         2.6.*|3.4.*) kmake oldconfig < <(yes '');;
         *) kmake olddefconfig ;;
     esac
@@ -322,6 +326,11 @@ busybox)
     else
         echo 'No unique external configuration. Using host defconfig.'
         make defconfig
+    fi
+    if [[ $(get version) == 1.8.2 ]] && grep -qx CONFIG_FEATURE_2_4_MODULES=y .config; then
+        # Modern libc no longer provides create_module or query_module.
+        sed -i -E 's/^(CONFIG_FEATURE_(2_4_MODULES|QUERY_MODULE_INTERFACE))=y/# \1 is not set/' .config
+        make oldconfig < <(yes '')
     fi
     if [[ -f Rules.mak ]]; then
         # This early insmod implementation does not support x86-64.
