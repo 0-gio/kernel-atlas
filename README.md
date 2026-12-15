@@ -1,10 +1,10 @@
 # Kernel Atlas
 
-Read the [mission](MISSION.md) and browse the [AVM inventory](archives.csv).
+Read the [mission](MISSION.md) and browse the [AVM inventory](archives.csv) or [router builds by model](ROUTERS.md).
 Browse [CI results](RESULTS.md) or download the [source and job index](results.csv).
 The [Linux triage](TRIAGE.md) lists fixes, remaining blockers and extra source files used by CI.
 Each [release record](releases) links the archive to commits in the component repositories.
-An inventory entry alone says only that AVM listed the file. Versions are filename hints.
+An inventory entry identifies a source publication. Versions may be filename hints.
 A missing component means the extractor did not identify a full source tree.
 
 ## Verify a publication
@@ -42,7 +42,7 @@ executable bits and symlinks. Archive ordering, owner, timestamps and empty
 directories are outside the tree. The first 12 hex digits of SHA-256 over the URL
 identify the publication.
 
-For new imports, refresh the inventory with `python3 discover.py > archives.csv`
+For new AVM imports, refresh the inventory with `python3 discover.py > archives.csv`
 and commit the tools and inventory first. Use sibling component repositories.
 Start their imports and packages branches at the published main and packages tips
 where available. Run `python3 publish.py data/ID.json` with extraction output saved
@@ -78,14 +78,15 @@ The adjustments in build.sh apply only to temporary checkouts. They may change
 available applets, omit separate userspace helpers and modules, or adapt build
 rules to the compiler. See each job's revision for the exact changes.
 
-Run `python3 report.py` with the GitHub CLI to refresh the results. This reads
+Run `python3 report.py` with the GitHub CLI to refresh both reports. This reads
 Actions jobs and saves the index and new build diagnostics locally. It does not launch builds.
 With full Git history, run `python3 check_inputs.py` to check the inventory,
 configuration digests and shared build inputs against the recorded CI revisions.
 
 ## Router comparisons
 
-[Router inventory](routers.csv) covers 104 model and revision entries. The
+Browse [kernel checks by model](ROUTERS.md) or [all router components and jobs](router-results.csv).
+The [router inventory](routers.csv) covers 104 model and revision entries. The
 GPL source URL groups them into disclosures. Match distinguishes secondary
 chips and related families from the same chip. Hardware data adapted from
 TechInfoDepot, WikiDevi and OpenWrt via [DeviceCode](https://github.com/armijnhemel/devicecode-data/blob/138e8afdef93488a430cbf9d62cd0ef84e4e1e7f/LICENSE.md).
@@ -97,7 +98,8 @@ the record. With the same sibling repositories as above, save the archive
 as ID.arc and run `python routers.py ID.arc` to inspect extraction before
 publication. A GitHub source mirror is pinned by commit. Shared archives
 have one record with all model names. Run verify.py as above to compare
-component trees. The imported source may be an unpatched package inside
+component trees and compilation profiles. The imported source may be an
+unpatched package inside
 an SDK. A component profile names the supplied architecture config used
 for a compilation check or `shipped` for an included .config. Reference
 board builds and host utility builds do not verify device firmware.
@@ -122,3 +124,9 @@ missing from the kernel.org tarball. The Linux snapshot is the candidate
 base. Its package commit holds the separate SDK inputs. CI stops at the
 first failed patch so a pristine upstream build cannot count as a router
 kernel. The two RouterOS checks share one snapshot across ARM and MIPS.
+
+For Lantiq records with `linked_files`, the kernel snapshot preserves links
+into the parent SDK. `linked_sources.py` matches each link against a regular
+file at the corresponding path in the same archive. The Linux
+[packages branch](https://github.com/0-gio/linux/tree/packages) stores these files. CI checks the package tree and replaces the
+links inside its temporary checkout. Verification repeats the lookup.
