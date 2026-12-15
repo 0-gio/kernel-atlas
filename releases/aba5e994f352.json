@@ -1,0 +1,48 @@
+{
+  "vendor": "Linksys",
+  "url": "https://downloads.linksys.com/support/assets/gpl/MR8300_v1.1.10.210186.tar.gz",
+  "download": "https://downloads.linksys.com/support/assets/gpl/MR8300_v1.1.10.210186.tar.gz",
+  "version": "MR8300_v1.1.10.210186.tar.gz",
+  "bytes": "409768668",
+  "models": [
+    "MR8300"
+  ],
+  "chips": [
+    "IPQ4019"
+  ],
+  "model": "MR8300",
+  "sha256": "1e656d7cd57b1f5f3da6a764093c5d60be9aee1cf3959b0afaf768d6b1b1890a",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "publication/src/busybox/busybox-1.25.1.tar.bz2!busybox-1.25.1",
+      "tree": "a21af52c6c5ca600de2033858fa7a399e6af92c1",
+      "version": "1.25.1",
+      "commit": "f8b5256bfbbd5cb5c083a9dde243926ca586973c"
+    },
+    {
+      "project": "iproute2",
+      "path": "publication/src/iproute2/iproute2-3.11.0.tar.xz!iproute2-3.11.0",
+      "tree": "8db23011f3a244c75d97f75cc291b7fbd82ad0c1",
+      "commit": "79e7f3bcd28729522835b1825f8d14d1e7ef61d8"
+    },
+    {
+      "project": "linux",
+      "path": "publication/src/linux/linux-3.14.77.tar.xz!linux-3.14.77",
+      "tree": "a7b6d9cb276236c8851ffdf4be3dc6644b7aea4d",
+      "version": "3.14.77",
+      "profile": "arm/multi_v7_defconfig",
+      "commit": "aa4d95cba689065134c794a26dde12b1d811f662"
+    },
+    {
+      "project": "u-boot",
+      "path": "publication/src/uboot-envtools/u-boot-2013.10.tar.bz2!u-boot-2013.10",
+      "tree": "ed2b3e6d1dee83e66b7d87db013630c70a24f873",
+      "version": "2013.10",
+      "profile": "qemu_mips_config",
+      "commit": "d56135ecfd567912dd73bc3a556edcfec335f13c"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "10a62635202616dd4ecfc581ef4799cef526730c"
+}

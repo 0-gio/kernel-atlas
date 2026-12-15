@@ -1,0 +1,56 @@
+{
+  "vendor": "ASUS",
+  "url": "https://dlcdnets.asus.com/pub/ASUS/wireless/Lyra_Voice/GPL_MAP_AC2200V_300438448250.zip?model=Lyra%20Voice",
+  "download": "https://dlcdnets.asus.com/pub/ASUS/wireless/Lyra_Voice/GPL_MAP_AC2200V_300438448250.zip?model=Lyra%20Voice",
+  "version": "3.0.0.4.384_48250",
+  "bytes": "1055355008",
+  "models": [
+    "Lyra Voice"
+  ],
+  "chips": [
+    "IPQ4019"
+  ],
+  "model": "Lyra Voice",
+  "sha256": "e2e0dd0178ba02034ea7fb88d6f37342f08ee1a686e8d60db5ae245562cc80ea",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL_MAP_AC2200V_300438448250/GPL_MAP-AC2200V_3.0.0.4.384.48250-g51da0d2.tgz!asuswrt/release/src/router/busybox-1.17.4",
+      "tree": "4da902f4b07a4f82d7f2a2615124bf1dc8e6ff28",
+      "version": "1.17.4",
+      "commit": "49b3d0f2c18cf447de24f917dcc9be29c234c433"
+    },
+    {
+      "project": "iproute2",
+      "path": "GPL_MAP_AC2200V_300438448250/GPL_MAP-AC2200V_3.0.0.4.384.48250-g51da0d2.tgz!asuswrt/release/src/router/iproute2-3.x",
+      "tree": "3217e9b0680b103b3a769de620b3ce30ccbb45fb",
+      "commit": "315bfffdcb4161e4a15a37eb30868222dc0f1513"
+    },
+    {
+      "project": "linux",
+      "path": "GPL_MAP_AC2200V_300438448250/GPL_MAP-AC2200V_3.0.0.4.384.48250-g51da0d2.tgz!asuswrt/release/src-qca-dakota/linux/linux-3.14.x",
+      "tree": "20ce5f5dda463e33ff3423c5dfefe1760b1100ce",
+      "version": "3.14.77",
+      "profile": "config_base",
+      "commit": "9123f2717a233dbb0ebcfff97a35bb58c9de8810"
+    },
+    {
+      "project": "u-boot",
+      "path": "GPL_MAP_AC2200V_300438448250/GPL_MAP-AC2200V_3.0.0.4.384.48250-g51da0d2.tgz!asuswrt/release/src-qca-dakota/asustools/u-boot-2013.07-rc1",
+      "tree": "53de19b987272633e71bf97ca941c8c7dbbc4bd7",
+      "version": "2013.07",
+      "profile": "qemu_mips_config",
+      "commit": "ab4c15f2125821edb921e923309f18e11f6fe681"
+    },
+    {
+      "project": "u-boot",
+      "path": "GPL_MAP_AC2200V_300438448250/GPL_MAP-AC2200V_3.0.0.4.384.48250-g51da0d2.tgz!asuswrt/release/src-qca-dakota/uboot-1.0",
+      "tree": "8574f911f1b48e571edac3fad57d24ced88dcf7b",
+      "version": "2012.07",
+      "profile": "ipq40xx_cdp_config",
+      "commit": "e64ccf18fe8f2371f42d53bd1e4aa57c83615b0a"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "10a62635202616dd4ecfc581ef4799cef526730c"
+}

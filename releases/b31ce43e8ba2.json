@@ -1,0 +1,70 @@
+{
+  "vendor": "TP-Link",
+  "url": "https://static.tp-link.com/resources/gpl/GPL_TD-W8970.tar.gz",
+  "download": "https://static.tp-link.com/resources/gpl/GPL_TD-W8970.tar.gz",
+  "version": "GPL_TD-W8970.tar.gz",
+  "bytes": "367404085",
+  "models": [
+    "TD-W8970 v1"
+  ],
+  "chips": [
+    "PSB 80910"
+  ],
+  "model": "TD-W8970 v1",
+  "sha256": "9db327d4912d77359cb5869fe969131a0014f4fb1a8586b676e88adfbb7a8f97",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL_TD-W8970/apps/public/busybox-1.19.2",
+      "tree": "a700356f84035ef8e49b4cb12f03da3c9a59df92",
+      "version": "1.19.2",
+      "commit": "8ba33bb13bff63c0734009e3ec0d4c6e2e1ecb4f"
+    },
+    {
+      "project": "iproute2",
+      "path": "GPL_TD-W8970/apps/public/iproute2-2.6.24-rc7",
+      "tree": "9f6417390268715d9d17ca29d1d7e7138c5d6b17",
+      "commit": "757e5ef7b58c71020a5ba98473317182583c04f1"
+    },
+    {
+      "project": "iproute2",
+      "path": "GPL_TD-W8970/apps/public/iproute2-2.6.39",
+      "tree": "2bbc62fb5f51426df7bbc74f70a16d385e47eb0b",
+      "commit": "55f262ea0306bde872cbed2e245b47d3c713f497"
+    },
+    {
+      "project": "linux",
+      "path": "GPL_TD-W8970/lantiq/build_dir/linux-ltqcpe_2_6_32_LANTIQ/linux-2.6.32.32",
+      "tree": "df070a8a80068955afbe439d0783e12764987b29",
+      "version": "2.6.32",
+      "profile": "shipped",
+      "commit": "e37d1d6e9a753c34769f9da5a8c9854302f7b3dc"
+    },
+    {
+      "project": "linux",
+      "path": "GPL_TD-W8970/lantiq/dl/linux-2.6.32.32.tar.bz2!linux-2.6.32.32",
+      "tree": "93ac7c7bac5833f8c55364f71b1cba7cc7174cab",
+      "version": "2.6.32",
+      "profile": "mips/malta_defconfig",
+      "commit": "eba3bc9fc1b228392fb2ab1d57ffc33d584cb15d"
+    },
+    {
+      "project": "u-boot",
+      "path": "GPL_TD-W8970/lantiq/build_dir/linux-ltqcpe_2_6_32_LANTIQ/u-boot-2010.06",
+      "tree": "1182b1e4ca501fb0a0acfde2132c0e0ed61d9c64",
+      "version": "2010.06",
+      "profile": "qemu_mips_config",
+      "commit": "41907a3f5b52641603b459d29b87093d779a44b3"
+    },
+    {
+      "project": "u-boot",
+      "path": "GPL_TD-W8970/lantiq/dl/u-boot-2009.11.tar.bz2!u-boot-2009.11",
+      "tree": "6054bd3b3a70c5f40cd6354e879837a62e8ad5ff",
+      "version": "2009.11",
+      "profile": "qemu_mips_config",
+      "commit": "c7ec71cadf5438b79dba994124fb76699f438175"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "10a62635202616dd4ecfc581ef4799cef526730c"
+}

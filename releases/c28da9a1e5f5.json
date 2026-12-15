@@ -1,0 +1,56 @@
+{
+  "vendor": "ASUS",
+  "url": "https://dlcdnets.asus.com/pub/ASUS/wireless/RT-ACRH17/GPL_RT_ACRH17_300438252517.zip?model=RT-ACRH17",
+  "download": "https://dlcdnets.asus.com/pub/ASUS/wireless/RT-ACRH17/GPL_RT_ACRH17_300438252517.zip?model=RT-ACRH17",
+  "version": "3.0.0.4.382.52517",
+  "bytes": "598582858",
+  "models": [
+    "RT-ACRH17"
+  ],
+  "chips": [
+    "IPQ4019"
+  ],
+  "model": "RT-ACRH17",
+  "sha256": "9bafda0da964cee9bf3b363a1d35e9264cf1fa10075567b6f21ce374eccd8d55",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL_RT-AC82U_3.0.0.4.382.52517-gb4d36a6.tgz!asuswrt/release/src/router/busybox-1.17.4",
+      "tree": "0fd3c7675543e5796c1cf574c94883d22ab3d5cd",
+      "version": "1.17.4",
+      "commit": "59992e1e36b4a33b7c392897a00576334fd0cb4a"
+    },
+    {
+      "project": "iproute2",
+      "path": "GPL_RT-AC82U_3.0.0.4.382.52517-gb4d36a6.tgz!asuswrt/release/src/router/iproute2-3.x",
+      "tree": "1a5a710353e32ccb188d0ec0d57cd43762934b6f",
+      "commit": "38558f546240f789a5233f35ac3a197ac5467498"
+    },
+    {
+      "project": "linux",
+      "path": "GPL_RT-AC82U_3.0.0.4.382.52517-gb4d36a6.tgz!asuswrt/release/src-qca-dakota/linux/linux-3.14.x",
+      "tree": "8d7258f1f07e5189312db64028f2c65f31abb645",
+      "version": "3.14.77",
+      "profile": "config_base",
+      "commit": "5b90b5f2e29ec4ddce98cb92c4233eab2994ebeb"
+    },
+    {
+      "project": "u-boot",
+      "path": "GPL_RT-AC82U_3.0.0.4.382.52517-gb4d36a6.tgz!asuswrt/release/src-qca-dakota/asustools/u-boot-2013.07-rc1",
+      "tree": "53de19b987272633e71bf97ca941c8c7dbbc4bd7",
+      "version": "2013.07",
+      "profile": "qemu_mips_config",
+      "commit": "25531043b490e912ee01d014f897a932dc51a9f1"
+    },
+    {
+      "project": "u-boot",
+      "path": "GPL_RT-AC82U_3.0.0.4.382.52517-gb4d36a6.tgz!asuswrt/release/src-qca-dakota/uboot-1.0",
+      "tree": "eb35b281959f43d69f6f4c1079e0bf2623de1a6b",
+      "version": "2012.07",
+      "profile": "ipq40xx_cdp_config",
+      "commit": "48dc7a3932e9b226da1a004aa8677a1e033d5989"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "10a62635202616dd4ecfc581ef4799cef526730c"
+}

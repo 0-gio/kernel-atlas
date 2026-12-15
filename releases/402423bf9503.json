@@ -1,0 +1,48 @@
+{
+  "vendor": "Linksys",
+  "url": "https://downloads.linksys.com/support/assets/gpl/EA8100v2_2.0.4.209758.tgz",
+  "download": "https://downloads.linksys.com/support/assets/gpl/EA8100v2_2.0.4.209758.tgz",
+  "version": "EA8100v2_2.0.4.209758.tgz",
+  "bytes": "386206108",
+  "models": [
+    "EA8100 v2"
+  ],
+  "chips": [
+    "MT7621AT"
+  ],
+  "model": "EA8100 v2",
+  "sha256": "25202a815d027629b357b3a88e4db792ea66115ce8f031ecf71e166657d77883",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "publication/src/busybox/busybox-1.15.2.tar.bz2!busybox-1.15.2",
+      "tree": "6a9b4066dcfb1ff876c729dee00e81e1173f7905",
+      "version": "1.15.2",
+      "commit": "f09b469d44028b969cbfc4dedab30e031a528df8"
+    },
+    {
+      "project": "iproute2",
+      "path": "publication/src/iproute2/iproute2-3.1.0.tar.bz2!iproute2-3.1.0",
+      "tree": "fe077fc9ca62ddbb0e3ee4cf6b6be72e0200b627",
+      "commit": "0ac790a2bb43bc2c8666655b9d7b1b65167c2f62"
+    },
+    {
+      "project": "linux",
+      "path": "publication/src/linux/linux-2.6.36.tar.bz2!linux-2.6.36",
+      "tree": "579865877539ddc598d6b5916cb509e85a972268",
+      "version": "2.6.36",
+      "profile": "mips/malta_defconfig",
+      "commit": "a984cf02f4a98acd94aa4c6ccd1cc2f71b8ed3af"
+    },
+    {
+      "project": "linux",
+      "path": "publication/src/mipsel-ea7300-mtk-gcc463/buildroot-gcc463-src.tar.bz2!buildroot-gcc463-src/dl/linux-2.6.36.tar.bz2!linux-2.6.36",
+      "tree": "579865877539ddc598d6b5916cb509e85a972268",
+      "version": "2.6.36",
+      "profile": "mips/malta_defconfig",
+      "commit": "1f00190925b9c5ad9d53335bdbee792579966128"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "10a62635202616dd4ecfc581ef4799cef526730c"
+}

@@ -1,0 +1,37 @@
+{
+  "vendor": "Teltonika",
+  "url": "https://firmware.teltonika-networks.com/7.27/RUTX/RUTX_R_SDK_00.07.27.tar.gz",
+  "download": "https://firmware.teltonika-networks.com/7.27/RUTX/RUTX_R_SDK_00.07.27.tar.gz",
+  "version": "RUTX 00.07.27",
+  "bytes": "550090040",
+  "models": [
+    "RUTX08",
+    "RUTX09",
+    "RUTX10",
+    "RUTX11",
+    "RUTX12",
+    "RUTX14",
+    "RUTX50",
+    "RUTXR1"
+  ],
+  "chips": [
+    "IPQ4018"
+  ],
+  "model": "RUTX08, RUTX09, RUTX10, RUTX11, RUTX12, RUTX14, RUTX50, RUTXR1",
+  "sha256": "1cfc0e051d4fddbe59556ba223ddaf021a75385f4d0088eecd38d6abb15f6c83",
+  "components": [
+    {
+      "project": "linux",
+      "path": "assets/kernel-src",
+      "tree": "ab69bd7d5d8abf691bd3bc68dd8326fd4460e100",
+      "version": "6.6.137",
+      "profile": "rutx",
+      "config": "6bd0539a759573ba156ed5b4857e914481bb06a291e39ef0d0439a87a56e9e64",
+      "commit": "2a0449d7433a5ea369515520ae88a03b5c193d80"
+    }
+  ],
+  "configs": {
+    "assets/kernel_defconfig": "6bd0539a759573ba156ed5b4857e914481bb06a291e39ef0d0439a87a56e9e64"
+  },
+  "atlas_revision": "10a62635202616dd4ecfc581ef4799cef526730c"
+}

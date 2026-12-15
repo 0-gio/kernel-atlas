@@ -1,0 +1,48 @@
+{
+  "vendor": "ASUS",
+  "url": "https://dlcdnets.asus.com/pub/ASUS/wireless/RT-AX53U/GPL_RT_AX53U_300438669196.zip?model=RT-AX53U",
+  "download": "https://dlcdnets.asus.com/pub/ASUS/wireless/RT-AX53U/GPL_RT_AX53U_300438669196.zip?model=RT-AX53U",
+  "version": "3.0.0.4.386_69196",
+  "bytes": "1137127296",
+  "models": [
+    "RT-AX53U"
+  ],
+  "chips": [
+    "MT7621AT"
+  ],
+  "model": "RT-AX53U",
+  "sha256": "ef933e28f45e8bdd46b8287caf714627b5e7fdb14b20b77438aa90333d5da310",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL_RT-AX53U_3.0.0.4.386.69196-g13d8e95.tgz!asuswrt/release/src/router/busybox",
+      "tree": "dae6a374e3c7bf818954d2009b29b388f8a8d253",
+      "version": "1.25.1",
+      "commit": "4255c0c44b6bf9b59c99a4ae879b88e920e3c9ec"
+    },
+    {
+      "project": "iproute2",
+      "path": "GPL_RT-AX53U_3.0.0.4.386.69196-g13d8e95.tgz!asuswrt/release/src/router/iproute2-5.18.0",
+      "tree": "1ca0f23bbd24cf45403732d47e2970d24ddd400a",
+      "commit": "37cd89caaab06f1958cf5807ba4c0c25c4a734fb"
+    },
+    {
+      "project": "linux",
+      "path": "GPL_RT-AX53U_3.0.0.4.386.69196-g13d8e95.tgz!asuswrt/release/src-ra-openwrt-4210/linux/linux-4.4.198",
+      "tree": "6233f6015195aa79fbe60e28f45ffcb380bda736",
+      "version": "4.4.198",
+      "profile": "shipped",
+      "commit": "0a745cc6e16a18ff3f49ee66ee1de13b97449fae"
+    },
+    {
+      "project": "u-boot",
+      "path": "GPL_RT-AX53U_3.0.0.4.386.69196-g13d8e95.tgz!asuswrt/release/src-ra-openwrt-4210/asustools/u-boot-2014.10",
+      "tree": "a92b1879a84f8f786fe47eebd0c054030adbf800",
+      "version": "2014.10",
+      "profile": "qemu_mips_defconfig",
+      "commit": "ec821555d584987fcdedacb887f2820e36f2c3d6"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "10a62635202616dd4ecfc581ef4799cef526730c"
+}

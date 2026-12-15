@@ -1,0 +1,56 @@
+{
+  "vendor": "ASUS",
+  "url": "https://dlcdnets.asus.com/pub/ASUS/wireless/Lyra/GPL_MAP_AC2200_300438446249.zip?model=Lyra",
+  "download": "https://dlcdnets.asus.com/pub/ASUS/wireless/Lyra/GPL_MAP_AC2200_300438446249.zip?model=Lyra",
+  "version": "3.0.0.4.384.46249",
+  "bytes": "587915036",
+  "models": [
+    "Lyra"
+  ],
+  "chips": [
+    "IPQ4019"
+  ],
+  "model": "Lyra",
+  "sha256": "017d3045e17163b8ecd1c5b49e4b29615467f41273a9963cb1ca1a4c4ed864fe",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL_MAP-AC2200_3.0.0.4.384.46249-g97d05bb.tgz!asuswrt/release/src/router/busybox-1.17.4",
+      "tree": "d323abde561f61387eec232717548837d7c0d725",
+      "version": "1.17.4",
+      "commit": "8d2f5da06395dd1cf5230be0bc55947cbd065a4b"
+    },
+    {
+      "project": "iproute2",
+      "path": "GPL_MAP-AC2200_3.0.0.4.384.46249-g97d05bb.tgz!asuswrt/release/src/router/iproute2-3.x",
+      "tree": "3217e9b0680b103b3a769de620b3ce30ccbb45fb",
+      "commit": "a0b9fb806fc7d7e31ef11c0b116123290a182445"
+    },
+    {
+      "project": "linux",
+      "path": "GPL_MAP-AC2200_3.0.0.4.384.46249-g97d05bb.tgz!asuswrt/release/src-qca-dakota/linux/linux-3.14.x",
+      "tree": "3c9ba96784257393a1dfdd441d7d925d0e549c4d",
+      "version": "3.14.77",
+      "profile": "config_base",
+      "commit": "3ff1e5aa16dfcf1c2a6d00588156cc4b744f9eb5"
+    },
+    {
+      "project": "u-boot",
+      "path": "GPL_MAP-AC2200_3.0.0.4.384.46249-g97d05bb.tgz!asuswrt/release/src-qca-dakota/asustools/u-boot-2013.07-rc1",
+      "tree": "53de19b987272633e71bf97ca941c8c7dbbc4bd7",
+      "version": "2013.07",
+      "profile": "qemu_mips_config",
+      "commit": "d8e6ded2e6f40965c8b7c86031999f6860e1a1d1"
+    },
+    {
+      "project": "u-boot",
+      "path": "GPL_MAP-AC2200_3.0.0.4.384.46249-g97d05bb.tgz!asuswrt/release/src-qca-dakota/uboot-1.0",
+      "tree": "d298e8c1e65b230f8feae4c290966a0ff49ccd69",
+      "version": "2012.07",
+      "profile": "ipq40xx_cdp_config",
+      "commit": "ef89baf754e6d6a2d57e125f753a5c3db381f1ad"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "10a62635202616dd4ecfc581ef4799cef526730c"
+}
