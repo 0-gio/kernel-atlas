@@ -1,0 +1,77 @@
+{
+  "model": "fritzbox-3490",
+  "version": "06.80",
+  "bytes": "698215583",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-3490/FRITZ.Box_Fon_WLAN_3490_source-files.06.80.tar.gz",
+  "sha256": "2641b31d3b1ff9bb8f59f83803daa22ddd0364d1fd1e8b3f154fb188d2041eb4",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL/GPL-gcc.tar.gz!dl/busybox-1.22.1.tar.bz2!busybox-1.22.1",
+      "tree": "7af6bb6ec050f00d078f65fc9263381f65fb9bd3",
+      "version": "1.22.1",
+      "commit": "9f3af212c12e3ed78873c1c47b6d7b98d1818a75"
+    },
+    {
+      "project": "busybox",
+      "path": "GPL/GPL-wlan.tar.gz!sub_project6/busybox-1.01",
+      "tree": "b6fcae9df4611a45d7b46f5e110a9ad9a36f66f7",
+      "commit": "0a7d576370eab3c57ee5f86118e06cacb5c14748"
+    },
+    {
+      "project": "linux",
+      "path": "GPL/GPL-gcc.tar.gz!dl/linux-3.10.53.tar.xz!linux-3.10.53",
+      "tree": "b7810ecf5c11172c04f3c84f9b22e18b20506a81",
+      "version": "3.10.53",
+      "commit": "f8c0f784735fe3ab1194b311fced50395ee98926",
+      "publication_revision": "ffef69593bbad96b5642b3c5d019398e05084b43"
+    },
+    {
+      "project": "linux",
+      "path": "GPL/GPL-release_kernel.tar.gz!linux-3.10",
+      "tree": "c846eb05b48db5bc6480f393cf77d8ea5f7d42f5",
+      "version": "3.10.73",
+      "commit": "1d5e8e03d1ba1373f6a19a82a053a30af1769f37",
+      "publication_revision": "ffef69593bbad96b5642b3c5d019398e05084b43"
+    },
+    {
+      "project": "linux",
+      "path": "GPL/GPL-wlan.tar.gz!sub_project6/buildroot-2009.08/dl/linux-2.6.30.5.tar.bz2!linux-2.6.30.5",
+      "tree": "7ec81a3b326f1dc63139fcab27f0c5eeeffde38b",
+      "version": "2.6.30",
+      "commit": "96967668fa459809cb95aaec56d34ef49c9ad691",
+      "publication_revision": "ffef69593bbad96b5642b3c5d019398e05084b43"
+    },
+    {
+      "project": "linux",
+      "path": "GPL/GPL-wlan.tar.gz!sub_project6/buildroot-2009.08/dl/linux-2.6.31.tar.bz2!linux-2.6.31",
+      "tree": "5caecfdd9edab50789483eb96009e9faf5f1b241",
+      "version": "2.6.31",
+      "commit": "14ea7f59f85e5957668b84ff210e256294e4fe1a",
+      "publication_revision": "ffef69593bbad96b5642b3c5d019398e05084b43"
+    }
+  ],
+  "configs": {
+    "GPL/GPL-gcc.tar.gz!busybox.config.ar10": "98518863bac1445e3728137501c8fea1f5f3dad0f26471ccc1c336b01ccc6a1f",
+    "GPL/GPL-gcc.tar.gz!busybox.config.ar9": "69fb56123ff6cef0e7f82da858988fb5e2752fa74870de6b3519bba023466a7b",
+    "GPL/GPL-gcc.tar.gz!busybox.config.arm1176": "d7c548d0587831a7354cd095af3d6097fb291cf0c8e9dcce26765332b5634362",
+    "GPL/GPL-gcc.tar.gz!busybox.config.armp6": "b626d4aa76fb6116337ab8c22dc3524d514c382ede908f0040cf2834ba753386",
+    "GPL/GPL-gcc.tar.gz!busybox.config.cortexa9": "94d3b8c19f937e53d0a87a3a663385618a8c38a891df2fdb4977898116ff953b",
+    "GPL/GPL-gcc.tar.gz!busybox.config.drgfly": "1598a1940a1ee97280780daffbad5e76be5093aee4c682ca440de7a1135afe71",
+    "GPL/GPL-gcc.tar.gz!busybox.config.hbee": "6c1fd24a96856e5435a9067ac87f1664731a02f726a302e7d4ba4a10175cd81a",
+    "GPL/GPL-gcc.tar.gz!busybox.config.iks": "378e50f6beae349fdaa77ca6165961d86134b0f295c34f95106acfcb96628f3f",
+    "GPL/GPL-gcc.tar.gz!busybox.config.iks34": "bdc4e68ace3ea44b65515b657c5ac0b4fe50c76c342a85feb5716acc88006276",
+    "GPL/GPL-gcc.tar.gz!busybox.config.scrpn": "1598a1940a1ee97280780daffbad5e76be5093aee4c682ca440de7a1135afe71",
+    "GPL/GPL-gcc.tar.gz!busybox.config.ur8": "fb992bcc2beab57c8d08dce4fd89019fa5ebca532c6f6bb48b4b317dc67866e8",
+    "GPL/GPL-gcc.tar.gz!busybox.config.virian": "fffeb6de913b9d69d4c5c4c9dc3d265070680c223e6c7a84621a352519533261",
+    "GPL/GPL-gcc.tar.gz!busybox.config.vr9": "cb9244b0ced0918b896bbfe85cd02a6ae0b4671d117c474cc464a1431d2e65c7",
+    "GPL/GPL-gcc.tar.gz!busybox.config.wasp": "faf7c71d898a23b6981e1bf0fdc36ee897ac326b7198406a4a3efa778a2badf7",
+    "GPL/GPL-gcc.tar.gz!busybox.config.x86": "16e6fc12ef11e41ce8dccfb7c097fb51fb829228dac3a111e45549ac0b8d6a6d",
+    "GPL/GPL-wlan.tar.gz!sub_project6/buildroot-2009.08/target/device/AMD/DBAu1500/busybox.config": "ef12b3a7eb10b3aa02c72408e83de232034f6d5960b50ca738652ff99a091ab9",
+    "GPL/GPL-wlan.tar.gz!sub_project6/buildroot-2009.08/target/device/AMD/DBAu1500/linux.config": "96e2ff1db76be01a3f7611519075a58d69e138a7cf8e65ec7712df27518ea79d",
+    "GPL/GPL-wlan.tar.gz!sub_project6/buildroot-2009.08/target/device/Atmel/root/busybox.config": "572e8359b24710bb7d852a63da0658ac6ddc5dd9bd214e0aa5c477c1fd81f50f",
+    "GPL/GPL-wlan.tar.gz!sub_project6/buildroot-2009.08/target/device/KwikByte/kb9202/busybox.config": "163514ab8c3d1dfefb082a8f4b68f088665e9db4beddfe7bc12b8f8278b440ca",
+    "GPL/GPL-wlan.tar.gz!sub_project6/buildroot-2009.08/target/device/valka/v100sc2/busybox.config": "100d193e42fb7e01055096b6c44e5029f0070f21518d93bb76872a83e276a940"
+  },
+  "atlas_revision": "9a68fa76860ecb54a53c9568a1801c15fdb7c959"
+}

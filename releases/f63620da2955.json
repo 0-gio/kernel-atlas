@@ -1,0 +1,50 @@
+{
+  "model": "fritzbox-3370",
+  "version": "06.51",
+  "bytes": "396549066",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-3370/fritz_box_wlan_3370_source_files.06.51.tar.gz",
+  "sha256": "2e7dd42aeb9ea12d983f4661e1e7362d4f27e8618a50952698fdf017fea67f6b",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL/GPL-gcc.tar.gz!dl/busybox-1.22.1.tar.bz2!busybox-1.22.1",
+      "tree": "7af6bb6ec050f00d078f65fc9263381f65fb9bd3",
+      "version": "1.22.1",
+      "commit": "94677ffbb3d804c918d4f8ad39010f88d4e7939c"
+    },
+    {
+      "project": "linux",
+      "path": "GPL/GPL-gcc.tar.gz!dl/linux-3.10.53.tar.xz!linux-3.10.53",
+      "tree": "b7810ecf5c11172c04f3c84f9b22e18b20506a81",
+      "version": "3.10.53",
+      "commit": "99c19e7731bf72692804b221ecc0ee37088c481c",
+      "publication_revision": "ffef69593bbad96b5642b3c5d019398e05084b43"
+    },
+    {
+      "project": "linux",
+      "path": "GPL/GPL-release_kernel.tar.gz!linux-3.10",
+      "tree": "8da34a663c0553058e286957964ccf1b96aad450",
+      "version": "3.10.73",
+      "commit": "e28f703dbb2e8488a97c09db1daa1eea9caaf73e",
+      "publication_revision": "ffef69593bbad96b5642b3c5d019398e05084b43"
+    }
+  ],
+  "configs": {
+    "GPL/GPL-gcc.tar.gz!busybox.config.ar10": "c0220c28738beb23bda5f1677caf40dc422f3f0b943c27c5bd6daf26c1a422d9",
+    "GPL/GPL-gcc.tar.gz!busybox.config.ar9": "09c179a56898fa4fb30df4a89bd48d247bf7ad94b91f7eb44c218954dc4e8a0d",
+    "GPL/GPL-gcc.tar.gz!busybox.config.arm1176": "97bcd186b93b705e2886c981ae267d1e0040769eea25bcf406689217c0ba366f",
+    "GPL/GPL-gcc.tar.gz!busybox.config.armp6": "02d7e91c27f10feb793d2d588a2825f060bde608e0b8e75b3b62ab7fcd1d3fea",
+    "GPL/GPL-gcc.tar.gz!busybox.config.cortexa9": "5a35c3bbd01287bf2d058ddbb82c19e47bca3af2269fcb9599ded2cb1bbea8cb",
+    "GPL/GPL-gcc.tar.gz!busybox.config.drgfly": "f8ef358532848002d290c2f0b95258b3e33a35621ca6a7bef775551d003566e8",
+    "GPL/GPL-gcc.tar.gz!busybox.config.hbee": "46e526c82cd13a2f779651a75486370efcf9e5f23c17b891d6ace5020444d154",
+    "GPL/GPL-gcc.tar.gz!busybox.config.iks": "ecde96df8a7014150f538aeb57ff02c7d111d3c7c90db2ddf5eb825d194b2818",
+    "GPL/GPL-gcc.tar.gz!busybox.config.iks34": "b0ba59e8a7982c96a8d41b10740abdc388a26797283b773cd41f89045ab9cf78",
+    "GPL/GPL-gcc.tar.gz!busybox.config.scrpn": "f8ef358532848002d290c2f0b95258b3e33a35621ca6a7bef775551d003566e8",
+    "GPL/GPL-gcc.tar.gz!busybox.config.ur8": "3a314c9c828f67510c8db31ed66eda7cd29e4da75000484a3071bc45b9bdd461",
+    "GPL/GPL-gcc.tar.gz!busybox.config.virian": "0b1592589dfe959e028c23510c3e0939d88dbf846221c705c7151560249a39e5",
+    "GPL/GPL-gcc.tar.gz!busybox.config.vr9": "78510bbd5106dd3a67571a77172e444f12d09f4f4f1885aeeee74a52a721013c",
+    "GPL/GPL-gcc.tar.gz!busybox.config.wasp": "e5ade9728b3a3b3644156f5141774cedffaefb6f1f0e460a01bcb640e8f29cb4",
+    "GPL/GPL-gcc.tar.gz!busybox.config.x86": "e5393fee3e968189ad7dc04ad4f6e918590e64d372ad64bee5ece6613814a106"
+  },
+  "atlas_revision": "9a68fa76860ecb54a53c9568a1801c15fdb7c959"
+}
