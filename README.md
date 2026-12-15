@@ -1,6 +1,7 @@
 # Kernel Atlas
 
 Read the [mission](MISSION.md) and browse the [AVM inventory](archives.csv).
+Browse [CI results](RESULTS.md) or download the [source and job index](results.csv).
 Each [release record](releases) links the archive to commits in the component repositories.
 An inventory entry alone says only that AVM listed the file. Versions are filename hints.
 A missing component means the extractor did not identify a full source tree.
@@ -78,3 +79,5 @@ rules to the compiler. See each job's revision for the exact changes.
 
 Run `python3 report.py` with the GitHub CLI to refresh the results. This reads
 Actions jobs and writes the index locally. It does not launch builds.
+With full Git history, run `python3 check_inputs.py` to check the inventory,
+configuration digests and shared build inputs against the recorded CI revisions.
