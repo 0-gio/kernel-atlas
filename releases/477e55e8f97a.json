@@ -1,0 +1,49 @@
+{
+  "model": "fritzbox-6660-cable",
+  "version": "07.39",
+  "bytes": "575904783",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-6660-cable/source-files-FRITZ.Box_6660_Cable-arm-07.39-95784.tar.gz",
+  "sha256": "d234c1666858e5d868b496c99df00096a4ed3f52173ead99e7d7e99f308b3829",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "sources/busybox-1.29.3/busybox-1.29.3.tar.bz2!busybox-1.29.3",
+      "tree": "d5e6553813860efc2a32b3faceb608c14e15d183",
+      "version": "1.29.3",
+      "package": "1fdca24acfbf71367ebb59f3942c2965a857a2c8",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-install.sh-don-t-clobber-dangling-symlinks.patch",
+        "0004-udhcpc-check-that-4-byte-options-are-indeed-4-byte-closes-11506.patch",
+        "0005-udhcpc-when-decoding-DHCP_SUBNET-ensure-it-is-4-bytes-long.patch",
+        "0006-avm-telnetd.patch",
+        "0008-TFTP-support-for-Docsis-specification.patch"
+      ],
+      "commit": "8437aac4166f85c9b0f0322fc521d1c645204c0c",
+      "package_commit": "7089587ad31eb0770be97583a84f202a5524c3c3"
+    },
+    {
+      "project": "iproute2",
+      "path": "sources/iproute2",
+      "tree": "ca55893a7abb7554e6d142b896d6a41f9c1baba5",
+      "commit": "bd7c86ef6e38da51ef753083249eccd6980e81a8",
+      "cake_header": {
+        "commit": "d6211ba08537d273d7a14f2cdf62bb2631de7bdc",
+        "path": "net/avm_pa/include/uapi/avm/avm_pa/pkt_sched_cake.h",
+        "blob": "823b8c997e0679ed4c639de3888611fd509022e4"
+      }
+    },
+    {
+      "project": "linux",
+      "path": "sources/kernel/linux",
+      "tree": "f9ea735f50365b899a909c3e11b2405aa5fbf205",
+      "version": "4.9.279",
+      "commit": "d6211ba08537d273d7a14f2cdf62bb2631de7bdc"
+    }
+  ],
+  "configs": {
+    "conf/buildroot/busybox.config.armp7": "5b929b50dc100dd3691e9a74ac12f568c1ef944a67b9b76680c65ca5f5c8c662"
+  },
+  "atlas_revision": "034ed38f6c765f194ef95d377e185b712fbcdf4e"
+}
