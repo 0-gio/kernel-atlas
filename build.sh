@@ -132,6 +132,11 @@ HEADER
         export KCFLAGS="${KCFLAGS:-} -Wno-error=sizeof-pointer-memaccess"
     fi
     # These are separately installed userspace programs requiring a libc.
+    for rules in drivers/net/{ifxmips_switch_api,ifxmips_ppa}/Makefile; do
+        if [[ -f "$rules" ]]; then
+            sed -i -E '/^extra-y[[:space:]]*\+=[[:space:]]*(ppacmd|switch_utility)[[:space:]]*$/d' "$rules"
+        fi
+    done
     if [[ -f drivers/block/compcache/Makefile ]]; then
         sed -i '/^extra-y.*rzscontrol/d' drivers/block/compcache/Makefile
     fi
@@ -189,15 +194,19 @@ HEADER
         fi
     done
     # Early AVM wrapper directories store Linux-facing headers alongside drivers.
-    for h in drivers/char/avm_{new,power}/linux_avm_*.h drivers/net/avm_cpmac/linux_avm_cpmac.h drivers/char/avm_new/linux_ar7wdt.h drivers/isdn/capi_oslib/linux_zugriff.h; do
+    for h in drivers/char/avm_{new,power}/linux_avm_*.h drivers/net/avm_cpmac/linux_avm_cpmac.h drivers/char/avm_new/linux_ar7wdt.h drivers/isdn/capi_oslib/linux_*.h drivers/char/avm_net_trace/avm_net_trace.h; do
         dest=include/linux/$(basename "$h" | sed 's/^linux_//')
         if [[ -f "$h" && ! -e "$dest" ]]; then cp --remove-destination "$h" "$dest"; fi
     done
-    for d in drivers/char/avm_new drivers/char/avm_power drivers/char/Piglet_noemif; do
+    for d in drivers/char/avm_new drivers/char/avm_power drivers/char/Piglet_noemif drivers/char/dect_io drivers/isdn/capi_oslib; do
         if [[ -f "$d/Makefile.26" && ! -e "$d/Makefile" && $(get version) == 2.6.* ]]; then
             cp --remove-destination "$d/Makefile.26" "$d/Makefile"
         fi
     done
+    if [[ -f drivers/char/dect_io/Makefile ]]; then
+        # The filesystem header export is outside the kernel build.
+        sed -i '/^extra-y.*:= *dio_fpapi.h[[:space:]]*$/d' drivers/char/dect_io/Makefile
+    fi
     if [[ -f arch/mips/ur8/setup.c ]] && grep -q '^int __init ur8_pci_init' arch/mips/ur8/ur8_pci_generic.c; then
         sed -i '1iextern int ur8_pci_init(void);' arch/mips/ur8/setup.c
     fi
@@ -329,10 +338,10 @@ busybox)
 iproute2)
     if [[ ! -f Makefile && -f Makefile.iproute ]]; then
         # The wrapper in Makefile.in requires AVM's external ar7def.mk.
+        if [[ -f configure ]] && grep -q 'config.mk' configure; then bash configure; fi
         cp Makefile.iproute Makefile
         sed -i 's|-I../include|-idirafter ../include|g' Makefile
         export SUBDIRS="lib ip tc"
-        if [[ -f configure ]] && grep -q 'config.mk' configure; then bash configure; fi
     fi
     if [[ -f ip/iptunnel.c ]] && grep -q '^#include <linux/if_tunnel.h>' ip/iptunnel.c; then
         sed -i '/#include <netinet\/ip.h>/d' ip/iptunnel.c

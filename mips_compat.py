@@ -2,8 +2,9 @@
 import re
 from pathlib import Path
 
-page=Path('arch/mips/mm/page.c')
-if page.is_file() and not page.is_symlink():
+for page in (Path('arch/mips/mm/page.c'), Path('arch/mips/mm/pg-r4k.c')):
+    if not page.is_file() or page.is_symlink():
+        continue
     text=page.read_bytes().decode('latin1')
     # Older GCC let functions alias storage for runtime-generated machine code.
     # Preserve the exact entry symbols by emitting the aliases in assembly.
@@ -31,3 +32,31 @@ if delay.is_file() and not delay.is_symlink():
         text=text[:start]+'usecs = ((unsigned long long)(unsigned int)usecs * (unsigned int)lpj) >> 32;\n\t'+text[end:]
         print('Replacing obsolete GCC high-word constraint')
         delay.write_bytes(text.encode('latin1'))
+
+# These early 32-bit trees also use the retired HI output in the clock
+# conversion and the first stage of a 64/32 division.
+timer = Path('arch/mips/kernel/time.c')
+if timer.is_file() and not timer.is_symlink():
+    text = timer.read_bytes().decode('latin1')
+    text, n = re.subn(
+        r'__asm__\("multu\s+%1,%2"\s*: "=h" \(res\)\s*'
+        r': "r" \(count\), "r" \((sll32_usecs_per_cycle|quotient)\)\s*'
+        r': "lo", GCC_REG_ACCUM\);',
+        r'res = ((unsigned long long)(unsigned int)count * (unsigned int)\1) >> 32;', text)
+    if n:
+        print('Computing clock conversion high words in C', n)
+        timer.write_bytes(text.encode('latin1'))
+
+for header in ('include/asm-mips/div64.h', 'arch/mips/include/asm/div64.h'):
+    path = Path(header)
+    if not path.is_file() or path.is_symlink():
+        continue
+    text = path.read_bytes().decode('latin1')
+    start = text.find('__asm__("divu')
+    end = text.find('GCC_REG_ACCUM);', start) + len('GCC_REG_ACCUM);')
+    block = text[start:end]
+    if (start >= 0 and len(block) < 260 and '"=h" (__upper), "=l" (__high)' in block
+            and '"Jr" (__high), "Jr" (__base)' in block and block.endswith('GCC_REG_ACCUM);')):
+        print('Computing high-word quotient and remainder in C')
+        text = text[:start] + '{ __upper = __high % __base; __high /= __base; }' + text[end:]
+        path.write_bytes(text.encode('latin1'))
