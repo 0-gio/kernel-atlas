@@ -1,0 +1,18 @@
+{
+  "model": "fritzbox-6591-cable",
+  "version": "07.21",
+  "bytes": "581283455",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-6591-cable/source-files-FRITZ.Box_6591_Cable.atom-07.21.tar.gz",
+  "sha256": "80725ef5abd42b15bc6cf76e68e3b58fe8ee1db3aeba5e3760df54ef78fb6307",
+  "components": [
+    {
+      "project": "linux",
+      "path": "GPL/GPL-kernel.tar.gz!linux",
+      "tree": "88f63dfbad85a167f32d562b1a3cfd2df8e9dc7b",
+      "version": "4.9.199",
+      "commit": "87cd20215813dff7ef33de47727c0eb1cad676f9"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "ba0892dd36868c954ce9c0994a922d0b480e9ddd"
+}

@@ -1,0 +1,18 @@
+{
+  "model": "fritzbox-7490",
+  "version": "07.21",
+  "bytes": "464844358",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-7490/source-files-FRITZ.Box_7490-07.21.tar.gz",
+  "sha256": "1a67e111be89ccbd5641fd59b18b325ccfc2ea218ce2fa56cb7803d0681fcbc3",
+  "components": [
+    {
+      "project": "linux",
+      "path": "GPL/GPL-kernel.tar.gz!linux",
+      "tree": "5e7fb666317e82c6bf0250d712bd896371e5b59a",
+      "version": "3.10.107",
+      "commit": "80e46474c55cf74f16e2e4ffe84e57ff1d5c33e3"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "ba0892dd36868c954ce9c0994a922d0b480e9ddd"
+}

@@ -1,0 +1,18 @@
+{
+  "model": "fritzbox-7580",
+  "version": "07.21",
+  "bytes": "531144308",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-7580/sources.tar_7580-7.21.gz",
+  "sha256": "76141a02b1f5fdc37dd423207dbeda2743c5650c720b40d54aa2c28b25618da0",
+  "components": [
+    {
+      "project": "linux",
+      "path": "GPL/GPL-kernel.tar.gz!linux",
+      "tree": "fcdfae586d05746ecc183264b82062ecf7dae8f0",
+      "version": "4.9.198",
+      "commit": "d82ff172abafcd7146e07c685efd17efaf2cb5f7"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "ba0892dd36868c954ce9c0994a922d0b480e9ddd"
+}

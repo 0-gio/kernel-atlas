@@ -1,0 +1,18 @@
+{
+  "model": "fritzbox-6590-cable",
+  "version": "07.20",
+  "bytes": "453521847",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-6590-cable/fritzbox-6590-cable-07.20-armp6.tar.gz",
+  "sha256": "d27408a4c3b4a6cc1a4c084a74a75d277258e861deb9e9741aacdb9cc0819033",
+  "components": [
+    {
+      "project": "linux",
+      "path": "GPL/GPL-kernel.tar.gz!linux",
+      "tree": "48a7ea300cddd796c29c11b729c065fb59eb4fa7",
+      "version": "2.6.39",
+      "commit": "c2f44afd33c733b592209f01b882460e0ae8c518"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "ba0892dd36868c954ce9c0994a922d0b480e9ddd"
+}

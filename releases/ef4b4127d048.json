@@ -1,0 +1,18 @@
+{
+  "model": "fritzbox-6490-cable",
+  "version": "07.20",
+  "bytes": "426252607",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-6490-cable/source-files-FRITZ.Box_6490_Cable.atom-07.20.tar.gz",
+  "sha256": "8a21c2b0c3e65c4bfdb18fea199dba257381797dde19b63ab32c6b946cafc654",
+  "components": [
+    {
+      "project": "linux",
+      "path": "GPL/GPL-kernel.tar.gz!linux",
+      "tree": "97f415d699389a76c0db35df9c3ee9e7b8df7a2a",
+      "version": "2.6.39",
+      "commit": "79cee7dcea978655b683e4f3f5e4cc361955df1d"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "ba0892dd36868c954ce9c0994a922d0b480e9ddd"
+}
