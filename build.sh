@@ -80,7 +80,10 @@ busybox)
     file=busybox
     ;;
 iproute2)
-    make -j"$jobs" KERNEL_INCLUDE=/usr/include CC="gcc -fcommon"
+    # Recent host headers removed CBQ. Prefer the bundled scheduler API.
+    mkdir -p ../compat/linux
+    if [[ -f include/linux/pkt_sched.h ]]; then cp include/linux/pkt_sched.h ../compat/linux/; fi
+    make -j"$jobs" KERNEL_INCLUDE=/usr/include CC="gcc -fcommon -I$work/compat"
     file=ip/ip
     ;;
 *) echo "Unknown build profile $project"; exit 1 ;;
