@@ -23,7 +23,12 @@ if [[ $(get package) != null ]]; then
     while read -r patchfile flags || [[ -n "$patchfile" ]]; do
         [[ -z "$patchfile" || "$patchfile" == \#* ]] && continue
         [[ "$patchfile" != */* && -z "$flags" ]] || exit 1
-        git -C src apply --whitespace=nowarn "../package/$patchfile"
+        if [[ "$patchfile" == 0006-avm-telnetd.patch ]]; then
+            # One trailing context comment changed in BusyBox 1.36.
+            patch -d src -p1 --batch --forward --fuzz=1 < "package/$patchfile"
+        else
+            git -C src apply --whitespace=nowarn "../package/$patchfile"
+        fi
     done < package/series
 fi
 cd src
@@ -42,7 +47,7 @@ linux)
         files=(avm/conf/linux-*)
         test "${#files[@]}" = 1
         cp "${files[0]}" .config
-    elif [[ ! -s .config ]]; then config 'linux[.]config$|kernel/.+[.]config$'; fi
+    elif [[ ! -s .config ]]; then config 'linux[.]config$|kernel/.+[.]config$|kernel_build/Config[.]Fritz'; fi
     sha256sum .config
     if grep -qx CONFIG_MIPS=y .config; then arch=mips; target=mips-linux
     elif grep -qx CONFIG_ARM64=y .config; then arch=arm64; target=aarch64-linux

@@ -41,7 +41,7 @@ def scan(reader, origin, groups, configs, hints, depth=0):
             if not m and path.count('/')<=3 and re.search(r'kernel|busybox|iproute|u-?boot|linux',leaf,re.I):
                 hints.add(origin+path)
             nested=packed.search(leaf) and container.search(leaf) and path.count('/')<=4 and 'linux-headers' not in path.lower()
-            config=not m and re.search(r'linux\.config|busybox.config|\.config\.(?:kernel|linux|busybox)|(?:kernel|busybox).*/\.config$',path,re.I)
+            config=not m and re.search(r'kernel_build/Config[.]Fritz[^/]*$|linux\.config|busybox.config|\.config\.(?:kernel|linux|busybox)|(?:kernel|busybox).*/\.config$',path,re.I)
             if not (m or nested or config): continue
             if entry.issym:
                 mode='120000'; data=os.fsencode(entry.linkpath)
@@ -93,8 +93,18 @@ def extract(row,archive,output):
     with archive.open('rb') as f:
         sha=hashlib.file_digest(f,'sha256').hexdigest()
     groups=defaultdict(dict); configs={}; hints=set()
-    scan(libarchive.file_reader(str(archive)),'',groups,configs,hints)
     result=dict(row,sha256=sha,components=[],configs={})
+    if not archive.stat().st_size:
+        result['issue']='Empty file on the vendor server'
+        return result
+    try:
+        scan(libarchive.file_reader(str(archive)),'',groups,configs,hints)
+    except libarchive.exception.ArchiveError as error:
+        # Verified by listing this exact tar. The last, incomplete entry is
+        # host-sources/binutils-2.42/binutils-2.42.tar.xz after sources and conf.
+        if sha!='a585c0466b1c657e3a47d413b0502109e39e7d2152aa93d052b70c8a54e94784' or 'Truncated input' not in str(error):
+            raise
+        result['issue']='Truncated archive in host binutils. Selected components precede the damage.'
     output.mkdir(exist_ok=True,parents=True)
     for path,data in sorted(configs.items()):
         h=hashlib.sha256(data).hexdigest()
