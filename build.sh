@@ -95,6 +95,10 @@ u-boot)
     if [[ $gcc == 4.9.4 ]]; then legacy_mpfr; fi
     install_compiler
     echo 'CFLAGS += -std=gnu89 -fcommon' >> config.mk
+    if [[ $board == qemu_mips_config ]] && grep -qs 'CONFIG_ENV_SIZE = CONFIG_ENV_SIZE_MAX;' common/cmd_nvedit.c; then
+        # Both macros are identical constants on the reference board.
+        sed -i '/CONFIG_ENV_SIZE = CONFIG_ENV_SIZE_MAX;/d' common/cmd_nvedit.c
+    fi
     if [[ -f mkconfig ]]; then chmod +x mkconfig; fi
     if [[ $board == config_* ]]; then
         [[ $board =~ ^config_[a-z0-9_]+$ ]]
@@ -134,7 +138,9 @@ linux)
     if [[ $(get profile) != null ]]; then
         profile=$(get profile)
         echo "Source compilation profile: $profile"
-        if [[ $profile == mt7621 ]]; then
+        if [[ $profile == rutx ]]; then
+            config 'assets/kernel_defconfig$'
+        elif [[ $profile == mt7621 ]]; then
             config 'mt7621/linux.config$'
         elif [[ $profile == config_base || $profile == config_base_7981 ]]; then
             cp "$profile" .config
@@ -179,6 +185,18 @@ linux)
     elif grep -qx CONFIG_X86_64=y .config; then arch=x86; target=x86_64-linux
     elif grep -Eq '^CONFIG_(X86|X86_32)=y' .config; then arch=x86; target=i386-linux
     else echo 'Unknown architecture'; exit 1; fi
+    case "$(get tree)" in
+        0499c80*)
+            # The Malta build has no flattened device tree.
+            sed -i '/^static int __init fdt_early/i#ifdef CONFIG_OF_FLATTREE
+                /^early_param("fdt", fdt_early);/a#endif' arch/mips/kernel/setup.c ;;
+        1fd8633*|fb4b711*) export BCM_KF=y BRCM_CHIP=63138 KERNEL_DIR="$PWD" ;;
+        d4da8dd*)
+            # The backported flow table requires nf_hookfn.
+            sed -i 's/^# CONFIG_NETFILTER is not set$/CONFIG_NETFILTER=y/' .config
+            sed -i '/^#include <linux\/in.h>/a#include <linux/netfilter.h>' include/net/netfilter/nf_flow_table.h ;;
+        24b0cc4*) sed -i 's|linux/autoconf.h|generated/autoconf.h|' arch/mips/ralink/nvram.c ;;
+    esac
     gcc=8.5.0
     case "$(get version)-$arch" in
         2.*|3.*|4.4.60-arm)
@@ -504,9 +522,15 @@ busybox)
         echo 'Omit DHCP applets requiring external TP-Link logging libraries'
         sed -i -E 's/^(CONFIG_UDHCP[CSD][A-Z_]*)=y/# \1 is not set/' .config
     fi
+    if [[ $(jq -r .vendor "$record") == ASUS ]]; then
+        touch ../.config
+    fi
+    if grep -qs 'notty = bb_progress_update(' networking/wget.c && grep -qs '^void bb_progress_update(' include/libbb.h; then
+        sed -i 's/notty = bb_progress_update(/notty = !isatty(2); bb_progress_update(/' networking/wget.c
+    fi
     export CROSS= CROSS_COMPILE=
     sed -i -e 's/^config %config:/%config:/' -e 's|^/ %/:|%/:|' Makefile
-    if [[ -f Rules.mak && -f networking/inetd.c ]] && grep -q 'rpc/rpc.h' networking/inetd.c; then
+    if [[ -f Rules.mak ]] && grep -qs 'rpc/rpc.h' networking/inetd.c util-linux/{mount,nfsmount}.c; then
         echo 'CFLAGS += -I/usr/include/tirpc' >> Rules.mak
         echo 'LIBRARIES += -ltirpc' >> Rules.mak
     fi
@@ -623,17 +647,21 @@ iproute2)
     if [[ -f misc/ifstat.c ]] && grep -q 'struct net_device_stats' misc/ifstat.c; then
         sed -i -E '/^SUBDIRS=.* ip tc /s/ misc / /' Makefile
     fi
-    if [[ "$id" == 6c8b9ae8f9e6 || "$id" == 284448fa5a92 ]]; then
+    if [[ "$id" == 6c8b9ae8f9e6 || "$id" == 703a0bc90960 || "$id" == 284448fa5a92 ]]; then
         # Use the installed UAPI headers before these pre-UAPI kernel copies.
         sed -i -e 's|-I../include|-idirafter ../include|g' -e 's/^all: check-kernel/all:/' -e 's/^SUBDIRS=.*/SUBDIRS=lib ip/' Makefile
     fi
     if [[ $id == 284448fa5a92 ]]; then
         echo '#ifndef NDA_RTA
 #define NDA_RTA(r) ((struct rtattr *)(((char *)(r)) + NLMSG_ALIGN(sizeof(struct ndmsg))))
+#endif
+#ifndef NDTA_RTA
+#define NDTA_RTA(r) ((struct rtattr *)(((char *)(r)) + NLMSG_ALIGN(sizeof(struct ndtmsg))))
 #endif' > ../compat/nda.h
-        sed -i '1i#include "nda.h"' ip/ipneigh.c
+        sed -i '1i#include "nda.h"' ip/ipneigh.c ip/ipntable.c
     elif [[ $id == 6c8b9ae8f9e6 ]]; then
         sed -i '1i#include <linux/types.h>' lib/rt_names.c
+        sed -i '/asm\/bitops.h/d' include/utils.h
     fi
     make -j"$jobs" KERNEL_INCLUDE=/usr/include EXTRA_INCLUDE_FLAGS="-fcommon -I$work/compat" CC="gcc -fcommon -I$work/compat"
     if [[ -s ip/ip ]]; then file=ip/ip

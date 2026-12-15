@@ -45,9 +45,14 @@ def scan(reader, origin, groups, configs, hints, depth=0, router=False):
             if '..' in path.split('/') or '.git' in path.lower().split('/'): continue
             leaf=path.rsplit('/',1)[-1]
             m=(router_component if router else component).match(path)
+            if router and path.startswith('assets/kernel-src/'):
+                m={'path':'assets/kernel-src','name':'linux','rel':path[len('assets/kernel-src/'):]}
             if router and any(x in path.split('/') for x in ('.svn','.hg','__MACOSX')): continue
             if m and ('linux-headers' in m['path'].lower() or '/toolchain/' in '/'+m['path'].lower()): continue
-            if m and m['name'].lower()=='linux' and not re.search(r'(^|/)(kernel|kernel_build|sources?|linux[^/]*)(/|$)',m['path'],re.I): continue
+            if router and path=='assets/kernel_defconfig' and entry.isreg:
+                configs[path]=b''.join(entry.get_blocks(65536))
+                continue
+            if m and m['name'].lower()=='linux' and not router and not re.search(r'(^|/)(kernel|kernel_build|sources?|linux[^/]*)(/|$)',m['path'],re.I): continue
             if not m and path.count('/')<=3 and re.search(r'kernel|busybox|iproute|u-?boot|linux',leaf,re.I):
                 hints.add(origin+path)
             nested=packed.search(leaf) and container.search(leaf) and path.count('/')<=4 and 'linux-headers' not in path.lower()

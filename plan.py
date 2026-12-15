@@ -10,6 +10,7 @@ def inputs(record,component):
         configs.add(component['cake_header']['blob'])
     if project=='iproute2' and component.get('nss_header'):
         configs.add(component['nss_header']['blob'])
+    if component.get('config'):configs.add(component['config'])
     return project,component['tree'],component.get('package'),tuple(sorted(configs)),component.get('profile')
 
 def connect_headers(record):

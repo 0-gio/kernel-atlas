@@ -18,6 +18,9 @@ def profiles(record):
         names=set(read('ls-tree','-r','--name-only',tree,'arch/arm/configs','arch/arm64/configs',
                     'arch/mips/configs','configs','include/configs','.config','config_base','config_base_7981').splitlines())
         if project=='linux':
+            if k=='a8bc3c9deb24':
+                c.update(profile='rutx',config=record['configs']['assets/kernel_defconfig'])
+                continue
             for cfg in ['.config','config_base','config_base_7981']:
                 if cfg not in names:continue
                 conf=read('show',tree+':'+cfg)
