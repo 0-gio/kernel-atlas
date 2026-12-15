@@ -4,7 +4,7 @@ from pathlib import Path
 
 def inputs(record,component):
     project=component['project']
-    pattern={'linux':r'linux[.]config$|kernel/.+[.]config$|kernel_build/Config[.]Fritz','busybox':'busybox.config'}.get(project)
+    pattern={'linux':r'linux[.]config$|kernel/.+[.]config$|kernel_build/Config[.]Fritz|kernel_.*_build/Config[.]','busybox':'busybox.config'}.get(project)
     configs={v for k,v in record['configs'].items() if pattern and re.search(pattern,k,re.I)}
     if project=='iproute2' and component.get('cake_header'):
         configs.add(component['cake_header']['blob'])

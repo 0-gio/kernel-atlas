@@ -45,8 +45,8 @@ linux)
     vars=.kernelvariables.avm
     if [[ ! -s "$vars" ]]; then vars=.kernelvariables; fi
     if [[ -f .config.avm ]]; then cp .config.avm .config
-    elif [[ -s "$vars" ]] && grep -q '^export AVM_KCONFIG_CONFIG =' "$vars"; then
-        selected=$(sed -nE 's|^export AVM_KCONFIG_CONFIG = .*/(linux-[a-zA-Z0-9._-]+)$|\1|p' "$vars")
+    elif [[ -s "$vars" ]] && grep -Eq '^export (AVM_)?KCONFIG_CONFIG =' "$vars"; then
+        selected=$(sed -nE 's|^export (AVM_)?KCONFIG_CONFIG = .*/(linux-[a-zA-Z0-9._-]+)$|\2|p' "$vars")
         echo "Using avm/conf/$selected"
         cp "avm/conf/$selected" .config
     elif [[ $(get path) == *'!dl/linux-'* && ! -s .config ]]; then
@@ -62,7 +62,7 @@ linux)
         files=(avm/conf/linux-*)
         test "${#files[@]}" = 1
         cp "${files[0]}" .config
-    elif [[ ! -s .config ]]; then config 'linux[.]config$|kernel/.+[.]config$|kernel_build/Config[.]Fritz'; fi
+    elif [[ ! -s .config ]]; then config 'linux[.]config$|kernel/.+[.]config$|kernel_build/Config[.]Fritz|kernel_.*_build/Config[.]'; fi
     sha256sum .config
     if grep -qx CONFIG_MIPS=y .config; then arch=mips; target=mips-linux
     elif grep -qx CONFIG_ARM64=y .config; then arch=arm64; target=aarch64-linux
@@ -123,9 +123,28 @@ HEADER
     if [[ -f drivers/net/avm_cpmac/lib/Makefile ]]; then
         sed -i '/^subdir-.*notify_avmnet/d' drivers/net/avm_cpmac/lib/Makefile
     fi
+    if [[ -d drivers/net/avm_cpmac && -d drivers/net/ethernet/avm && ! -e drivers/net/ethernet/avm/avm_cpmac ]]; then
+        ln -sfn ../../avm_cpmac drivers/net/ethernet/avm/avm_cpmac
+    fi
+    if [[ ! -f fusiv_src/kernel/Kconfig && -f arch/mips/Kconfig ]] && ! grep -Eq '^CONFIG_(MIPS_FUSIV|MACH_ADI_FUSIV)=y' .config; then
+        sed -i '\|^source "fusiv_src/kernel/Kconfig"|d' arch/mips/Kconfig
+    fi
+    if [[ ! -f drivers/vinax/Kconfig && -f drivers/net/Kconfig ]] && ! grep -qx CONFIG_VINAX=y .config; then
+        # The missing VINAX module is outside vmlinux.
+        sed -i '\|^source "drivers/vinax/Kconfig"|d' drivers/net/Kconfig
+    fi
+    if [[ -f include/asm-mips/uaccess.h ]] && grep -qx CONFIG_32BIT=y .config; then
+        sed -i -E 's/__typeof(_{2})?\(\*\(ptr\)\) __gu_val = 0;/unsigned long __gu_val = 0;/' include/asm-mips/uaccess.h
+    fi
+    if grep -qx CONFIG_MIPS_MT=y .config && [[ -f arch/mips/kernel/yield_context.c ]]; then
+        export KCFLAGS="${KCFLAGS:-} -Wa,-mmt" KAFLAGS="${KAFLAGS:-} -Wa,-mmt"
+    fi
+    # Vendor -Werror defaults predate diagnostics added by newer GCC.
+    export KCFLAGS="${KCFLAGS:-} -Wno-error"
     kmake() { make -s ARCH="$arch" CC="$target-gcc" CROSS_COMPILE="$target-" HOSTCFLAGS="-O2 -fcommon" "$@"; }
     case "$(get version)" in
         2.4.*)
+            if [[ ! -e include/linux/nsp.h ]]; then sed -i '/scripts\/split-include include\/linux\/nsp.h/d' Makefile; fi
             kmake oldconfig < <(yes '')
             # Limit dependency generation to built-ins. AVM omits several modules.
             mapfile -t modules < <(sed -n 's/^\(CONFIG_[A-Za-z0-9_]*\)=m$/\1=/p' .config)
@@ -143,6 +162,8 @@ HEADER
 busybox)
     export CROSS= CROSS_COMPILE=
     sed -i -e 's/^config %config:/%config:/' -e 's|^/ %/:|%/:|' Makefile
+    if [[ -f docs/autodocifier.pl ]]; then chmod +x docs/autodocifier.pl; fi
+    if [[ -f runit/chpst.c ]]; then sed -i '1i#include <sys/resource.h>' runit/chpst.c; fi
     if [[ -f networking/ntpd.c ]]; then sed -i '1i#include <sys/resource.h>' networking/ntpd.c; fi
     if [[ -f shell/shell_common.c ]]; then sed -i '1i#include <sys/resource.h>' shell/shell_common.c; fi
     if [[ -f libbb/printf.c ]]; then sed -i 's/defined(_STDIO_USES_IOSTREAM)/defined(_IO_ERR_SEEN)/' libbb/printf.c; fi
@@ -171,7 +192,7 @@ busybox)
         sed -i -E 's/^(CONFIG_EXTRA_(CFLAGS|LDFLAGS))=.*/\1=""/' .config
         if [[ -f Rules.mak ]]; then
             # This early insmod implementation does not support x86-64.
-            sed -i -E 's/^(CONFIG_(INSMOD|FEATURE_QUERY_MODULE_INTERFACE))=y/# \1 is not set/' .config
+            sed -i -E 's/^(CONFIG_(INSMOD|RMMOD|LSMOD|FEATURE_QUERY_MODULE_INTERFACE))=y/# \1 is not set/' .config
         fi
         sed -i -E 's/^((CONFIG_)?CROSS_COMPILER_PREFIX)=.*/\1=""/' .config
         make oldconfig < <(yes '')
@@ -215,6 +236,7 @@ iproute2)
         sed -i '1i#include "nss.h"' tc/q_nss.c
     fi
     if grep -q '^all: config.mk' Makefile && ! grep -q '^config.mk:' Makefile; then
+        sed -i 's|-I../include|-idirafter ../include|g' Makefile.iproute
         bash configure
     fi
     make -j"$jobs" KERNEL_INCLUDE=/usr/include CC="gcc -fcommon -I$work/compat"
