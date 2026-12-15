@@ -224,7 +224,7 @@ HEADER
     fi
     if [[ -d brcm_sdk/bcmdrivers && -f brcm_sdk/shared/opensource/boardparms/bcm963xx/pinmux_table_63178.c ]] && grep -qx CONFIG_BCM_CHIP_NUMBER=63178 .config; then
         # The SDK uses BRCM_CHIP to select its pinmux table and BCM_KF to link board drivers.
-        export BRCM_CHIP=63178 BCM_KF=y KERNEL_DIR="$PWD"
+        export BRCM_CHIP=63178 BCM_KF=y KERNEL_DIR="$PWD" SHARED_DIR=brcm_sdk/shared
         export INC_BRCMSHARED_PUB_PATH="$PWD/brcm_sdk/shared/opensource/include"
         export INC_BRCMDRIVER_PUB_PATH="$PWD/brcm_sdk/bcmdrivers/opensource/include"
     fi
@@ -262,6 +262,13 @@ HEADER
     if [[ $(get version) == 2.6.19 ]] && grep -q '^static int ipv6_generate_eui64(u8 ' net/ipv6/addrconf.c; then
         sed -i '/^#define ACONF_DEBUG /a static int ipv6_generate_eui64(u8 *, struct net_device *);' net/ipv6/addrconf.c
     fi
+    # Reconnect absolute links to CPMAC headers within the same checkout.
+    for h in "$cpmac"/include/linux_*.h; do
+        dest=include/net/${h##*/linux_}
+        if [[ -f $h && -L $dest && $(readlink "$dest") == */"$h" ]]; then
+            cp --remove-destination "$h" "$dest"
+        fi
+    done
     # Early AVM wrapper directories store Linux-facing headers alongside drivers.
     for h in drivers/char/avm_{new,power}/linux_avm_*.h drivers/net/avm_cpmac/linux_*.h drivers/net/avm_cpmac/include/linux_avmnet.h drivers/char/ubik2/linux_*.h drivers/char/avm_new/linux_{ar7wdt,simple_proc,irq_on}.h drivers/isdn/capi_oslib/linux_*.h drivers/char/avm_net_trace/avm_net_trace*.h; do
         dest=include/linux/$(basename "$h" | sed 's/^linux_//')
@@ -341,9 +348,14 @@ HEADER
         2.4.*)
             # GCC no longer accepts casts as assignment targets in get_user.
             sed -i -E '/__get_user_(no)?check\(\(__typeof__/s/\(__typeof__\(\*\(ptr\)\)\)\(x\)/(x)/' include/asm-mips/uaccess.h
-            sed -i -E 's/__typeof(_{2})?\(\*\(ptr\)\) __gu_val;/__typeof__(1 ? *(ptr) : *(ptr)) __gu_val;/' include/asm-mips/uaccess.h
+            sed -i -E 's/__typeof(_{2})?\(\*\(ptr\)\) __gu_val;/__typeof__(__builtin_choose_expr(sizeof(*(ptr)) == 8, 0ULL, 0UL)) __gu_val;/' include/asm-mips/uaccess.h
             sed -i 's/((char \*) buffer)++;/buffer = (char *)buffer + 1;/' kernel/sysctl.c
             sed -i -E 's/KERN_ERR __FUNCTION__ "([^"]*)",/KERN_ERR "%s\1", __func__,/' fs/devfs/util.c
+            sed -i 's/panic(__FUNCTION__": minor out of bound");/panic("%s: minor out of bound", __func__);/' drivers/mtd/mtdblock.c
+            # Move casts from obsolete cast-lvalues to the assigned values.
+            if [[ -f fs/squashfs/inode.c ]]; then
+                sed -i 's/(unsigned short \*) \*block_p = block_listp;/*block_p = (char *)block_listp;/;s/(struct squashfs_fragment_cache \*) msBlk->fragment_index = NULL;/NULL; msBlk->fragment_index = NULL;/;s/(void \*) s->u.squashfs_sb.uid =/NULL; s->u.squashfs_sb.uid = NULL;/' fs/squashfs/inode.c
+            fi
             # The original build assumes a little-endian linker by default.
             if grep -qx CONFIG_CPU_LITTLE_ENDIAN=y .config; then
                 sed -i -E '/^(LD|AS)[[:space:]]*=[[:space:]]*\$\(CROSS_COMPILE\)(ld|as)$/s/$/ -EL/' Makefile
