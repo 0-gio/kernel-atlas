@@ -127,11 +127,11 @@ HEADER
         ln -sfn ../../avm_cpmac drivers/net/ethernet/avm/avm_cpmac
     fi
     if [[ ! -f fusiv_src/kernel/Kconfig && -f arch/mips/Kconfig ]] && ! grep -Eq '^CONFIG_(MIPS_FUSIV|MACH_ADI_FUSIV)=y' .config; then
-        sed -i '\|^source "fusiv_src/kernel/Kconfig"|d' arch/mips/Kconfig
+        sed -i '\|^[[:space:]]*source "fusiv_src/kernel/Kconfig"|d' arch/mips/Kconfig
     fi
     if [[ ! -f drivers/vinax/Kconfig && -f drivers/net/Kconfig ]] && ! grep -qx CONFIG_VINAX=y .config; then
         # The missing VINAX module is outside vmlinux.
-        sed -i '\|^source "drivers/vinax/Kconfig"|d' drivers/net/Kconfig
+        sed -i '\|^[[:space:]]*source "drivers/vinax/Kconfig"|d' drivers/net/Kconfig
     fi
     if [[ -f include/asm-mips/uaccess.h ]] && grep -Eq '^CONFIG_(32BIT|MIPS32)=y' .config; then
         sed -i -E 's/__typeof(_{2})?\(\*\(ptr\)\) __gu_val = 0;/unsigned long __gu_val = 0;/' include/asm-mips/uaccess.h
@@ -150,14 +150,36 @@ HEADER
         target_cc="$target-gcc -EL"
     else target_cc="$target-gcc"; fi
     if [[ -f drivers/video/Kconfig && ! -f drivers/video/davinci/Kconfig ]] && ! grep -Eq '^CONFIG_.*DAVINCI.*=y' .config; then
-        sed -i '\|^source "drivers/video/davinci/Kconfig"|d' drivers/video/Kconfig
+        sed -i '\|^[[:space:]]*source "drivers/video/davinci/Kconfig"|d' drivers/video/Kconfig
     fi
     if [[ -f drivers/net/Kconfig && ! -f drivers/net/nlaudio/Kconfig ]] && ! grep -Eq '^CONFIG_.*NLAUDIO.*=y' .config; then
-        sed -i '\|^source "drivers/net/nlaudio/Kconfig"|d' drivers/net/Kconfig
+        sed -i '\|^[[:space:]]*source "drivers/net/nlaudio/Kconfig"|d' drivers/net/Kconfig
     fi
     if [[ -f arch/mips/Makefile ]]; then
         sed -i -E 's/(^|[[:space:]])-Werror([[:space:]]|$)/\1\2/g; s/-Werror-implicit-function-declaration/-Wimplicit-function-declaration/g' Makefile arch/mips/Makefile
     fi
+    # Early AVM wrapper directories store Linux-facing headers alongside drivers.
+    for h in drivers/char/avm_{new,power}/linux_avm_*.h drivers/net/avm_cpmac/linux_avm_cpmac.h; do
+        dest=include/linux/$(basename "$h" | sed 's/^linux_//')
+        if [[ -f "$h" && ! -e "$dest" && ! -L "$dest" ]]; then cp "$h" "$dest"; fi
+    done
+    for d in drivers/char/avm_new drivers/char/avm_power; do
+        if [[ -f "$d/Makefile.26" && ! -e "$d/Makefile" && $(get version) == 2.6.* ]]; then
+            cp "$d/Makefile.26" "$d/Makefile"
+        fi
+    done
+    if [[ -f arch/mips/ur8/setup.c ]] && grep -q '^int __init ur8_pci_init' arch/mips/ur8/ur8_pci_generic.c; then
+        sed -i '1iextern int ur8_pci_init(void);' arch/mips/ur8/setup.c
+    fi
+    if grep -qx CONFIG_CPU_RLX5281=y .config; then
+        # The RLX startup code uses the three-operand CP0 form.
+        export KAFLAGS="${KAFLAGS:-} -Wa,-mips32"
+    fi
+    for d in arch/mips arch/arm brcm_sdk; do
+        if [[ -d "$d" ]]; then
+            find "$d" -name Makefile -type f -exec sed -i -E 's/(^|[[:space:]])-Werror([[:space:]]|$)/\1\2/g' {} +
+        fi
+    done
     # Vendor -Werror defaults predate diagnostics added by newer GCC.
     export KCFLAGS="${KCFLAGS:-} -Wno-error"
     kmake() { make -s ARCH="$arch" CC="$target_cc" CROSS_COMPILE="$target-" HOSTCFLAGS="-O2 -fcommon" "$@"; }
@@ -181,6 +203,7 @@ HEADER
 busybox)
     export CROSS= CROSS_COMPILE=
     sed -i -e 's/^config %config:/%config:/' -e 's|^/ %/:|%/:|' Makefile
+    if [[ -f scripts/config/mkconfigs ]]; then sed -i '1s|^#!/bin/sh|#!/bin/bash|' scripts/config/mkconfigs; fi
     if [[ -f shell/ash.c ]]; then sed -i '1i#include <sys/resource.h>' shell/ash.c; fi
     if [[ -f include/libbb.h ]]; then sed -i '1i#include <sys/sysmacros.h>' include/libbb.h; fi
     if [[ -f docs/autodocifier.pl ]]; then chmod +x docs/autodocifier.pl; fi
