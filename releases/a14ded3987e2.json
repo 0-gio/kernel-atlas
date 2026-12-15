@@ -34,7 +34,12 @@
       "project": "iproute2",
       "path": "sources/iproute2",
       "tree": "38e3b589f5b28f0a1487d099e8603aca98059417",
-      "commit": "a40f211bbe371eeb0aeb8109e0981890e302715e"
+      "commit": "a40f211bbe371eeb0aeb8109e0981890e302715e",
+      "cake_header": {
+        "commit": "942d64bbcb6bb325aac7a449705c697fb7d30d3c",
+        "path": "net/avm_pa/include/uapi/avm/avm_pa/pkt_sched_cake.h",
+        "blob": "133a63e706f2a8501c75762da694225319a9f5b8"
+      }
     },
     {
       "project": "linux",

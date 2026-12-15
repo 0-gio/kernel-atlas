@@ -90,9 +90,15 @@ busybox)
 iproute2)
     # Recent host headers removed CBQ. Prefer the bundled scheduler API.
     mkdir -p ../compat/linux
-    for header in include/linux/{pkt_sched,pkt_cls}.h; do
+    for header in include/{,uapi/}linux/{pkt_sched,pkt_cls}.h; do
         if [[ -f "$header" ]]; then cp "$header" ../compat/linux/; fi
     done
+    if [[ $(get cake_header) != null ]]; then
+        header=../compat/avm/avm_pa/pkt_sched_cake.h
+        mkdir -p "$(dirname "$header")"
+        curl -fsSL --retry 3 "https://raw.githubusercontent.com/0-gio/linux/$(get cake_header.commit)/$(get cake_header.path)" -o "$header"
+        test "$(git hash-object "$header")" = "$(get cake_header.blob)"
+    fi
     make -j"$jobs" KERNEL_INCLUDE=/usr/include CC="gcc -fcommon -I$work/compat"
     file=ip/ip
     ;;
