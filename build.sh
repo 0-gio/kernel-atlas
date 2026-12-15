@@ -212,7 +212,7 @@ HEADER
         fi
     done
     # Early AVM wrapper directories store Linux-facing headers alongside drivers.
-    for h in drivers/char/avm_{new,power}/linux_avm_*.h drivers/net/avm_cpmac/linux_{avm_cpmac,adm_reg}.h drivers/char/ubik2/linux_*.h drivers/char/avm_new/linux_ar7wdt.h drivers/isdn/capi_oslib/linux_*.h drivers/char/avm_net_trace/avm_net_trace*.h; do
+    for h in drivers/char/avm_{new,power}/linux_avm_*.h drivers/net/avm_cpmac/linux_*.h drivers/char/ubik2/linux_*.h drivers/char/avm_new/linux_ar7wdt.h drivers/isdn/capi_oslib/linux_*.h drivers/char/avm_net_trace/avm_net_trace*.h; do
         dest=include/linux/$(basename "$h" | sed 's/^linux_//')
         if [[ -f "$h" && ! -e "$dest" ]]; then cp --remove-destination "$h" "$dest"; fi
     done

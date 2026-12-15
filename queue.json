@@ -1,16 +1,7 @@
 {
   "parallel": 20,
   "tasks": [
-    "d77297a413bc-1-linux",
-    "d9e51f648e78-1-linux",
-    "497be8f8a794-6-linux",
-    "5307e486dc48-1-linux",
-    "cb51f848ad8e-1-linux",
-    "3c03c4f84656-6-linux",
-    "bfeeb3ce86aa-1-linux",
-    "99af726e38de-1-linux",
     "fa43d5c42d0d-3-linux",
-    "88b4314150e1-1-linux",
-    "b62b10b158ba-1-linux"
+    "4f1db69d50b4-3-linux"
   ]
 }
