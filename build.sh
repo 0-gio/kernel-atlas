@@ -86,6 +86,10 @@ linux)
         test "${#files[@]}" = 1
         cp "${files[0]}" .config
     elif [[ ! -s .config ]]; then config 'linux[.]config$|kernel/.+[.]config$|kernel_build/Config[.]Fritz|kernel_.*_build/Config[.]'; fi
+    if [[ $(get version) == 3.4.11 ]] && grep -qx CONFIG_PLAT_BCM63138=y .config && ! grep -q '^CONFIG_BCM_CHIP_NUMBER=' .config; then
+        echo 'Using the numeric chip ID from CONFIG_PLAT_BCM63138'
+        echo 'CONFIG_BCM_CHIP_NUMBER=63138' >> .config
+    fi
     sha256sum .config
     if grep -qx CONFIG_MIPS=y .config; then arch=mips; target=mips-linux
     elif grep -qx CONFIG_ARM64=y .config; then arch=arm64; target=aarch64-linux
@@ -208,7 +212,7 @@ HEADER
         fi
     done
     # Early AVM wrapper directories store Linux-facing headers alongside drivers.
-    for h in drivers/char/avm_{new,power}/linux_avm_*.h drivers/net/avm_cpmac/linux_{avm_cpmac,adm_reg}.h drivers/char/ubik2/linux_ubik2_interface.h drivers/char/avm_new/linux_ar7wdt.h drivers/isdn/capi_oslib/linux_*.h drivers/char/avm_net_trace/avm_net_trace*.h; do
+    for h in drivers/char/avm_{new,power}/linux_avm_*.h drivers/net/avm_cpmac/linux_{avm_cpmac,adm_reg}.h drivers/char/ubik2/linux_*.h drivers/char/avm_new/linux_ar7wdt.h drivers/isdn/capi_oslib/linux_*.h drivers/char/avm_net_trace/avm_net_trace*.h; do
         dest=include/linux/$(basename "$h" | sed 's/^linux_//')
         if [[ -f "$h" && ! -e "$dest" ]]; then cp --remove-destination "$h" "$dest"; fi
     done

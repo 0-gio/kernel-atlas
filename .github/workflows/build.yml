@@ -40,4 +40,15 @@ jobs:
       - name: Compile and inspect ELF
         env:
           TASK: ${{ matrix.task }}
-        run: bash build.sh "$TASK"
+        shell: bash
+        run: |
+          log=$(mktemp)
+          if ! bash build.sh "$TASK" 2>&1 | tee "$log"; then
+            # Keep a diagnostic in the check even after the full log expires.
+            msg=$(grep -m1 -E "error:|Error: |undefined reference|No rule to make|can't open file|No such file|aborted!|multiple definition" "$log" || tail -1 "$log")
+            msg=${msg:0:300}
+            msg=${msg//%/%25}
+            msg=${msg//$'\r'/%0D}
+            echo "::error title=Build diagnostic::$msg"
+            exit 1
+          fi
