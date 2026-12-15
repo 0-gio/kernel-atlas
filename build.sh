@@ -309,6 +309,12 @@ busybox)
     file=busybox
     ;;
 iproute2)
+    if [[ ! -f Makefile && -f Makefile.iproute ]]; then
+        # The wrapper in Makefile.in requires AVM's external ar7def.mk.
+        cp Makefile.iproute Makefile
+        sed -i 's|-I../include|-idirafter ../include|g' Makefile
+        export SUBDIRS="lib ip tc"
+    fi
     if [[ -f ip/iptunnel.c ]] && grep -q '^#include <linux/if_tunnel.h>' ip/iptunnel.c; then
         sed -i '/#include <netinet\/ip.h>/d' ip/iptunnel.c
     fi

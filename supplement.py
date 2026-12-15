@@ -4,6 +4,19 @@ import os,json,hashlib,sys,re
 from pathlib import Path
 from collections import defaultdict
 
+def read_flat(data,path,found):
+    with libarchive.memory_reader(data) as inner:
+        for part in inner:
+            name=clean(part.pathname)
+            if not name or '..' in name.split('/') or '.git' in name.lower().split('/'):continue
+            if part.issym: mode,content='120000',os.fsencode(part.linkpath)
+            elif part.isreg and not part.islnk:
+                mode='100755' if part.mode & 0o100 else '100644'
+                content=b''.join(part.get_blocks())
+            elif part.isdir: continue
+            else: raise ValueError('unsupported member '+name)
+            found['iproute2',path+'!.'][name]=mode,content
+
 def supplement(record, archive, out):
     with archive.open('rb') as f:
         if hashlib.file_digest(f,'sha256').hexdigest()!=record['sha256']:
@@ -30,26 +43,17 @@ def supplement(record, archive, out):
                 continue
             data=b''.join(entry.get_blocks(65536))
             if 'iproute' in leaf:
-                with libarchive.memory_reader(data) as inner:
-                    for part in inner:
-                        name=clean(part.pathname)
-                        if not name or '..' in name.split('/') or '.git' in name.lower().split('/'):continue
-                        if part.issym: mode,content='120000',os.fsencode(part.linkpath)
-                        elif part.isreg and not part.islnk:
-                            mode='100755' if part.mode & 0o100 else '100644'
-                            content=b''.join(part.get_blocks())
-                        elif part.isdir: continue
-                        else: raise ValueError('unsupported member '+name)
-                        found['iproute2',path+'!.'][name]=mode,content
+                read_flat(data,path,found)
             else:
                 scan(libarchive.memory_reader(data),path+'!',found,configs,hints)
     for (project,path),files in sorted(found.items()):
-        if project not in ('iproute2','busybox','u-boot') or 'Makefile' not in files: continue
+        if project not in ('iproute2','busybox','u-boot'): continue
+        if 'Makefile' not in files and not (project=='iproute2' and 'Makefile.iproute' in files): continue
         if project=='iproute2' and 'ip/ip.c' not in files:continue
         if project=='busybox' and 'include/busybox.h' not in files:continue
         if project=='u-boot' and 'common/main.c' not in files:continue
         c=dict(project=project,path=path,tree=store_tree(project,files))
-        versions=re.findall(rb'^(?:VERSION|PATCHLEVEL|SUBLEVEL)\s*[:?]?=\s*(\d+)',files['Makefile'][1],re.M)
+        versions=re.findall(rb'^(?:VERSION|PATCHLEVEL|SUBLEVEL)\s*[:?]?=\s*(\d+)',(files.get('Makefile') or files['Makefile.iproute'])[1],re.M)
         if versions:c['version']=b'.'.join(versions[:3]).decode()
         pkg=found.get((project,path.rsplit('!',1)[0].rsplit('/',1)[0]))
         if pkg and 'series' in pkg:
