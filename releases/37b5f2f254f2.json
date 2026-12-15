@@ -1,0 +1,48 @@
+{
+  "vendor": "ASUS",
+  "url": "https://dlcdnets.asus.com/pub/ASUS/wireless/RT-AC65P/GPL_RT_AC65P_300438252516.zip?model=RT-AC65P",
+  "download": "https://dlcdnets.asus.com/pub/ASUS/wireless/RT-AC65P/GPL_RT_AC65P_300438252516.zip?model=RT-AC65P",
+  "version": "3.0.0.4.382.52516",
+  "bytes": "602161631",
+  "models": [
+    "RT-AC65P"
+  ],
+  "chips": [
+    "MT7621AT"
+  ],
+  "model": "RT-AC65P",
+  "sha256": "3ea9b2bcb7ce457aa32091def15c80d9d63838b59c19871f447d35d1e52236e2",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL_RT-AC85P_3.0.0.4.382.52516-gcca929d.tgz!asuswrt/release/src/router/busybox-1.17.4",
+      "tree": "0fd3c7675543e5796c1cf574c94883d22ab3d5cd",
+      "version": "1.17.4",
+      "commit": "77943e9c60c402d9c9e020cb9894c94e75a15981"
+    },
+    {
+      "project": "iproute2",
+      "path": "GPL_RT-AC85P_3.0.0.4.382.52516-gcca929d.tgz!asuswrt/release/src/router/iproute2-3.x",
+      "tree": "1a5a710353e32ccb188d0ec0d57cd43762934b6f",
+      "commit": "625680afcf80b344f5198bd1ab32e7bafe72e8ae"
+    },
+    {
+      "project": "linux",
+      "path": "GPL_RT-AC85P_3.0.0.4.382.52516-gcca929d.tgz!asuswrt/release/src-ra-5010/linux/linux-3.10.14.x",
+      "tree": "c65ceccc2945c3bafb1b51f33be6e89cb0240601",
+      "version": "3.10.14",
+      "profile": "config_base",
+      "commit": "4d93f226b0f52068d54acc3ac49cdabc86696ef8"
+    },
+    {
+      "project": "u-boot",
+      "path": "GPL_RT-AC85P_3.0.0.4.382.52516-gcca929d.tgz!asuswrt/release/src-ra-5010/Uboot",
+      "tree": "36608e0890a6ccfcb4d9c38d71ca7d65f1cf10c0",
+      "profile": "config_ac85p",
+      "note": "No AC65P selection. Using the SDK AC85P reference board.",
+      "commit": "79118522354ed633865ec50c0825fd0ecda02e36"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "e5790afecdedd8b8ef71f8b9744ae34065f1970f"
+}

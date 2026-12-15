@@ -1,4 +1,4 @@
-"""Verify component and package Git trees against a downloaded AVM publication."""
+"""Verify component and package Git trees against a downloaded vendor publication."""
 import sys,json,tempfile,hashlib
 from pathlib import Path
 from extract import ROOT,extract,inventory
@@ -29,10 +29,7 @@ def verify(key,archive):
         if record.get('supplement_revision') or record.get('config_revision'):
             more=supplement(record,archive,Path(temp))
             result['configs'].update(more['configs'])
-            if 'vendor' in record:
-            from router_profiles import profiles
-            profiles(result)
-        if record.get('supplement_revision'):
+            if record.get('supplement_revision'):
                 result['components'].extend(more['components'])
         def identity(c):
             return c['project'],c['path'],c.get('source_tree',c['tree']),c['tree'],c.get('package')

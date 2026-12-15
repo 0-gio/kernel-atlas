@@ -1,0 +1,56 @@
+{
+  "vendor": "ASUS",
+  "url": "https://dlcdnets.asus.com/pub/ASUS/wireless/RT-AC1300UHP/GPL_RT_AC1300UHP_300438252243.zip?model=RT-AC1300UHP",
+  "download": "https://dlcdnets.asus.com/pub/ASUS/wireless/RT-AC1300UHP/GPL_RT_AC1300UHP_300438252243.zip?model=RT-AC1300UHP",
+  "version": "3.0.0.4.382.52243",
+  "bytes": "708356528",
+  "models": [
+    "RT-AC1300UHP"
+  ],
+  "chips": [
+    "IPQ4018"
+  ],
+  "model": "RT-AC1300UHP",
+  "sha256": "cbf96da5afde88a55bac2731f5957074e009594dceefb88a1797bf4440ec2482",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL_RT-AC58U_3.0.0.4.382.52243-g06ac406.tgz!asuswrt/release/src/router/busybox-1.17.4",
+      "tree": "7885e6c387b7394745fac1db2a4ee5b0bc845fb7",
+      "version": "1.17.4",
+      "commit": "0756bac99cbdb0918809e402543503da9e9464e8"
+    },
+    {
+      "project": "iproute2",
+      "path": "GPL_RT-AC58U_3.0.0.4.382.52243-g06ac406.tgz!asuswrt/release/src/router/iproute2-3.x",
+      "tree": "1a5a710353e32ccb188d0ec0d57cd43762934b6f",
+      "commit": "c549efefbbbd7ccecc8d3708833a3b2efa4450f7"
+    },
+    {
+      "project": "linux",
+      "path": "GPL_RT-AC58U_3.0.0.4.382.52243-g06ac406.tgz!asuswrt/release/src-qca-dakota/linux/linux-3.14.x",
+      "tree": "8d7258f1f07e5189312db64028f2c65f31abb645",
+      "version": "3.14.77",
+      "profile": "config_base",
+      "commit": "80d964baa350511be63a0949aeb04c626f8e4c47"
+    },
+    {
+      "project": "u-boot",
+      "path": "GPL_RT-AC58U_3.0.0.4.382.52243-g06ac406.tgz!asuswrt/release/src-qca-dakota/asustools/u-boot-2013.07-rc1",
+      "tree": "53de19b987272633e71bf97ca941c8c7dbbc4bd7",
+      "version": "2013.07",
+      "profile": "qemu_mips_config",
+      "commit": "be8dd7871c9245a42baa3b55ef9f237252ea7b90"
+    },
+    {
+      "project": "u-boot",
+      "path": "GPL_RT-AC58U_3.0.0.4.382.52243-g06ac406.tgz!asuswrt/release/src-qca-dakota/uboot-1.0",
+      "tree": "eb35b281959f43d69f6f4c1079e0bf2623de1a6b",
+      "version": "2012.07",
+      "profile": "ipq40xx_cdp_config",
+      "commit": "4303bcccf74b86d6b9b94ce2a8159c90bd91fa98"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "e5790afecdedd8b8ef71f8b9744ae34065f1970f"
+}

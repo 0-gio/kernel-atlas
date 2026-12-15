@@ -1,0 +1,35 @@
+{
+  "vendor": "TP-Link",
+  "url": "https://static.tp-link.com/resources/gpl/Archer_C59_v1_GPL.tar.bz2",
+  "download": "https://static.tp-link.com/resources/gpl/Archer_C59_v1_GPL.tar.bz2",
+  "version": "Archer_C59_v1_GPL.tar.bz2",
+  "bytes": "305717432",
+  "models": [
+    "Archer C59 v1.x"
+  ],
+  "chips": [
+    "QCA9561"
+  ],
+  "model": "Archer C59 v1.x",
+  "sha256": "7e8220409a0448b68acfead6d35452ba5653571a300523f6f7e30fe74e3b4b4c",
+  "components": [
+    {
+      "project": "linux",
+      "path": "Archer_C59_v1_GPL/openwrt/qca/src/linux",
+      "tree": "0499c805e8202735c3ad88546329dab2b836cae8",
+      "version": "3.3.8",
+      "profile": "mips/malta_defconfig",
+      "commit": "7ba8aee48df5c4c9e3a1295586c186e4952d44a6"
+    },
+    {
+      "project": "u-boot",
+      "path": "Archer_C59_v1_GPL/openwrt/qca/src/u-boot",
+      "tree": "12149cd39fbb49153603122d5ed5c99c22f43ac0",
+      "version": "2012.07",
+      "profile": "qemu_mips_config",
+      "commit": "c5e8939f480263e89ca890853c0cb27a25f0607a"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "e5790afecdedd8b8ef71f8b9744ae34065f1970f"
+}

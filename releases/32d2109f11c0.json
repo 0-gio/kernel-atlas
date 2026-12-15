@@ -1,0 +1,53 @@
+{
+  "vendor": "ASUS",
+  "url": "https://dlcdnets.asus.com/pub/ASUS/wireless/DSL-AC87VG/GPL_DSL_AC87VG_v10518_build305.zip?model=DSL-AC87VG",
+  "download": "https://dlcdnets.asus.com/pub/ASUS/wireless/DSL-AC87VG/GPL_DSL_AC87VG_v10518_build305.zip?model=DSL-AC87VG",
+  "version": "1.05.18_build305",
+  "bytes": "550040848",
+  "models": [
+    "DSL-AC87VG"
+  ],
+  "chips": [
+    "BCM63138"
+  ],
+  "model": "DSL-AC87VG",
+  "sha256": "d53082f5bdc0e48ce3b3a8312df5b00ed18393c3a1c60408645011906a94cf8f",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL_DSL_AC87VG_v10518_build305/DSL-AC87VG_FW_v1_05_18_Build305_GPL_official.tar.bz2!DSL-AC87VG_FW_v1_05_18_Build305_GPL_official/extern/broadcom-bsp-4.16L05/userspace/gpl/apps/busybox",
+      "tree": "a7779f67df605bb6c62811b300c26d8e518d3f9c",
+      "version": "1.17.2",
+      "commit": "1d63c5f540527df0507104e2ef82594de1cca93e"
+    },
+    {
+      "project": "busybox",
+      "path": "GPL_DSL_AC87VG_v10518_build305/DSL-AC87VG_FW_v1_05_18_Build305_GPL_official.tar.bz2!DSL-AC87VG_FW_v1_05_18_Build305_GPL_official/extern/broadcom-bsp-4.16L05/userspace/gpl/apps/busybox.tar.bz2!busybox",
+      "tree": "4446690d48e1fa2ad98be38e8d6e66e4d299b5f4",
+      "version": "1.17.2",
+      "commit": "215a145ddb8b567b9510250afa48d72787012a7d"
+    },
+    {
+      "project": "iproute2",
+      "path": "GPL_DSL_AC87VG_v10518_build305/DSL-AC87VG_FW_v1_05_18_Build305_GPL_official.tar.bz2!DSL-AC87VG_FW_v1_05_18_Build305_GPL_official/extern/broadcom-bsp-4.16L05/userspace/gpl/apps/iproute2",
+      "tree": "6bed2b7d8903c30b43b7c7de82cf722b5751a821",
+      "commit": "c3fced9d81a5ab52e92b8a4c4df355cba02dc3cf"
+    },
+    {
+      "project": "iproute2",
+      "path": "GPL_DSL_AC87VG_v10518_build305/DSL-AC87VG_FW_v1_05_18_Build305_GPL_official.tar.bz2!DSL-AC87VG_FW_v1_05_18_Build305_GPL_official/extern/broadcom-bsp-4.16L05/userspace/gpl/apps/iproute2.tar.bz2!iproute2",
+      "tree": "bc421c447ac2312076203b4ec32092b8bbd0c1b2",
+      "commit": "14c5bd2579ebceedaed0ebf287e59dcf46b8714a"
+    },
+    {
+      "project": "linux",
+      "path": "GPL_DSL_AC87VG_v10518_build305/DSL-AC87VG_FW_v1_05_18_Build305_GPL_official.tar.bz2!DSL-AC87VG_FW_v1_05_18_Build305_GPL_official/extern/broadcom-bsp-4.16L05/kernel/linux-3.4rt",
+      "tree": "1fd863322a74d9044a1bea91bfde5b4e50fc3b6c",
+      "version": "3.4.11",
+      "profile": "shipped",
+      "commit": "a7f303c37f58f4563011497809692172c9d5c91d"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "e5790afecdedd8b8ef71f8b9744ae34065f1970f"
+}

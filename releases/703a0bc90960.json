@@ -1,0 +1,53 @@
+{
+  "vendor": "ASUS",
+  "url": "https://dlcdnets.asus.com/pub/ASUS/wireless/RT-AC57U/GPL_RT_AC57U_300438010923.zip?model=RT-AC57U",
+  "download": "https://dlcdnets.asus.com/pub/ASUS/wireless/RT-AC57U/GPL_RT_AC57U_300438010923.zip?model=RT-AC57U",
+  "version": "3.0.0.4.380_10923",
+  "bytes": "590779179",
+  "models": [
+    "RT-AC57U"
+  ],
+  "chips": [
+    "MT7621AT"
+  ],
+  "model": "RT-AC57U",
+  "sha256": "9803920d836c8bee4af75783e06e7e0a6954677681d568c94bb1de7f5898050a",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL_RT-AC57U_3.0.0.4.380.10923-g3f93b02.tgz!asuswrt/release/src/router/busybox",
+      "tree": "a13fa97a1a26182d8fa1b50379f2322987aa64b2",
+      "version": "1.17.4",
+      "commit": "4f1c6974cab480c09dc382f55d7f75bf89df5c67"
+    },
+    {
+      "project": "iproute2",
+      "path": "GPL_RT-AC57U_3.0.0.4.380.10923-g3f93b02.tgz!asuswrt/release/src/router/iproute2",
+      "tree": "eab0daa5fa212ad42aea43b2c2ed2998fe38ca17",
+      "commit": "c639f121e87cd2390b77532b4ed5aa515ac69036"
+    },
+    {
+      "project": "iproute2",
+      "path": "GPL_RT-AC57U_3.0.0.4.380.10923-g3f93b02.tgz!asuswrt/release/src/router/iproute2-3.x",
+      "tree": "1a5a710353e32ccb188d0ec0d57cd43762934b6f",
+      "commit": "3e15982408d9e4b010fcf4ef241c8410eff263e5"
+    },
+    {
+      "project": "linux",
+      "path": "GPL_RT-AC57U_3.0.0.4.380.10923-g3f93b02.tgz!asuswrt/release/src-ra-4300/linux/linux-2.6.36.x",
+      "tree": "0c0aae2aa4b8fcf0d7ff2277ba93bce10c14b1d9",
+      "version": "2.6.36",
+      "profile": "config_base",
+      "commit": "1f062a3d9256a5e99c70e4e29b6877c1078af3aa"
+    },
+    {
+      "project": "u-boot",
+      "path": "GPL_RT-AC57U_3.0.0.4.380.10923-g3f93b02.tgz!asuswrt/release/src-ra-4300/Uboot",
+      "tree": "fcf89cea34c320abbcc288f2e01d496ee21e4a3f",
+      "profile": "shipped",
+      "commit": "8b3b543fcea63298e95c6c555ac27101ceadb4d2"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "e5790afecdedd8b8ef71f8b9744ae34065f1970f"
+}

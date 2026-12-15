@@ -1,0 +1,41 @@
+{
+  "vendor": "ASUS",
+  "url": "https://dlcdnets.asus.com/pub/ASUS/wireless/RT-AX1800S/GPL_RT_AX1800S_V2_300438833965.zip?model=RT-AX1800S",
+  "download": "https://dlcdnets.asus.com/pub/ASUS/wireless/RT-AX1800S/GPL_RT_AX1800S_V2_300438833965.zip?model=RT-AX1800S",
+  "version": "3.0.0.4.388_33965",
+  "bytes": "515193703",
+  "models": [
+    "RT-AX1800S"
+  ],
+  "chips": [
+    "MT7621AT"
+  ],
+  "model": "RT-AX1800S",
+  "sha256": "e8236e5cd08ba97a3c3fa8b05ff3c19c454a4c3b15f066d3ec03e5fda21d75d6",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL_RT-AX57M_3.0.0.4.388.33965-g895dddb.tgz!asuswrt/release/src/router/busybox",
+      "tree": "0168316c9f52019efb7e05fa379cd08ff4f224ed",
+      "version": "1.25.1",
+      "commit": "ed46d23a287b87fb9b5fc1a8fdc34c1f63cae8c6"
+    },
+    {
+      "project": "iproute2",
+      "path": "GPL_RT-AX57M_3.0.0.4.388.33965-g895dddb.tgz!asuswrt/release/src/router/iproute2-5.18.0",
+      "tree": "2fa852ed40e8e121cb807ddaa48d952f6cd211ed",
+      "commit": "2987de4eb6ff62c3f4522522f01ca262aec4c290"
+    },
+    {
+      "project": "linux",
+      "path": "GPL_RT-AX57M_3.0.0.4.388.33965-g895dddb.tgz!asuswrt/release/src-mtk-MT798X/linux/linux-5.4.x",
+      "tree": "7f260c84fab5dc1a74c46bdab6a5de403dc00d6b",
+      "version": "5.4.246",
+      "profile": "config_base_7981",
+      "commit": "0f389cbc62e3eb39d023104fc9a393d4eefff78c"
+    }
+  ],
+  "configs": {},
+  "issue": "ASUS download contains MT798x sources. The MT7981 build does not verify the listed MT7621 board.",
+  "atlas_revision": "e5790afecdedd8b8ef71f8b9744ae34065f1970f"
+}

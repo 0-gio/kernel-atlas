@@ -1,0 +1,53 @@
+{
+  "vendor": "ASUS",
+  "url": "https://dlcdnets.asus.com/pub/ASUS/wireless/DSL-AC88U/GPL_DSL_AC88U_v11006_build591.zip?model=DSL-AC88U",
+  "download": "https://dlcdnets.asus.com/pub/ASUS/wireless/DSL-AC88U/GPL_DSL_AC88U_v11006_build591.zip?model=DSL-AC88U",
+  "version": "1.10.06_Build591",
+  "bytes": "576443715",
+  "models": [
+    "DSL-AC88U (Annex A)"
+  ],
+  "chips": [
+    "BCM63138"
+  ],
+  "model": "DSL-AC88U (Annex A)",
+  "sha256": "5a919e0c3a6fab0922499e32285d8f73bb31778536fb5535a3268b2dd2d721f0",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL_DSL_AC88U_v11006_build591/DSL-AC88U_FW_V1_10_06_Build591_GPL_official.tar.bz2!DSL-AC88U_FW_V1_10_06_Build591_GPL_official/extern/broadcom-bsp-4.16L05/userspace/gpl/apps/busybox",
+      "tree": "a7779f67df605bb6c62811b300c26d8e518d3f9c",
+      "version": "1.17.2",
+      "commit": "1935dea05bb4e6f2039be20238e3937f95eb58b3"
+    },
+    {
+      "project": "busybox",
+      "path": "GPL_DSL_AC88U_v11006_build591/DSL-AC88U_FW_V1_10_06_Build591_GPL_official.tar.bz2!DSL-AC88U_FW_V1_10_06_Build591_GPL_official/extern/broadcom-bsp-4.16L05/userspace/gpl/apps/busybox.tar.bz2!busybox",
+      "tree": "4446690d48e1fa2ad98be38e8d6e66e4d299b5f4",
+      "version": "1.17.2",
+      "commit": "eb9bf201b1ce5771c2d472279f1fef52ffa12ac3"
+    },
+    {
+      "project": "iproute2",
+      "path": "GPL_DSL_AC88U_v11006_build591/DSL-AC88U_FW_V1_10_06_Build591_GPL_official.tar.bz2!DSL-AC88U_FW_V1_10_06_Build591_GPL_official/extern/broadcom-bsp-4.16L05/userspace/gpl/apps/iproute2",
+      "tree": "6bed2b7d8903c30b43b7c7de82cf722b5751a821",
+      "commit": "abeb9a6240c76cc125a6c686f387d23d22d8f138"
+    },
+    {
+      "project": "iproute2",
+      "path": "GPL_DSL_AC88U_v11006_build591/DSL-AC88U_FW_V1_10_06_Build591_GPL_official.tar.bz2!DSL-AC88U_FW_V1_10_06_Build591_GPL_official/extern/broadcom-bsp-4.16L05/userspace/gpl/apps/iproute2.tar.bz2!iproute2",
+      "tree": "bc421c447ac2312076203b4ec32092b8bbd0c1b2",
+      "commit": "0a042159c191572eaf0130eb6d2aa7d8faaa4c4e"
+    },
+    {
+      "project": "linux",
+      "path": "GPL_DSL_AC88U_v11006_build591/DSL-AC88U_FW_V1_10_06_Build591_GPL_official.tar.bz2!DSL-AC88U_FW_V1_10_06_Build591_GPL_official/extern/broadcom-bsp-4.16L05/kernel/linux-3.4rt",
+      "tree": "fb4b7112696ce6b498cb1a11ee629440cdc3c667",
+      "version": "3.4.11",
+      "profile": "shipped",
+      "commit": "714daaa279163e2bc035ae3bf4bfc801c0f42829"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "e5790afecdedd8b8ef71f8b9744ae34065f1970f"
+}

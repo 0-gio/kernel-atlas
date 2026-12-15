@@ -1,0 +1,56 @@
+{
+  "vendor": "ASUS",
+  "url": "https://dlcdnets.asus.com/pub/ASUS/wireless/Lyra_mini/GPL_MAP_AC1300_300438446249.zip?model=Lyra%20Mini",
+  "download": "https://dlcdnets.asus.com/pub/ASUS/wireless/Lyra_mini/GPL_MAP_AC1300_300438446249.zip?model=Lyra%20Mini",
+  "version": "3.0.0.4.384.46249",
+  "bytes": "586972731",
+  "models": [
+    "Lyra Mini"
+  ],
+  "chips": [
+    "IPQ4018"
+  ],
+  "model": "Lyra Mini",
+  "sha256": "4e4dd463099bf1e3b3719246148ae51349bfd5af826bf42a877583d15de4548b",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL_MAP-AC1300_3.0.0.4.384.46249-g97d05bb.tgz!asuswrt/release/src/router/busybox-1.17.4",
+      "tree": "d323abde561f61387eec232717548837d7c0d725",
+      "version": "1.17.4",
+      "commit": "f939f7638d8b1fec332d3f8285ccd2e6a6c818f3"
+    },
+    {
+      "project": "iproute2",
+      "path": "GPL_MAP-AC1300_3.0.0.4.384.46249-g97d05bb.tgz!asuswrt/release/src/router/iproute2-3.x",
+      "tree": "3217e9b0680b103b3a769de620b3ce30ccbb45fb",
+      "commit": "1a5b0e78d5d0ec1f132d1ac5255854401159e8a1"
+    },
+    {
+      "project": "linux",
+      "path": "GPL_MAP-AC1300_3.0.0.4.384.46249-g97d05bb.tgz!asuswrt/release/src-qca-dakota/linux/linux-3.14.x",
+      "tree": "3c9ba96784257393a1dfdd441d7d925d0e549c4d",
+      "version": "3.14.77",
+      "profile": "config_base",
+      "commit": "8ffe5be60620e29baafd3e7142fffbb4dfc1ed62"
+    },
+    {
+      "project": "u-boot",
+      "path": "GPL_MAP-AC1300_3.0.0.4.384.46249-g97d05bb.tgz!asuswrt/release/src-qca-dakota/asustools/u-boot-2013.07-rc1",
+      "tree": "53de19b987272633e71bf97ca941c8c7dbbc4bd7",
+      "version": "2013.07",
+      "profile": "qemu_mips_config",
+      "commit": "56fefe7375f278199f89a3f35b756aa11058edb1"
+    },
+    {
+      "project": "u-boot",
+      "path": "GPL_MAP-AC1300_3.0.0.4.384.46249-g97d05bb.tgz!asuswrt/release/src-qca-dakota/uboot-1.0",
+      "tree": "d298e8c1e65b230f8feae4c290966a0ff49ccd69",
+      "version": "2012.07",
+      "profile": "ipq40xx_cdp_config",
+      "commit": "b0325e8977cf3e2346102b1c566f195c57bfad09"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "e5790afecdedd8b8ef71f8b9744ae34065f1970f"
+}

@@ -1,0 +1,56 @@
+{
+  "vendor": "ASUS",
+  "url": "https://dlcdnets.asus.com/pub/ASUS/wireless/RT-AC58U/GPL_RT_AC58U_300438252243.zip?model=RT-AC58U",
+  "download": "https://dlcdnets.asus.com/pub/ASUS/wireless/RT-AC58U/GPL_RT_AC58U_300438252243.zip?model=RT-AC58U",
+  "version": "3.0.0.4.382.52243",
+  "bytes": "708356528",
+  "models": [
+    "RT-AC58U"
+  ],
+  "chips": [
+    "IPQ4018"
+  ],
+  "model": "RT-AC58U",
+  "sha256": "cbf96da5afde88a55bac2731f5957074e009594dceefb88a1797bf4440ec2482",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL_RT-AC58U_3.0.0.4.382.52243-g06ac406.tgz!asuswrt/release/src/router/busybox-1.17.4",
+      "tree": "7885e6c387b7394745fac1db2a4ee5b0bc845fb7",
+      "version": "1.17.4",
+      "commit": "76a0731c28da4914ee2636e84277a6304c1f9083"
+    },
+    {
+      "project": "iproute2",
+      "path": "GPL_RT-AC58U_3.0.0.4.382.52243-g06ac406.tgz!asuswrt/release/src/router/iproute2-3.x",
+      "tree": "1a5a710353e32ccb188d0ec0d57cd43762934b6f",
+      "commit": "f1199d9ccb8db2432ed28fcb91bd5b2ba6852f29"
+    },
+    {
+      "project": "linux",
+      "path": "GPL_RT-AC58U_3.0.0.4.382.52243-g06ac406.tgz!asuswrt/release/src-qca-dakota/linux/linux-3.14.x",
+      "tree": "8d7258f1f07e5189312db64028f2c65f31abb645",
+      "version": "3.14.77",
+      "profile": "config_base",
+      "commit": "b2b90915aa56e49a83918997254edf8b917a31bc"
+    },
+    {
+      "project": "u-boot",
+      "path": "GPL_RT-AC58U_3.0.0.4.382.52243-g06ac406.tgz!asuswrt/release/src-qca-dakota/asustools/u-boot-2013.07-rc1",
+      "tree": "53de19b987272633e71bf97ca941c8c7dbbc4bd7",
+      "version": "2013.07",
+      "profile": "qemu_mips_config",
+      "commit": "fd3ed91b83901d468972c84c74b9ac4e592275e1"
+    },
+    {
+      "project": "u-boot",
+      "path": "GPL_RT-AC58U_3.0.0.4.382.52243-g06ac406.tgz!asuswrt/release/src-qca-dakota/uboot-1.0",
+      "tree": "eb35b281959f43d69f6f4c1079e0bf2623de1a6b",
+      "version": "2012.07",
+      "profile": "ipq40xx_cdp_config",
+      "commit": "f36d84624afd1f53020d6c95c15458c2eb26e6b3"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "e5790afecdedd8b8ef71f8b9744ae34065f1970f"
+}

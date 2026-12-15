@@ -1,0 +1,48 @@
+{
+  "vendor": "MikroTik",
+  "url": "https://github.com/tikoci/mikrotik-gpl/tree/3f8863249e7d944c935b3a58bcbebb1e9b307b58/2025-03-19/linux-5.6.3",
+  "download": "https://codeload.github.com/tikoci/mikrotik-gpl/tar.gz/3f8863249e7d944c935b3a58bcbebb1e9b307b58",
+  "version": "Linux 5.6.3",
+  "bytes": "209117040",
+  "models": [
+    "750GL (RB750GL)",
+    "hAP ac 2 (RBD52G-5HacD2HnD-TC)",
+    "Audience (RBD25G-5HPacQD2HPnD)",
+    "Chateau LTE12 (RBD53G-5HacD2HnD-TC &EG12-EA)",
+    "hAP ac 3 (RBD53iG-5HacD2HnD)",
+    "hAP ac 3 LTE6 (RBD53GR-5HacD2HnD &R11e-LTE6)",
+    "hEX (RB750Gr2)",
+    "RB962UiGS-5HacT2HnT (hAP ac)"
+  ],
+  "chips": [
+    "AR7242",
+    "IPQ4018",
+    "IPQ4019",
+    "QCA9556",
+    "QCA9558"
+  ],
+  "model": "750GL (RB750GL), hAP ac 2 (RBD52G-5HacD2HnD-TC), Audience (RBD25G-5HPacQD2HPnD), Chateau LTE12 (RBD53G-5HacD2HnD-TC &EG12-EA), hAP ac 3 (RBD53iG-5HacD2HnD), hAP ac 3 LTE6 (RBD53GR-5HacD2HnD &R11e-LTE6), hEX (RB750Gr2), RB962UiGS-5HacT2HnT (hAP ac)",
+  "sha256": "f96c9485fbadd624ba5f48fa1e4b317caceed897807725eebbfa39f7895787e9",
+  "components": [
+    {
+      "project": "linux",
+      "path": "mikrotik-gpl-3f8863249e7d944c935b3a58bcbebb1e9b307b58/2025-03-19/linux-5.6.3",
+      "tree": "e298d78be73e7989502934ead6555c459281b5a8",
+      "version": "5.6.3",
+      "profile": "mips/ath79_defconfig",
+      "platform": "AR7242 / QCA9556 / QCA9558",
+      "commit": "111102fcdbebcc83d1f58ad5f186ea3421a23e90"
+    },
+    {
+      "project": "linux",
+      "path": "mikrotik-gpl-3f8863249e7d944c935b3a58bcbebb1e9b307b58/2025-03-19/linux-5.6.3",
+      "tree": "e298d78be73e7989502934ead6555c459281b5a8",
+      "version": "5.6.3",
+      "profile": "arm/qcom_defconfig",
+      "platform": "IPQ4018 / IPQ4019",
+      "commit": "111102fcdbebcc83d1f58ad5f186ea3421a23e90"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "e5790afecdedd8b8ef71f8b9744ae34065f1970f"
+}
