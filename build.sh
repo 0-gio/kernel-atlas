@@ -361,7 +361,9 @@ HEADER
         2.4.*)
             sed -i 's/__FILE__ ":"__FUNCTION__, __LINE__/__FILE__, __LINE__/g' include/asm-mips/system.h
             sed -i 's/extern void save_fp(void\*);/extern void save_fp(struct task_struct *);/' arch/mips/kernel/process.c
-            sed -i 's/^extern __inline__ char \*strcpy(/static __inline__ char *strcpy(/' include/asm-mips/string.h
+            # The compiler can emit out-of-line calls. Use the kernel's own
+            # lib/string.c implementation in place of its inline-only override.
+            sed -i '/^#define __HAVE_ARCH_STRCPY$/,/^}$/d' include/asm-mips/string.h
             # GCC no longer accepts casts as assignment targets in get_user.
             sed -i -E '/__get_user_(no)?check\(\(__typeof__/s/\(__typeof__\(\*\(ptr\)\)\)\(x\)/(x)/' include/asm-mips/uaccess.h
             sed -i -E 's/__typeof(_{2})?\(\*\(ptr\)\) __gu_val;/__typeof__(__builtin_choose_expr(sizeof(*(ptr)) == 8, 0ULL, 0UL)) __gu_val;/' include/asm-mips/uaccess.h
