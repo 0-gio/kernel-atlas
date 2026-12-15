@@ -39,8 +39,29 @@ config() {
     echo "$hash  $root/configs/$hash" | sha256sum -c -
     cp "$root/configs/$hash" .config
 }
+install_compiler() {
+    cd ..
+    tool=x86_64-gcc-$gcc-nolibc-$target.tar.xz
+    for host in cdn.kernel.org www.kernel.org mirrors.edge.kernel.org; do
+        if curl -fsSL --retry 1 --connect-timeout 15 "https://$host/pub/tools/crosstool/files/bin/x86_64/$gcc/$tool" -o "$tool"; then break; fi
+    done
+    grep -F "  $tool" "$root/gcc.sha256" | sha256sum -c -
+    tar xf "$tool"
+    export PATH="$work/gcc-$gcc-nolibc/$target/bin:$PATH"
+    cd src
+}
 jobs=$(nproc)
 case "$project" in
+u-boot)
+    # The archive contains a toolchain download, with no AVM board selection.
+    echo 'U-Boot toolchain source check using the supplied QEMU MIPS board'
+    target=mips-linux
+    gcc=8.5.0
+    install_compiler
+    make CROSS_COMPILE=mips-linux- qemu_mips_config
+    make -j"$jobs" CROSS_COMPILE=mips-linux- HOSTCFLAGS="-O2 -fcommon" u-boot
+    file=u-boot
+    ;;
 linux)
     vars=.kernelvariables.avm
     if [[ ! -s "$vars" ]]; then vars=.kernelvariables; fi
@@ -80,15 +101,7 @@ linux)
             export LD_LIBRARY_PATH="$work/tools/usr/lib/x86_64-linux-gnu"
             ;;
     esac
-    cd ..
-    tool=x86_64-gcc-$gcc-nolibc-$target.tar.xz
-    for host in cdn.kernel.org www.kernel.org mirrors.edge.kernel.org; do
-        if curl -fsSL --retry 1 --connect-timeout 15 "https://$host/pub/tools/crosstool/files/bin/x86_64/$gcc/$tool" -o "$tool"; then break; fi
-    done
-    grep -F "  $tool" "$root/gcc.sha256" | sha256sum -c -
-    tar xf "$tool"
-    export PATH="$work/gcc-$gcc-nolibc/$target/bin:$PATH"
-    cd src
+    install_compiler
     # GNU make 3.82+ rejects recipes combining pattern and explicit targets.
     sed -i -e 's/^config %config:/%config:/' -e 's|^/ %/:|%/:|' Makefile
     if [[ $(jq -r .url "$record") == *-iks34.tar* ]]; then export KERNEL_LAYOUT=iks34; fi

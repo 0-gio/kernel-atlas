@@ -54,6 +54,9 @@ def scan(reader, origin, groups, configs, hints, depth=0):
             if config and mode.startswith('100') and len(data)<2000000:
                 configs[origin+path]=data
             if nested and mode.startswith('100') and data and (not m or '/' not in m['rel']):
+                # One AVM publication contains a truncated, unrelated library.
+                if path=='GPL/GPL-avmacllib.tar.gz' and hashlib.sha256(data).hexdigest()=='9c9d986597f03e470e2790d8b81c8f1f183a58f214214ff2b07d786d381a8354':
+                    continue
                 scan(libarchive.memory_reader(data),origin+path+'!',groups,configs,hints,depth+1)
             if m:
                 name=m['name'].lower()
@@ -94,6 +97,8 @@ def extract(row,archive,output):
         sha=hashlib.file_digest(f,'sha256').hexdigest()
     groups=defaultdict(dict); configs={}; hints=set()
     result=dict(row,sha256=sha,components=[],configs={})
+    if sha=='d53a1a4137318236931b6e852fa78fcc21315ee01493fe8b3a5c6b4605fdc811':
+        result['issue']='Skipped truncated GPL/GPL-avmacllib.tar.gz. Separate kernel and utility archives are readable.'
     if not archive.stat().st_size:
         result['issue']='Empty file on the vendor server'
         return result

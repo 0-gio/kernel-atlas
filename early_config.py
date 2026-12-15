@@ -9,7 +9,7 @@ with archive.open('rb') as src:
 with tarfile.open(archive,mode='r|*') as tar:
     for entry in tar:
         path=entry.name.removeprefix('./')
-        match=re.fullmatch(r'GPL/kernel_(.+)_build/Config[.]\1',path)
+        match=re.fullmatch(r'(?:GPL/)?(?:base/)?kernel_(.+)_build/Config[.]\1',path)
         if not (match and entry.isfile() and entry.size<2000000):continue
         if not any(c['path'].startswith(path.rsplit('/',1)[0]+'/') for c in r['components']):continue
         data=tar.extractfile(entry).read()
