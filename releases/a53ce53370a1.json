@@ -1,0 +1,36 @@
+{
+  "model": "fritzbox-7270-v2",
+  "version": "06.05",
+  "bytes": "348193398",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-7270-v2/fritzbox7270-source-files-06.05.tar.gz",
+  "sha256": "a2db59076c1cd28429e2a4a792fe7479ecb0cd8f7366c52814630069e330e407",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL/GPL-gcc.tar.gz!dl/busybox-1.19.3.tar.bz2!busybox-1.19.3",
+      "tree": "6044a3e180389e63c55173f5018bf2ddaa195cd6",
+      "version": "1.19.3",
+      "commit": "010acc5b0d8d9dc643cf13ba192b102b8e55e01b"
+    },
+    {
+      "project": "linux",
+      "path": "GPL/GPL-release_kernel.tar.gz!linux-2.6.32",
+      "tree": "6947c145c039421232bd5411d844d9838ffc0f0c",
+      "version": "2.6.32",
+      "commit": "23c50a3a2df5d91e0416d6b750642bc4169243cd"
+    }
+  ],
+  "configs": {
+    "GPL/GPL-gcc.tar.gz!busybox.config.ar10": "3a314c9c828f67510c8db31ed66eda7cd29e4da75000484a3071bc45b9bdd461",
+    "GPL/GPL-gcc.tar.gz!busybox.config.ar9": "3a314c9c828f67510c8db31ed66eda7cd29e4da75000484a3071bc45b9bdd461",
+    "GPL/GPL-gcc.tar.gz!busybox.config.arm1176": "97bcd186b93b705e2886c981ae267d1e0040769eea25bcf406689217c0ba366f",
+    "GPL/GPL-gcc.tar.gz!busybox.config.iks": "30a5a0dabc870a83833f36250d48fe91493454c6b1abe09e79cdc65b22cd36bc",
+    "GPL/GPL-gcc.tar.gz!busybox.config.iks34": "30a5a0dabc870a83833f36250d48fe91493454c6b1abe09e79cdc65b22cd36bc",
+    "GPL/GPL-gcc.tar.gz!busybox.config.ur8": "3a314c9c828f67510c8db31ed66eda7cd29e4da75000484a3071bc45b9bdd461",
+    "GPL/GPL-gcc.tar.gz!busybox.config.virian": "3a314c9c828f67510c8db31ed66eda7cd29e4da75000484a3071bc45b9bdd461",
+    "GPL/GPL-gcc.tar.gz!busybox.config.vr9": "30a5a0dabc870a83833f36250d48fe91493454c6b1abe09e79cdc65b22cd36bc",
+    "GPL/GPL-gcc.tar.gz!busybox.config.wasp": "3a314c9c828f67510c8db31ed66eda7cd29e4da75000484a3071bc45b9bdd461",
+    "GPL/GPL-gcc.tar.gz!busybox.config.x86": "73b469e9f96e29fed29719316d8e8d310f9514ca55335855d786afe64f703583"
+  },
+  "atlas_revision": "0ab7bf0092460c7d1bcc01ab045398c6c4aa2917"
+}

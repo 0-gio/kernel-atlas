@@ -1,0 +1,36 @@
+{
+  "model": "fritzbox-7360-sl",
+  "version": "06.00",
+  "bytes": "327504102",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-7360-sl/source-files-FRITZ.Box_Fon_WLAN_7360_SL.AnnexB-06.00.tar.gz",
+  "sha256": "fa88bc5631a608bdcd5c07aaabfc3fa8ee2e5598614d05248fcf1ed8bd428a67",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL/GPL-gcc.tar.gz!dl/busybox-1.19.3.tar.bz2!busybox-1.19.3",
+      "tree": "6044a3e180389e63c55173f5018bf2ddaa195cd6",
+      "version": "1.19.3",
+      "commit": "2c11ef84cd4270538c4f59d930761f4174485270"
+    },
+    {
+      "project": "linux",
+      "path": "GPL/GPL-release_kernel.tar.gz!linux-2.6.32",
+      "tree": "5433f26fe8813b61bc6847f1ede8defdb6a0b165",
+      "version": "2.6.32",
+      "commit": "4955d5b757ba5a9f4af7f9882f2d4b7211cf681b"
+    }
+  ],
+  "configs": {
+    "GPL/GPL-gcc.tar.gz!busybox.config.ar10": "cdb0f251aeb48217614bf71245e4420d385402b2f8c782d51f5389d79d11c836",
+    "GPL/GPL-gcc.tar.gz!busybox.config.ar9": "cdb0f251aeb48217614bf71245e4420d385402b2f8c782d51f5389d79d11c836",
+    "GPL/GPL-gcc.tar.gz!busybox.config.arm1176": "97bcd186b93b705e2886c981ae267d1e0040769eea25bcf406689217c0ba366f",
+    "GPL/GPL-gcc.tar.gz!busybox.config.iks": "192fd4a6c06d9f9fd4b066f8f383db0abe1de6aba534312a306fa9f83c3152f4",
+    "GPL/GPL-gcc.tar.gz!busybox.config.iks34": "cdb0f251aeb48217614bf71245e4420d385402b2f8c782d51f5389d79d11c836",
+    "GPL/GPL-gcc.tar.gz!busybox.config.ur8": "3ec6d2f6ece893ab34f0a254634645c07c587c64641e8f3510c26d12ede355a3",
+    "GPL/GPL-gcc.tar.gz!busybox.config.virian": "2d243d58d4233dbbfeeedea65666d3974bc36b450963df8e826f377d9c76ece9",
+    "GPL/GPL-gcc.tar.gz!busybox.config.vr9": "cdb0f251aeb48217614bf71245e4420d385402b2f8c782d51f5389d79d11c836",
+    "GPL/GPL-gcc.tar.gz!busybox.config.wasp": "e76035190160c2e1c8bd3bd76791883ad6e4d1bed570be89cb9b84933f1d9093",
+    "GPL/GPL-gcc.tar.gz!busybox.config.x86": "73b469e9f96e29fed29719316d8e8d310f9514ca55335855d786afe64f703583"
+  },
+  "atlas_revision": "0ab7bf0092460c7d1bcc01ab045398c6c4aa2917"
+}

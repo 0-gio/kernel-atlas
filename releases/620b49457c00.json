@@ -1,0 +1,36 @@
+{
+  "model": "fritzbox-7330-sl",
+  "version": "06.01",
+  "bytes": "348809090",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-7330-sl/source-files-FRITZ.Box_7330_SL.06.01.tar.gz",
+  "sha256": "af060e466082519421ea89b3239a2dbecaedea5e23f5904ff840c5eccbdceb71",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL/GPL-gcc.tar.gz!dl/busybox-1.19.3.tar.bz2!busybox-1.19.3",
+      "tree": "6044a3e180389e63c55173f5018bf2ddaa195cd6",
+      "version": "1.19.3",
+      "commit": "2fe54bd8716577bcf677ab31a4ff937f9c82d0a6"
+    },
+    {
+      "project": "linux",
+      "path": "GPL/GPL-release_kernel.tar.gz!linux-2.6.32",
+      "tree": "7b5472b68c076f7aae5ab767364a7d0d544eacf2",
+      "version": "2.6.32",
+      "commit": "296ee13ec48b5e8ce88e4c4bd3d023208940e5b7"
+    }
+  ],
+  "configs": {
+    "GPL/GPL-gcc.tar.gz!busybox.config.ar10": "cdb0f251aeb48217614bf71245e4420d385402b2f8c782d51f5389d79d11c836",
+    "GPL/GPL-gcc.tar.gz!busybox.config.ar9": "cdb0f251aeb48217614bf71245e4420d385402b2f8c782d51f5389d79d11c836",
+    "GPL/GPL-gcc.tar.gz!busybox.config.arm1176": "97bcd186b93b705e2886c981ae267d1e0040769eea25bcf406689217c0ba366f",
+    "GPL/GPL-gcc.tar.gz!busybox.config.iks": "192fd4a6c06d9f9fd4b066f8f383db0abe1de6aba534312a306fa9f83c3152f4",
+    "GPL/GPL-gcc.tar.gz!busybox.config.iks34": "cdb0f251aeb48217614bf71245e4420d385402b2f8c782d51f5389d79d11c836",
+    "GPL/GPL-gcc.tar.gz!busybox.config.ur8": "3ec6d2f6ece893ab34f0a254634645c07c587c64641e8f3510c26d12ede355a3",
+    "GPL/GPL-gcc.tar.gz!busybox.config.virian": "2d243d58d4233dbbfeeedea65666d3974bc36b450963df8e826f377d9c76ece9",
+    "GPL/GPL-gcc.tar.gz!busybox.config.vr9": "cdb0f251aeb48217614bf71245e4420d385402b2f8c782d51f5389d79d11c836",
+    "GPL/GPL-gcc.tar.gz!busybox.config.wasp": "e76035190160c2e1c8bd3bd76791883ad6e4d1bed570be89cb9b84933f1d9093",
+    "GPL/GPL-gcc.tar.gz!busybox.config.x86": "73b469e9f96e29fed29719316d8e8d310f9514ca55335855d786afe64f703583"
+  },
+  "atlas_revision": "0ab7bf0092460c7d1bcc01ab045398c6c4aa2917"
+}
