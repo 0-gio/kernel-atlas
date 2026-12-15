@@ -1,0 +1,47 @@
+{
+  "model": "fritzbox-7530-ax",
+  "version": "08.02",
+  "bytes": "800245925",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-7530-ax/source-files-FRITZ.Box_7530_AX-brcma9-08.02.tar.gz",
+  "sha256": "839393faf13db1e186c46d087f4355d9fb8b3bf57c50589f7bb60ac9a5b66980",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "sources/busybox-1.36.1/busybox-1.36.1.tar.bz2!busybox-1.36.1",
+      "tree": "23cec2160ba50ef104ec6212dfd5a62f8147d7cb",
+      "version": "1.36.1",
+      "package": "20af481cd121ea7ccb9bb90942e18a7314b58398",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-libbb-sockaddr2str-ensure-only-printable-characters-.patch",
+        "0004-nslookup-sanitize-all-printed-strings-with-printable.patch",
+        "0005-seedrng-fix-for-glibc-2.24-not-providing-getrandom.patch",
+        "0006-avm-telnetd.patch",
+        "0006-seedrng-fix-for-glibc-2.24-not-providing-random-head.patch",
+        "0007-seedrng-fix-getrandom-detection-for-non-glibc-libc.patch",
+        "0007-sysctl-ignore-EIO-of-stable_secret-below-proc-sys-ne.patch",
+        "0008-shell-fix-SIGWINCH-and-SIGCHLD-in-hush-interrupting-.patch"
+      ],
+      "commit": "5357f7057ebf22e0d24af4df6f3078f164c04e10",
+      "package_commit": "903bab7d780b9f0dce6f293b8f4958e51bb8b289"
+    },
+    {
+      "project": "iproute2",
+      "path": "sources/iproute2",
+      "tree": "0b11f207eb0f7d9a56d7b6da83af41d5dd2b5326",
+      "commit": "6b99a0055444a3962f5ec46dfb56a7f7839468cd"
+    },
+    {
+      "project": "linux",
+      "path": "sources/kernel/linux",
+      "tree": "e6de07cb9bf4c0691ed0f8b436dac008a0570efc",
+      "version": "4.19.183",
+      "commit": "cdf448153b70cfb0bcfff5f0a1eb92a48a89d823"
+    }
+  ],
+  "configs": {
+    "conf/buildroot/busybox.config.brcma9": "c1e2fa78a7418fcd1d7595fa210f73fc0c4f0a9975be12575cadff51326e264e"
+  },
+  "atlas_revision": "6160022ca8febbb9d7a46debdaff632c2ffc61f0"
+}

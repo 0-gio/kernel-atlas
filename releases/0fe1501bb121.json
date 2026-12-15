@@ -1,0 +1,57 @@
+{
+  "model": "fritzbox-7530-ax",
+  "version": "08.02",
+  "bytes": "767010125",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-7530-ax/source-files-FRITZ.Box_7530_AX_B-08.02.tar.gz",
+  "sha256": "94309c725899e61b4ae676490e2950fd722589896c0fcc1a51f5d5cd9f25d488",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "sources/busybox-1.36.1/busybox-1.36.1.tar.bz2!busybox-1.36.1",
+      "tree": "23cec2160ba50ef104ec6212dfd5a62f8147d7cb",
+      "version": "1.36.1",
+      "package": "20af481cd121ea7ccb9bb90942e18a7314b58398",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-libbb-sockaddr2str-ensure-only-printable-characters-.patch",
+        "0004-nslookup-sanitize-all-printed-strings-with-printable.patch",
+        "0005-seedrng-fix-for-glibc-2.24-not-providing-getrandom.patch",
+        "0006-avm-telnetd.patch",
+        "0006-seedrng-fix-for-glibc-2.24-not-providing-random-head.patch",
+        "0007-seedrng-fix-getrandom-detection-for-non-glibc-libc.patch",
+        "0007-sysctl-ignore-EIO-of-stable_secret-below-proc-sys-ne.patch",
+        "0008-shell-fix-SIGWINCH-and-SIGCHLD-in-hush-interrupting-.patch"
+      ],
+      "commit": "afd9ff539566977a97f737d692b373415fd321e9",
+      "package_commit": "d5daf9ab44319e3989797cebb8138dfe1ccfaf9f"
+    },
+    {
+      "project": "iproute2",
+      "path": "sources/iproute2",
+      "tree": "24767a56e9db8c5d6399d7cb9bc2a55b70b673c3",
+      "commit": "bf3f261070b16d5e365ce70553f68ae529c6051e",
+      "nss_header": {
+        "commit": "31590fc4e98c0cf93f147626f99c574c56416528",
+        "path": "include/uapi/linux/pkt_sched.h",
+        "blob": "94d2f0f47a4b0cd48ef13c2acde9a4228c52ce62"
+      },
+      "cake_header": {
+        "commit": "31590fc4e98c0cf93f147626f99c574c56416528",
+        "path": "net/avm_pa/include/uapi/avm/avm_pa/pkt_sched_cake.h",
+        "blob": "026a9147ef6d2931af79c71b023b021553bfa62a"
+      }
+    },
+    {
+      "project": "linux",
+      "path": "sources/kernel/linux",
+      "tree": "55d363fe647b01696a1dd7242d019b04d8fcae09",
+      "version": "4.4.271",
+      "commit": "31590fc4e98c0cf93f147626f99c574c56416528"
+    }
+  ],
+  "configs": {
+    "conf/buildroot/busybox.config.maple": "45fdbb6c85d72fd7568819220f486e406b14345c9a64a92c473b5bcd570918a2"
+  },
+  "atlas_revision": "6160022ca8febbb9d7a46debdaff632c2ffc61f0"
+}
