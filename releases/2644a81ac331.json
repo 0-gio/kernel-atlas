@@ -1,0 +1,52 @@
+{
+  "model": "fritzbox-4050",
+  "version": "08.51",
+  "bytes": "797778641",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-4050/source-files-FRITZ.Box_4050-08.51.tar.gz",
+  "sha256": "f333d111b23fa67c91ea3f8f7f1973ccefd2450c21ac5be2d0ffb5c8b1416a98",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "sources/busybox-1.37.0/busybox-1.37.0.tar.bz2!busybox-1.37.0",
+      "tree": "bf94d345d3169327eee9f3c974b6c191ebbd0eb2",
+      "version": "1.37.0",
+      "package": "4b4ff902bf0cded241ad04400bf9eafd66996921",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-libbb-sockaddr2str-ensure-only-printable-characters-.patch",
+        "0004-nslookup-sanitize-all-printed-strings-with-printable.patch",
+        "0005-seedrng-fix-getrandom-detection-for-non-glibc-libc.patch",
+        "0006-menuconfig-GCC-failing-saying-ncurses-is-not-found.patch",
+        "0007-tc-Fix-compilation-with-Linux-v6.8-rc1.patch",
+        "0008-awk.c-fix-CVE-2023-42366-bug-15874.patch",
+        "0009-hwclock-Check-for-SYS_settimeofday-before-calling-sy.patch",
+        "0010-libbb-sha-add-missing-sha-NI-guard.patch",
+        "0011-syslogd-fix-wrong-OPT_locallog-flag-detection.patch",
+        "0012-archival-libarchive-sanitize-filenames-on-output.patch",
+        "0013-testsuite-tar-tests-fix-test-after-cve-2025-46394.patch",
+        "0014-wget-dont-allow-control-characters-or-spaces-in-the-URL.patch"
+      ],
+      "commit": "969e025b40692943be9b8d70101e859b716ed7b6",
+      "package_commit": "88a47c08e20623baf76a3dddcf6a1f8f8283178b"
+    },
+    {
+      "project": "iproute2",
+      "path": "sources/iproute2",
+      "tree": "62c181f8d65cc8b0ba2f34f214b1b0ebd8789fdd",
+      "commit": "cd6cbae7072789911584119833ea8dfc8621cc32"
+    },
+    {
+      "project": "linux",
+      "path": "sources/kernel/linux",
+      "tree": "ac249172943052c0bcd18379ec23abd4a7469998",
+      "version": "5.4.213",
+      "commit": "29ba99368be1ffdbe5c7ec164e6458e0c6af78ea"
+    }
+  ],
+  "configs": {
+    "conf/buildroot/busybox.config.maple": "44d6d793d8c6d6ded59935d90ef6240d6d4ce44ddb79ea8d24e29980ab826342",
+    "conf/kernel/linux.config": "fba79218a0bc9dff474991e317ec212ff7e2c19fffd80bd43fe45f401e3f66b5"
+  },
+  "atlas_revision": "80880fb5253429e2d557e45c40f2a88f57ca1cb3"
+}

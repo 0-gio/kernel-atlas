@@ -1,1 +1,21 @@
-{"parallel":2,"tasks":["a14ded3987e2-1-iproute2"]}
+{
+  "parallel": 4,
+  "tasks": [
+    "a14ded3987e2-1-iproute2",
+    "2644a81ac331-0-busybox",
+    "2644a81ac331-1-iproute2",
+    "2644a81ac331-2-linux",
+    "3777bf8b87b7-0-busybox",
+    "3777bf8b87b7-2-linux",
+    "517ed1fb8ae9-0-busybox",
+    "517ed1fb8ae9-1-iproute2",
+    "517ed1fb8ae9-2-linux",
+    "9f941f2a994c-0-busybox",
+    "9f941f2a994c-2-linux",
+    "ad47e1171620-0-busybox",
+    "ad47e1171620-1-iproute2",
+    "ad47e1171620-2-linux",
+    "f590b3d6ba78-0-busybox",
+    "f590b3d6ba78-2-linux"
+  ]
+}

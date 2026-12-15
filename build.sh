@@ -38,6 +38,10 @@ jobs=$(nproc)
 case "$project" in
 linux)
     if [[ -f .config.avm ]]; then cp .config.avm .config
+    elif [[ ! -s .config && -d avm/conf ]]; then
+        files=(avm/conf/linux-*)
+        test "${#files[@]}" = 1
+        cp "${files[0]}" .config
     elif [[ ! -s .config ]]; then config 'linux[.]config$|kernel/.+[.]config$'; fi
     sha256sum .config
     if grep -qx CONFIG_MIPS=y .config; then arch=mips; target=mips-linux
@@ -64,7 +68,11 @@ linux)
     export PATH="$work/gcc-$gcc-nolibc/$target/bin:$PATH"
     cd src
     kmake() { make -s ARCH="$arch" CC="$target-gcc" CROSS_COMPILE="$target-" HOSTCFLAGS="-O2 -fcommon" "$@"; }
-    kmake olddefconfig
+    case "$(get version)" in
+        2.4.*) kmake oldconfig < <(yes ''); kmake dep ;;
+        2.6.*) kmake oldconfig < <(yes '');;
+        *) kmake olddefconfig ;;
+    esac
     kmake -j"$jobs" vmlinux
     file=vmlinux
     ;;
@@ -82,7 +90,9 @@ busybox)
 iproute2)
     # Recent host headers removed CBQ. Prefer the bundled scheduler API.
     mkdir -p ../compat/linux
-    if [[ -f include/linux/pkt_sched.h ]]; then cp include/linux/pkt_sched.h ../compat/linux/; fi
+    for header in include/linux/{pkt_sched,pkt_cls}.h; do
+        if [[ -f "$header" ]]; then cp "$header" ../compat/linux/; fi
+    done
     make -j"$jobs" KERNEL_INCLUDE=/usr/include CC="gcc -fcommon -I$work/compat"
     file=ip/ip
     ;;
