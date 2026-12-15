@@ -1,0 +1,57 @@
+{
+  "model": "fritzrepeater-1200-ax",
+  "version": "08.51",
+  "bytes": "784213640",
+  "url": "https://osp.avm.de/fritzwlan/fritzrepeater-1200-ax/source-files-FRITZ.Repeater_1200_AX-08.51.tar.gz",
+  "sha256": "d2a4e573c42fcbb9c4114add784a367c95a1ee031427e4097e297e9c273ef6f9",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "sources/busybox-1.37.0/busybox-1.37.0.tar.bz2!busybox-1.37.0",
+      "tree": "bf94d345d3169327eee9f3c974b6c191ebbd0eb2",
+      "version": "1.37.0",
+      "package": "4b4ff902bf0cded241ad04400bf9eafd66996921",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-libbb-sockaddr2str-ensure-only-printable-characters-.patch",
+        "0004-nslookup-sanitize-all-printed-strings-with-printable.patch",
+        "0005-seedrng-fix-getrandom-detection-for-non-glibc-libc.patch",
+        "0006-menuconfig-GCC-failing-saying-ncurses-is-not-found.patch",
+        "0007-tc-Fix-compilation-with-Linux-v6.8-rc1.patch",
+        "0008-awk.c-fix-CVE-2023-42366-bug-15874.patch",
+        "0009-hwclock-Check-for-SYS_settimeofday-before-calling-sy.patch",
+        "0010-libbb-sha-add-missing-sha-NI-guard.patch",
+        "0011-syslogd-fix-wrong-OPT_locallog-flag-detection.patch",
+        "0012-archival-libarchive-sanitize-filenames-on-output.patch",
+        "0013-testsuite-tar-tests-fix-test-after-cve-2025-46394.patch",
+        "0014-wget-dont-allow-control-characters-or-spaces-in-the-URL.patch"
+      ],
+      "commit": "25c6d957149c95a1885e2740803f19f27772a27f",
+      "package_commit": "5a63b8840f43aa7079312a2b57c0b38c45e9881f"
+    },
+    {
+      "project": "iproute2",
+      "path": "sources/iproute2",
+      "tree": "62c181f8d65cc8b0ba2f34f214b1b0ebd8789fdd",
+      "commit": "df26aa8052b6441a485aaec95502706098f1d17e",
+      "nss_header": {
+        "commit": "7dd805ba2b8e75ced6530dbc312238880c8ace5a",
+        "path": "include/uapi/linux/pkt_sched.h",
+        "blob": "aeafc4626e0feee4376cc3818b06d093d3add362"
+      }
+    },
+    {
+      "project": "linux",
+      "path": "sources/kernel/linux",
+      "tree": "8a677b6c07a0cb3eb1599840de65ac1b7c208dde",
+      "version": "5.4.213",
+      "commit": "7dd805ba2b8e75ced6530dbc312238880c8ace5a"
+    }
+  ],
+  "configs": {
+    "conf/buildroot/busybox.config.maple_lowmem": "44d6d793d8c6d6ded59935d90ef6240d6d4ce44ddb79ea8d24e29980ab826342",
+    "conf/kernel/linux.config": "b76424a6d433b9e56ada1358de980bd695d028ce509405d9d2541e8b8bd89be6"
+  },
+  "atlas_revision": "0c5d33a2cfb910fb0d0e792b8daed638ee829034"
+}

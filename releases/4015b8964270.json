@@ -1,0 +1,57 @@
+{
+  "model": "fritzpowerline-1240-ax",
+  "version": "08.51",
+  "bytes": "784205032",
+  "url": "https://osp.avm.de/fritzpowerline/fritzpowerline-1240-ax/source-files-FRITZ.Powerline_1240_AX-maple_lowmem-08.51.tar.gz",
+  "sha256": "eac11a3d954339fa27fb883abe031bae77c8b3f481fa6bc4cfb6f283e1488c6d",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "sources/busybox-1.37.0/busybox-1.37.0.tar.bz2!busybox-1.37.0",
+      "tree": "bf94d345d3169327eee9f3c974b6c191ebbd0eb2",
+      "version": "1.37.0",
+      "package": "4b4ff902bf0cded241ad04400bf9eafd66996921",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-libbb-sockaddr2str-ensure-only-printable-characters-.patch",
+        "0004-nslookup-sanitize-all-printed-strings-with-printable.patch",
+        "0005-seedrng-fix-getrandom-detection-for-non-glibc-libc.patch",
+        "0006-menuconfig-GCC-failing-saying-ncurses-is-not-found.patch",
+        "0007-tc-Fix-compilation-with-Linux-v6.8-rc1.patch",
+        "0008-awk.c-fix-CVE-2023-42366-bug-15874.patch",
+        "0009-hwclock-Check-for-SYS_settimeofday-before-calling-sy.patch",
+        "0010-libbb-sha-add-missing-sha-NI-guard.patch",
+        "0011-syslogd-fix-wrong-OPT_locallog-flag-detection.patch",
+        "0012-archival-libarchive-sanitize-filenames-on-output.patch",
+        "0013-testsuite-tar-tests-fix-test-after-cve-2025-46394.patch",
+        "0014-wget-dont-allow-control-characters-or-spaces-in-the-URL.patch"
+      ],
+      "commit": "58780bbd9e6e68eafcc01b9811f886825e528bc4",
+      "package_commit": "70d7f858284fd162114c35ea9e8ac922e9ff4f63"
+    },
+    {
+      "project": "iproute2",
+      "path": "sources/iproute2",
+      "tree": "d86059c166c35ac90051020f08bcc59857d294bf",
+      "commit": "21e4bcb18288c0c573845ace9a74a5f78d2eb7b9",
+      "nss_header": {
+        "commit": "91fb83d80eeb717faed77fb3388a8cb132c8bec2",
+        "path": "include/uapi/linux/pkt_sched.h",
+        "blob": "aeafc4626e0feee4376cc3818b06d093d3add362"
+      }
+    },
+    {
+      "project": "linux",
+      "path": "sources/kernel/linux",
+      "tree": "f8d7d09843b8ddc642b211d839b4e7e7cd5eaee7",
+      "version": "5.4.213",
+      "commit": "91fb83d80eeb717faed77fb3388a8cb132c8bec2"
+    }
+  ],
+  "configs": {
+    "conf/buildroot/busybox.config.maple_lowmem": "44d6d793d8c6d6ded59935d90ef6240d6d4ce44ddb79ea8d24e29980ab826342",
+    "conf/kernel/linux.config": "b536ce0e61a49f9b594bfb8a4a8620aad0a7d4cf16a2eacdb04b75ef5e74a7ce"
+  },
+  "atlas_revision": "0c5d33a2cfb910fb0d0e792b8daed638ee829034"
+}

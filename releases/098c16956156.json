@@ -1,0 +1,62 @@
+{
+  "model": "fritzrepeater-600v2",
+  "version": "08.51",
+  "bytes": "774833242",
+  "url": "https://osp.avm.de/fritzwlan/fritzrepeater-600v2/source-files-FRITZ.Repeater_600v2-08.51.tar.gz",
+  "sha256": "7f2e12b2269953ce4fa8393bf08b3b46e57d476dbd022438379000ef371d7906",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "sources/busybox-1.37.0/busybox-1.37.0.tar.bz2!busybox-1.37.0",
+      "tree": "bf94d345d3169327eee9f3c974b6c191ebbd0eb2",
+      "version": "1.37.0",
+      "package": "4b4ff902bf0cded241ad04400bf9eafd66996921",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-libbb-sockaddr2str-ensure-only-printable-characters-.patch",
+        "0004-nslookup-sanitize-all-printed-strings-with-printable.patch",
+        "0005-seedrng-fix-getrandom-detection-for-non-glibc-libc.patch",
+        "0006-menuconfig-GCC-failing-saying-ncurses-is-not-found.patch",
+        "0007-tc-Fix-compilation-with-Linux-v6.8-rc1.patch",
+        "0008-awk.c-fix-CVE-2023-42366-bug-15874.patch",
+        "0009-hwclock-Check-for-SYS_settimeofday-before-calling-sy.patch",
+        "0010-libbb-sha-add-missing-sha-NI-guard.patch",
+        "0011-syslogd-fix-wrong-OPT_locallog-flag-detection.patch",
+        "0012-archival-libarchive-sanitize-filenames-on-output.patch",
+        "0013-testsuite-tar-tests-fix-test-after-cve-2025-46394.patch",
+        "0014-wget-dont-allow-control-characters-or-spaces-in-the-URL.patch"
+      ],
+      "commit": "4ec511a735ab4f3bff39bf9a56ccddd7855da539",
+      "package_commit": "ee3000e9e7f1ade3d19c7b85007311a3d3e911ec"
+    },
+    {
+      "project": "iproute2",
+      "path": "sources/iproute2",
+      "tree": "4d4d41d17106d5b5833d320c842ddd4f7ab7a6c0",
+      "commit": "d16cdf815c3936f0546412078e14e9b9313e5820",
+      "nss_header": {
+        "commit": "698bd86982092c11feed782b0ca58eb86777db10",
+        "path": "include/uapi/linux/pkt_sched.h",
+        "blob": "94d2f0f47a4b0cd48ef13c2acde9a4228c52ce62"
+      },
+      "cake_header": {
+        "commit": "698bd86982092c11feed782b0ca58eb86777db10",
+        "path": "net/avm_pa/include/uapi/avm/avm_pa/pkt_sched_cake.h",
+        "blob": "133a63e706f2a8501c75762da694225319a9f5b8"
+      }
+    },
+    {
+      "project": "linux",
+      "path": "sources/kernel/linux",
+      "tree": "1b9bc8b638c214c056bf63d2ca55a63e2c605ef2",
+      "version": "4.4.271",
+      "commit": "698bd86982092c11feed782b0ca58eb86777db10"
+    }
+  ],
+  "configs": {
+    "conf/buildroot/busybox.config.drgfly": "df6eff68b698a293b6a02dfdbdb1dbb479b1b4b6a0587da225ad27c9054e5e03",
+    "conf/kernel/linux.config": "8631495f3e88afd97f40f03880b1edad87dc83bd933922a32b7387ee7c3f3e65"
+  },
+  "atlas_revision": "0c5d33a2cfb910fb0d0e792b8daed638ee829034"
+}

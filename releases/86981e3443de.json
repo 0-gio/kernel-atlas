@@ -1,0 +1,57 @@
+{
+  "model": "fritzrepeater-6000",
+  "version": "08.51",
+  "bytes": "795126365",
+  "url": "https://osp.avm.de/fritzwlan/fritzrepeater-6000/source-files-FRITZ.Repeater_6000-08.51.tar.gz",
+  "sha256": "a1027caa58ae55869ac1d76b5227be00a2c40700fec5a6a2864d3f65a4518f61",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "sources/busybox-1.37.0/busybox-1.37.0.tar.bz2!busybox-1.37.0",
+      "tree": "bf94d345d3169327eee9f3c974b6c191ebbd0eb2",
+      "version": "1.37.0",
+      "package": "4b4ff902bf0cded241ad04400bf9eafd66996921",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-libbb-sockaddr2str-ensure-only-printable-characters-.patch",
+        "0004-nslookup-sanitize-all-printed-strings-with-printable.patch",
+        "0005-seedrng-fix-getrandom-detection-for-non-glibc-libc.patch",
+        "0006-menuconfig-GCC-failing-saying-ncurses-is-not-found.patch",
+        "0007-tc-Fix-compilation-with-Linux-v6.8-rc1.patch",
+        "0008-awk.c-fix-CVE-2023-42366-bug-15874.patch",
+        "0009-hwclock-Check-for-SYS_settimeofday-before-calling-sy.patch",
+        "0010-libbb-sha-add-missing-sha-NI-guard.patch",
+        "0011-syslogd-fix-wrong-OPT_locallog-flag-detection.patch",
+        "0012-archival-libarchive-sanitize-filenames-on-output.patch",
+        "0013-testsuite-tar-tests-fix-test-after-cve-2025-46394.patch",
+        "0014-wget-dont-allow-control-characters-or-spaces-in-the-URL.patch"
+      ],
+      "commit": "2169210ae0a990f8994859647ffe14f2e247f1bb",
+      "package_commit": "bacabd026c0f42b5eea949c3d3f586a18efd53d8"
+    },
+    {
+      "project": "iproute2",
+      "path": "sources/iproute2",
+      "tree": "62c181f8d65cc8b0ba2f34f214b1b0ebd8789fdd",
+      "commit": "007345f0b3854d0f255d1e53a236ca9f2920f3ff",
+      "nss_header": {
+        "commit": "6aef98308c6c722369e2c49bd67785931dabe95f",
+        "path": "include/uapi/linux/pkt_sched.h",
+        "blob": "aeafc4626e0feee4376cc3818b06d093d3add362"
+      }
+    },
+    {
+      "project": "linux",
+      "path": "sources/kernel/linux",
+      "tree": "b3bd391bf1ec75b19b5e4be31c9affd939d82c9a",
+      "version": "5.4.213",
+      "commit": "6aef98308c6c722369e2c49bd67785931dabe95f"
+    }
+  ],
+  "configs": {
+    "conf/buildroot/busybox.config.qcaarmv8": "3274ee34e3b77900342d858b93219e2604237b0bdae4675b49c35793886a79cf",
+    "conf/kernel/linux.config": "3c4f2ad25703f1019a58c41047b097a7b88b33147da47bb0e5c4dc42f1d401b9"
+  },
+  "atlas_revision": "0c5d33a2cfb910fb0d0e792b8daed638ee829034"
+}
