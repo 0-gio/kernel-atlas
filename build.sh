@@ -88,14 +88,14 @@ __asm__(".set hardfloat");
 HEADER
         export KAFLAGS="-include $work/legacy-fpu.h" KCFLAGS="-include $work/legacy-fpu.h"
     fi
+    if [[ -f kernel/timeconst.pl ]]; then sed -i 's/!defined(@val)/!@val/' kernel/timeconst.pl; fi
     kmake() { make -s ARCH="$arch" CC="$target-gcc" CROSS_COMPILE="$target-" HOSTCFLAGS="-O2 -fcommon" "$@"; }
     case "$(get version)" in
         2.4.*)
             kmake oldconfig < <(yes '')
-            # The separately built event module is missing on early releases.
-            if [[ ! -d drivers/char/avm_event ]] && grep -qx CONFIG_AVM_EVENT=m .config; then
-                kmake dep CONFIG_AVM_EVENT=
-            else kmake dep; fi ;;
+            # Limit dependency generation to built-ins. AVM omits several modules.
+            mapfile -t modules < <(sed -n 's/^\(CONFIG_[A-Za-z0-9_]*\)=m$/\1=/p' .config)
+            kmake dep "${modules[@]}" ;;
         2.6.*) kmake oldconfig < <(yes '');;
         *) kmake olddefconfig ;;
     esac
@@ -104,6 +104,16 @@ HEADER
     ;;
 busybox)
     export CROSS= CROSS_COMPILE=
+    for f in coreutils/date.c util-linux/rdate.c; do
+        if [[ -f "$f" ]] && grep -qw stime "$f"; then
+            sed -i '1i#include <time.h>' "$f"
+            sed -i -E 's/stime\(\&([A-Za-z0-9_.]+)\)/clock_settime(CLOCK_REALTIME, \&(struct timespec){ .tv_sec = \1 })/g' "$f"
+        fi
+    done
+    if [[ -f networking/inetd.c ]]; then sed -i '1i#include <sys/resource.h>' networking/inetd.c; fi
+    if [[ -f networking/libiproute/iptunnel.c ]] && grep -q linux/if_tunnel.h networking/libiproute/iptunnel.c; then
+        sed -i '/#include <netinet\/ip.h>/d' networking/libiproute/iptunnel.c
+    fi
     if [[ -f loginutils/passwd.c ]] && grep -q RLIMIT_FSIZE loginutils/passwd.c; then
         sed -i '1i#include <sys/resource.h>' loginutils/passwd.c
     fi
