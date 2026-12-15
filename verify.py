@@ -29,6 +29,9 @@ def verify(key,archive):
                 if result[field]!=record[field]: raise ValueError(field)
         else:
             result=extract(row,archive,Path(temp))
+        if any(c.get('linked_files') for c in record['components']):
+            from linked_sources import supplement as linked
+            linked(result,archive)
         if 'vendor' in record:
             from router_profiles import profiles
             profiles(result)

@@ -20,7 +20,13 @@ checkout() {
 checkout src "$(get commit)" "$(get tree)"
 if [[ $(get package) != null ]]; then
     checkout package "$(get package_commit)" "$(get package)"
-    if [[ $(get overlay) == 3.10.108 ]]; then
+    if [[ $(get linked_files) != null ]]; then
+        # The SDK links outside the kernel root. Restore only matched files.
+        git -C package ls-files -z | while IFS= read -r -d '' name; do
+            test -L "src/$name"
+            cp --remove-destination "package/$name" "src/$name"
+        done
+    elif [[ $(get overlay) == 3.10.108 ]]; then
         for layer in generic ramips; do
             cp -a "package/$layer/files-3.10.108/." src/
         done
@@ -88,7 +94,7 @@ u-boot)
         null|qemu_mips_config) board=qemu_mips_config; target=mips-linux ;;
         ipq40xx_cdp_config|ipq5018_defconfig|ipq807x_defconfig) target=arm-linux-gnueabi ;;
         config_*|shipped|mt7621_mp|qemu_mips_defconfig) target=mips-linux ;;
-        ap135_hnat_config|ap136_config|ap135_config) target=mips-linux ;;
+        board955x_config|ap135_hnat_config|ap136_config|ap135_config) target=mips-linux ;;
         *) echo "Unsupported U-Boot profile $board"; exit 1 ;;
     esac
     echo "U-Boot configuration: $board"
@@ -101,7 +107,7 @@ u-boot)
         # Both macros are identical constants on the reference board.
         sed -i '/CONFIG_ENV_SIZE = CONFIG_ENV_SIZE_MAX;/d' common/cmd_nvedit.c
     fi
-    if [[ $board == ap136_config || $board == ap135_hnat_config ]]; then
+    if [[ $board == board955x_config || $board == ap136_config || $board == ap135_hnat_config ]]; then
         # Vendor makefiles require an explicit choice to link board955x/extra.o.
         export COMPRESSED_UBOOT=0
         sed -i '/^\.depend *: *CC *=/d' config.mk
@@ -211,6 +217,11 @@ linux)
         echo 'Compile the dual-image variant required by the ASUS NAND source'
         echo CONFIG_DUAL_TRX=y >> .config
     fi
+    if [[ ${profile:-} == mips/mt7621_defconfig && -f drivers/net/wireless/mediatek/Kconfig ]] &&
+        ! grep -Eq '^CONFIG_(CHIP_MT7915|WIFI_DRIVER|MT_WIFI)=y' .config; then
+        # The optional Wi-Fi module has a recursive Kconfig dependency.
+        sed -i '/mt_wifi_7915_v7400\/mt_wifi\/embedded\/Kconfig/d' drivers/net/wireless/mediatek/Kconfig
+    fi
     case "$(get tree)" in
         f96f2d2*)
             # The IRQ flags are used outside the multi-CPU conditional.
@@ -221,6 +232,7 @@ linux)
         7fabf32*) echo CONFIG_SERIAL_8250=y >> .config ;;
         80c3d6d*) echo '# CONFIG_RALINK_GPIO is not set' >> .config ;;
         0499c80*)
+            echo CONFIG_MTD_COMPLEX_MAPPINGS=y >> .config
             # The Malta build has no flattened device tree.
             sed -i '/^static int __init fdt_early/i#ifdef CONFIG_OF_FLATTREE
                 /^early_param("fdt", fdt_early);/a#endif' arch/mips/kernel/setup.c ;;
@@ -622,9 +634,16 @@ busybox)
     fi
     sed -i -E 's/^(CONFIG_EXTRA_(CFLAGS|LDFLAGS))=.*/\1=""/' .config
     if [[ -f Makefile.flags ]] && { grep -qx CONFIG_FEATURE_INETD_RPC=y .config ||
-            grep -q '^#include <rpc/rpc.h>' util-linux/mount.c 2>/dev/null; }; then
+            grep -q '^# *include <rpc/rpc.h>' util-linux/mount.c 2>/dev/null; }; then
         echo 'CFLAGS += -I/usr/include/tirpc' >> Makefile.flags
         echo 'LDLIBS += tirpc' >> Makefile.flags
+    fi
+    if [[ -f scripts/mkdep.c && -f Rules.mak ]]; then rm -f scripts/mkdep; fi
+    if [[ -f Makefile.flags && -f networking/nslookup_lede.c ]]; then echo 'LDLIBS += resolv' >> Makefile.flags; fi
+    if grep -qs 'define GETOPT32 getopt32long' networking/wget.c &&
+        ! grep -qs 'getopt32long(' include/libbb.h; then
+        sed -i 's/^CONFIG_FEATURE_WGET_LONG_OPTIONS=y/# CONFIG_FEATURE_WGET_LONG_OPTIONS is not set/' .config
+        make oldconfig < <(yes '')
     fi
     if [[ -f networking/tc.c ]] && grep -q '^CONFIG_TC=y' .config && ! grep -q 'ifdef TCA_CBQ' networking/tc.c; then
         # CBQ was removed from the runner's headers. Omit the old host tc applet.
@@ -688,14 +707,16 @@ iproute2)
         # Use the installed UAPI headers before these pre-UAPI kernel copies.
         sed -i -e 's|-I../include|-idirafter ../include|g' -e 's/^all: check-kernel/all:/' -e 's/^SUBDIRS=.*/SUBDIRS=lib ip/' Makefile
     fi
-    if [[ $id == 284448fa5a92 ]]; then
+    if [[ $id == 284448fa5a92 || $id == 703a0bc90960 ]]; then
         echo '#ifndef NDA_RTA
 #define NDA_RTA(r) ((struct rtattr *)(((char *)(r)) + NLMSG_ALIGN(sizeof(struct ndmsg))))
 #endif
 #ifndef NDTA_RTA
 #define NDTA_RTA(r) ((struct rtattr *)(((char *)(r)) + NLMSG_ALIGN(sizeof(struct ndtmsg))))
 #endif' > ../compat/nda.h
-        sed -i '1i#include "nda.h"' ip/ipneigh.c ip/ipntable.c
+        for f in ip/ipneigh.c ip/ipntable.c; do
+            if [[ -f $f ]]; then sed -i '1i#include "nda.h"' "$f"; fi
+        done
     elif [[ $id == 6c8b9ae8f9e6 ]]; then
         sed -i '1i#include <linux/types.h>' lib/rt_names.c
         sed -i '/asm\/bitops.h/d' include/utils.h

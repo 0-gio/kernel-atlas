@@ -32,6 +32,7 @@ def profiles(record):
             if 'profile' in c:continue
             chip=record['chips'][0]
             if record['vendor']=='Google':options=['arm/ipq4019_gale_defconfig']
+            elif '/board955x/linux/' in c['path']:options=['mips/board955x_defconfig']
             elif '/ap136/' in c['path']:options=['mips/ap136_defconfig','mips/ap136_IPV6_defconfig']
             elif chip.startswith('IPQ'):
                 options=['arm/qcom_defconfig','arm/multi_v7_defconfig']
@@ -45,6 +46,7 @@ def profiles(record):
             if 'configs/ipq5018_defconfig' in names and 'IPQ5018' in record['chips']:c['profile']='ipq5018_defconfig'
             elif 'configs/ipq807x_defconfig' in names and 'IPQ8074A' in record['chips']:c['profile']='ipq807x_defconfig'
             elif 'configs/qemu_mips_defconfig' in names:c['profile']='qemu_mips_defconfig'
+            elif '/board955x/boot/' in c['path'] and 'board955x_config:' in read('show',tree+':Makefile'):c['profile']='board955x_config'
             elif '/ap136/' in c['path'] and 'ap136_config:' in read('show',tree+':Makefile'):c['profile']='ap136_config'
             elif 'include/configs/ipq40xx_cdp.h' in names:c['profile']='ipq40xx_cdp_config'
             elif 'ap135_hnat_config:' in read('show',tree+':Makefile'):c['profile']='ap135_hnat_config'
