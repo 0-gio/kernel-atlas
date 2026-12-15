@@ -93,6 +93,7 @@ busybox)
     file=busybox
     ;;
 iproute2)
+    if [[ -f tc/tc_core.c ]] && grep -q UINT16_MAX tc/tc_core.c; then sed -i "1i#include <stdint.h>" tc/tc_core.c; fi
     # Recent host headers removed CBQ. Prefer the bundled scheduler API.
     mkdir -p ../compat/linux
     for header in include/{,uapi/}linux/{pkt_sched,pkt_cls}.h; do
