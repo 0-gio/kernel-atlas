@@ -55,7 +55,12 @@ if [[ $(jq -r .vendor "$record") != null ]]; then
     # Vendor tarballs can include a completed build. Require a fresh link.
     case "$project" in
         linux) rm -f vmlinux .tmp_vmlinux* System.map ;;
-        u-boot) rm -f u-boot ;;
+        u-boot)
+            rm -f u-boot
+            if [[ $(get tree) == a24c30e* || $(get tree) == 3da9cbb* ]]; then
+                # The included mkimage objects were built on an i386 host.
+                rm -f tools/*.o tools/mkimage
+            fi ;;
         busybox) rm -f busybox busybox_unstripped ;;
         iproute2)
             rm -f ip/ip tc/tc
@@ -211,6 +216,11 @@ linux)
     elif grep -qx CONFIG_X86_64=y .config; then arch=x86; target=x86_64-linux
     elif grep -Eq '^CONFIG_(X86|X86_32)=y' .config; then arch=x86; target=i386-linux
     else echo 'Unknown architecture'; exit 1; fi
+    if [[ $id == bafb300d701f && ${profile:-} == shipped ]]; then
+        # The MTK directory ships metadata but no wireless driver C sources.
+        echo 'Checking EA6350 without the unpublished WLAN driver'
+        echo '# CONFIG_WLAN is not set' >> .config
+    fi
     if [[ ${profile:-} == config_base && -f ralink/Kconfig.misc ]] &&
         grep -q '^config  *DUAL_TRX' ralink/Kconfig.misc &&
         grep -qs 'TRX_FIRMWARE_SIZE' drivers/mtd/nand/mtk_nand.c; then
@@ -235,14 +245,19 @@ linux)
                 /^\s*unsigned long flags;$/d
                 /^\s*int cpu;$/a\    unsigned long flags;
             }' net/core/skbuff_recycle.c ;;
-        7fabf32*) echo CONFIG_DNI_CONSOLE_REDIRECT_DEBUG=y >> .config ;;
+        80c3d6d*) echo '# CONFIG_RALINK_GPIO is not set' >> .config ;;
+        f427904*|95c8669*)
+            # Generic arm64 defaults select virtio drivers from another API revision.
+            sed -i -E 's/^(CONFIG_(VIRTIO_[A-Z_]+|NET_9P_VIRTIO))=y/# \1 is not set/' .config ;;
+        f338bf8*|4986c4c*|10b3360*) echo CONFIG_IMQ=y >> .config ;;
+        56f4c9c*) echo CONFIG_IP_MROUTE_MULTIPLE_TABLES=y >> .config ;;
+        7fabf32*) printf 'CONFIG_DNI_CONSOLE_REDIRECT_DEBUG=y\nCONFIG_MFD_QCOM_RPM=y\n' >> .config ;;
         7f260c8*) echo CONFIG_NF_CONNTRACK_EVENTS=y >> .config ;;
         55b74d1*) echo CONFIG_TP_IGMP_SNOOPING=y >> .config ;;
         4f948de*)
             # This SDK moved the MIPS headers into the common include tree.
             mkdir -p arch/mips/include
-            ln -s ../../../include/asm arch/mips/include/asm ;;
-        80c3d6d*) echo '# CONFIG_RALINK_GPIO is not set' >> .config ;;
+            ln -s ../../../include/asm arch/mips/include/asm ;&
         0499c80*)
             echo CONFIG_MTD_COMPLEX_MAPPINGS=y >> .config
             # The Malta build has no flattened device tree.
@@ -661,6 +676,14 @@ busybox)
         sed -i -E 's/^(CONFIG_(FTPGET|FTPPUT|PING|PING6|TFTP|TFTPD|TRACEROUTE|TRACEROUTE6|KLOGD|SYSLOGD))=y/# \1 is not set/' .config
         make oldconfig < <(yes '')
     fi
+    if grep -qs 'ssl->state != SSL_ST_OK' networking/wget.c; then
+        sed -i 's/ssl->state != SSL_ST_OK/!SSL_is_init_finished(ssl)/' networking/wget.c
+    fi
+    if grep -qs 'now = uptime();//time' sysklogd/syslogd.c; then
+        # Get system uptime from libc without the omitted vendor helper.
+        sed -i '1i#include <sys/sysinfo.h>
+            s/now = uptime();/struct sysinfo si; now = sysinfo(\&si) ? 0 : si.uptime;/' sysklogd/syslogd.c
+    fi
     if [[ -f scripts/mkdep.c && -f Rules.mak ]]; then rm -f scripts/mkdep; fi
     if [[ -f Makefile.flags && -f networking/nslookup_lede.c ]]; then echo 'LDLIBS += resolv' >> Makefile.flags; fi
     if grep -qs 'define GETOPT32 getopt32long' networking/wget.c &&
@@ -742,7 +765,7 @@ iproute2)
         done
     elif [[ $id == 6c8b9ae8f9e6 ]]; then
         sed -i '1i#include <linux/types.h>' lib/rt_names.c
-        sed -i '/asm\/bitops.h/d' include/utils.h
+        sed -i '/asm\/bitops.h/d; /linux\/inetdevice.h/d' include/utils.h
     fi
     if [[ $(get tree) == 59e90c3* ]]; then sed -i 's/^SUBDIRS=tc$/SUBDIRS=lib ip/' Makefile; fi
     make -j"$jobs" AR=ar KERNEL_INCLUDE=/usr/include EXTRA_INCLUDE_FLAGS="-fcommon -I$work/compat" CC="gcc -fcommon -I$work/compat"
