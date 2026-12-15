@@ -1,0 +1,48 @@
+{
+  "vendor": "ASUS",
+  "url": "https://dlcdnets.asus.com/pub/ASUS/wireless/RT-AC2400/GPL_RT_AC2400_300438251599.zip?model=RT-AC2400",
+  "download": "https://dlcdnets.asus.com/pub/ASUS/wireless/RT-AC2400/GPL_RT_AC2400_300438251599.zip?model=RT-AC2400",
+  "version": "3.0.0.4.382.51599",
+  "bytes": "601864368",
+  "models": [
+    "RT-AC2400"
+  ],
+  "chips": [
+    "MT7621AT"
+  ],
+  "model": "RT-AC2400",
+  "sha256": "070d555c95016b838ac8e0c2245bce06922be1e2e7674d4e7026cc0ba2e7c9fa",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL_RT-AC2400_3.0.0.4_382_51599-gd18aeac.tgz!asuswrt/release/src/router/busybox-1.17.4",
+      "tree": "b7a0736c0bf817e990bc53cc16dca6e3ca033cb9",
+      "version": "1.17.4",
+      "commit": "dad87b5e4fd13ac57d8b6565b15d49bb81034f46"
+    },
+    {
+      "project": "iproute2",
+      "path": "GPL_RT-AC2400_3.0.0.4_382_51599-gd18aeac.tgz!asuswrt/release/src/router/iproute2-3.x",
+      "tree": "1a5a710353e32ccb188d0ec0d57cd43762934b6f",
+      "commit": "6e4990116acee1246901f06df28e93a24b87d265"
+    },
+    {
+      "project": "linux",
+      "path": "GPL_RT-AC2400_3.0.0.4_382_51599-gd18aeac.tgz!asuswrt/release/src-ra-5010/linux/linux-3.10.14.x",
+      "tree": "4b1ed5fc58deba956b5cdcf2765aeaa428999c83",
+      "version": "3.10.14",
+      "profile": "config_base",
+      "commit": "b457fa3e6589c569545769e1d475b03a2c8b3273"
+    },
+    {
+      "project": "u-boot",
+      "path": "GPL_RT-AC2400_3.0.0.4_382_51599-gd18aeac.tgz!asuswrt/release/src-ra-5010/Uboot",
+      "tree": "36608e0890a6ccfcb4d9c38d71ca7d65f1cf10c0",
+      "profile": "config_ac85p",
+      "note": "No matching product selection. Using the SDK AC85P reference board.",
+      "commit": "c987a021b66d255726afac15ecf206f58b578e52"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "2bb20e35ad9eb708f36e142edf72a0e9c9640424"
+}

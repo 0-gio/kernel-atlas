@@ -1,0 +1,48 @@
+{
+  "vendor": "Linksys",
+  "url": "https://downloads.linksys.com/support/assets/gpl/MX5500_v1.1.7.216614.tgz",
+  "download": "https://downloads.linksys.com/support/assets/gpl/MX5500_v1.1.7.216614.tgz",
+  "version": "MX5500_v1.1.7.216614.tgz",
+  "bytes": "423106819",
+  "models": [
+    "MX5500"
+  ],
+  "chips": [
+    "IPQ5018"
+  ],
+  "model": "MX5500",
+  "sha256": "d13a524bc11fce74cf62c2b65a180acd48e26bc0169696e0d509a3287f66a840",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "publication/src/busybox/busybox-1.19.4.tar.bz2!busybox-1.19.4",
+      "tree": "11793447075d012f20bcd4bb1a8291d86f94520a",
+      "version": "1.19.4",
+      "commit": "5004140e213553c8157ad1e448d47f5d13b77661"
+    },
+    {
+      "project": "iproute2",
+      "path": "publication/src/iproute2/iproute2-3.11.0.tar.xz!iproute2-3.11.0",
+      "tree": "8db23011f3a244c75d97f75cc291b7fbd82ad0c1",
+      "commit": "64cb943edf6c7fee8fcab70a2b8ba673271c9b99"
+    },
+    {
+      "project": "linux",
+      "path": "publication/src/linux/linux-4.4.60.tar.xz!linux-4.4.60",
+      "tree": "7bcc961b93150e1bc87545f760399f0781867017",
+      "version": "4.4.60",
+      "profile": "arm64/defconfig",
+      "commit": "b6347b12c472c039955d056784e2af45b336123e"
+    },
+    {
+      "project": "u-boot",
+      "path": "publication/src/uboot-envtools/u-boot-2013.10.tar.bz2!u-boot-2013.10",
+      "tree": "ed2b3e6d1dee83e66b7d87db013630c70a24f873",
+      "version": "2013.10",
+      "profile": "qemu_mips_config",
+      "commit": "e1fc90b59a84333ea41af123b82ca510931e3cfc"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "2bb20e35ad9eb708f36e142edf72a0e9c9640424"
+}

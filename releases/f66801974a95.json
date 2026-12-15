@@ -1,0 +1,61 @@
+{
+  "vendor": "Buffalo",
+  "url": "https://dl.buffalo.jp/php/los.php?to=gpl/wireless/gpl_wxr-6000-series_v3.54.tar.xz",
+  "download": "https://dl.buffalo.jp/php/los.php?to=gpl/wireless/gpl_wxr-6000-series_v3.54.tar.xz",
+  "version": "gpl_wxr-6000-series_v3.54.tar.xz",
+  "bytes": "215886524",
+  "models": [
+    "WXR-5950AX12 v1"
+  ],
+  "chips": [
+    "IPQ8074A"
+  ],
+  "model": "WXR-5950AX12 v1",
+  "sha256": "92628b97ddcd82e1f31ef898fb5c2bacfd1974dea04d82d8941fbb03f18ec8e3",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "gpl_wxr-6000-series_v3.54/app/busybox-1.00.tar.bz2!busybox-1.00",
+      "tree": "3765a877a93c792964ae23a4fe9c1d27f976803d",
+      "commit": "e4f0f64a0e83323ad2994fffd74674a0220a4c9c"
+    },
+    {
+      "project": "iproute2",
+      "path": "gpl_wxr-6000-series_v3.54/app/iproute2-3.9.0.zip!iproute2-3.9.0",
+      "tree": "24bb9a640d0b899d820de9171870bcdd86251c05",
+      "commit": "5ec5bf2dd796d3344b720340f8daa3016fd2e1eb"
+    },
+    {
+      "project": "iproute2",
+      "path": "gpl_wxr-6000-series_v3.54/qca_networking2020spf11.2.tar.xz!qca_networking2020spf11.2/qsdk/dl/iproute2-4.0.0.tar.xz!iproute2-4.0.0",
+      "tree": "562542c41257cd84972b44be075618c2a0a4debe",
+      "commit": "a0c6e518630ff758f806c1b7d8e66ab453e2fa8c"
+    },
+    {
+      "project": "linux",
+      "path": "gpl_wxr-6000-series_v3.54/qca_networking2020spf11.2.tar.xz!qca_networking2020spf11.2/qsdk/qca/src/linux-4.4",
+      "tree": "f427904bc49b0015a457ffbc714a8dd87d9c649f",
+      "version": "4.4.60",
+      "profile": "arm64/defconfig",
+      "commit": "246364952735b9e3301653bbc62365845fa004d1"
+    },
+    {
+      "project": "u-boot",
+      "path": "gpl_wxr-6000-series_v3.54/qca_networking2020spf11.2.tar.xz!qca_networking2020spf11.2/qsdk/dl/u-boot-2014.10.tar.bz2!u-boot-2014.10",
+      "tree": "49b2bb6b2d5cdf409d5c457a0ab39c7bd3dc9dcf",
+      "version": "2014.10",
+      "profile": "qemu_mips_defconfig",
+      "commit": "a1b6c94577ed1c5f68c3a51b1130944d62e62b1f"
+    },
+    {
+      "project": "u-boot",
+      "path": "gpl_wxr-6000-series_v3.54/qca_networking2020spf11.2.tar.xz!qca_networking2020spf11.2/qsdk/qca/src/u-boot-2016",
+      "tree": "ac842462d7f21103c4ac429022f9d842b784d70c",
+      "version": "2016.01",
+      "profile": "ipq807x_defconfig",
+      "commit": "de7e949f579176707d5d2fc4eb5ae734acb268df"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "2bb20e35ad9eb708f36e142edf72a0e9c9640424"
+}

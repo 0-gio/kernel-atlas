@@ -1,0 +1,81 @@
+{
+  "vendor": "TP-Link",
+  "url": "https://static.tp-link.com/resources/gpl/ArcherC5v1.20_un_gpl_new.tar.bz2",
+  "download": "https://static.tp-link.com/resources/gpl/ArcherC5v1.20_un_gpl_new.tar.bz2",
+  "version": "ArcherC5v1.20_un_gpl_new.tar.bz2",
+  "bytes": "470593234",
+  "models": [
+    "Archer C5 v1.20"
+  ],
+  "chips": [
+    "QCA9558"
+  ],
+  "model": "Archer C5 v1.20",
+  "sha256": "b0c4077aa4bd8ec11b6b86ac85d1ba105ae6f7b51e31a46296e5317991227baf",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "apps/busybox-1.01_ipv6",
+      "tree": "de64e68b3fe5aa04519df06f84283757dfe69968",
+      "commit": "384919603f5be8e1626e10e6ee2cd9f8345b97df"
+    },
+    {
+      "project": "iproute2",
+      "path": "apps/ipv6_tools/iproute2-2.6.31",
+      "tree": "23abd51259e65c1d8952b137765204c7cee34cce",
+      "commit": "fd69748046606b2e31649367b8a22215b044c1f7"
+    },
+    {
+      "project": "iproute2",
+      "path": "apps/ipv6_tools/iproute2-2.6.33",
+      "tree": "4a8e84b684492110beaf8bbfea575338f85f0c02",
+      "commit": "522f75bbfa27935d6cdddc4b30afec2bfc28469c"
+    },
+    {
+      "project": "iproute2",
+      "path": "apps/ipv6_tools/iproute2-2.6.33.tar.bz2!iproute2-2.6.33",
+      "tree": "bc421c447ac2312076203b4ec32092b8bbd0c1b2",
+      "commit": "d3589e387762cdc2832efcfd2b411a206122e66c"
+    },
+    {
+      "project": "iproute2",
+      "path": "apps/ipv6_tools/iproute2-2.6.39.tar.gz!iproute2-2.6.39",
+      "tree": "c2059d034692a5d6a144ce3b757fb9f16abf6412",
+      "commit": "446a08bb7f6c2131a83ab207dd560b66611cdbad"
+    },
+    {
+      "project": "linux",
+      "path": "ap136/linux/kernels/mips-linux-2.6.31",
+      "tree": "c74bd46e9c900b5dc69dc61531981457edae5b60",
+      "version": "2.6.31",
+      "profile": "shipped",
+      "commit": "5a77ec52acee9efafc0d2615fbc003a55b2deca2"
+    },
+    {
+      "project": "linux",
+      "path": "toolchain_src/dl/linux-2.6.30.5.tar.bz2!linux-2.6.30.5",
+      "tree": "7ec81a3b326f1dc63139fcab27f0c5eeeffde38b",
+      "version": "2.6.30",
+      "profile": "mips/malta_defconfig",
+      "commit": "c10291ee6ee262a2c9c543927b4019773c07b6a6"
+    },
+    {
+      "project": "linux",
+      "path": "toolchain_src/dl/linux-2.6.31.tar.bz2!linux-2.6.31",
+      "tree": "5caecfdd9edab50789483eb96009e9faf5f1b241",
+      "version": "2.6.31",
+      "profile": "mips/malta_defconfig",
+      "commit": "767191295a87204cfb47b6fc977769374383d0aa"
+    },
+    {
+      "project": "u-boot",
+      "path": "ap136/boot/u-boot",
+      "tree": "bbeeb168bb1a281436a74e522b3223993e6b36a1",
+      "version": "1.1.4",
+      "profile": "ap135_hnat_config",
+      "commit": "7172471f617019d03268338a974f5982345d06db"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "2bb20e35ad9eb708f36e142edf72a0e9c9640424"
+}

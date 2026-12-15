@@ -1,0 +1,87 @@
+{
+  "vendor": "TP-Link",
+  "url": "https://static.tp-link.com/resources/gpl/ArcherC7v2_un_gpl.zip",
+  "download": "https://static.tp-link.com/resources/gpl/ArcherC7v2_un_gpl.zip",
+  "version": "ArcherC7v2_un_gpl.zip",
+  "bytes": "517265007",
+  "models": [
+    "Archer C7 v2.x"
+  ],
+  "chips": [
+    "QCA9558"
+  ],
+  "model": "Archer C7 v2.x",
+  "sha256": "e407493cdcc2d6e44f5ce6f5b357b039ef135b049f91ad407b6529946b279f83",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "ArcherC7v2_en_gpl/apps/busybox-1.01_ipv6",
+      "tree": "12388354fe18d369e43f90ebabe3a2bf19717967",
+      "commit": "535f8a3af40225a514bf3170ab87a16d150776ca"
+    },
+    {
+      "project": "iproute2",
+      "path": "ArcherC7v2_en_gpl/apps/iproute2-2.6.15/iproute2.unused.tar.bz2!iproute2-2.6.15-060110",
+      "tree": "59e90c327953c213cd2e91fea64e82783410cc7d",
+      "commit": "8ef9311042f913865b0ab0bc8e78318fbeaa03fc"
+    },
+    {
+      "project": "iproute2",
+      "path": "ArcherC7v2_en_gpl/apps/ipv6_tools/iproute2-2.6.31",
+      "tree": "795917d7e1a779a12123c0b6987fb087e0a9ae93",
+      "commit": "c8184e4452f3bd900e0b4896d952ee54a772b95a"
+    },
+    {
+      "project": "iproute2",
+      "path": "ArcherC7v2_en_gpl/apps/ipv6_tools/iproute2-2.6.33",
+      "tree": "8d8606a94230f1103d46762307d3c419f1ffa86c",
+      "commit": "6dd2c441799431b39c28b4dd687aa274a2b18ecb"
+    },
+    {
+      "project": "iproute2",
+      "path": "ArcherC7v2_en_gpl/apps/ipv6_tools/iproute2-2.6.33.tar.bz2!iproute2-2.6.33",
+      "tree": "bc421c447ac2312076203b4ec32092b8bbd0c1b2",
+      "commit": "8f3ec13346c8741d9b5e1aa5202344acac773571"
+    },
+    {
+      "project": "iproute2",
+      "path": "ArcherC7v2_en_gpl/apps/ipv6_tools/iproute2-2.6.39.tar.gz!iproute2-2.6.39",
+      "tree": "c2059d034692a5d6a144ce3b757fb9f16abf6412",
+      "commit": "fd434e7c53562c7c0e72c42e72561a7ad360a9b4"
+    },
+    {
+      "project": "linux",
+      "path": "ArcherC7v2_en_gpl/ap136/linux/kernels/mips-linux-2.6.31",
+      "tree": "5b6f0c1575a20ece4961f3012ca30dbe52fbcbb4",
+      "version": "2.6.31",
+      "profile": "mips/ap136_IPV6_defconfig",
+      "commit": "46ca3471b76e9ba52ec61e1a2a8f8ca87b45f195"
+    },
+    {
+      "project": "linux",
+      "path": "ArcherC7v2_en_gpl/toolchain_src/dl/linux-2.6.30.5.tar.bz2!linux-2.6.30.5",
+      "tree": "7ec81a3b326f1dc63139fcab27f0c5eeeffde38b",
+      "version": "2.6.30",
+      "profile": "mips/malta_defconfig",
+      "commit": "10df09606ed76ebd197ae91bf30f63dd029cb6e8"
+    },
+    {
+      "project": "linux",
+      "path": "ArcherC7v2_en_gpl/toolchain_src/dl/linux-2.6.31.tar.bz2!linux-2.6.31",
+      "tree": "5caecfdd9edab50789483eb96009e9faf5f1b241",
+      "version": "2.6.31",
+      "profile": "mips/malta_defconfig",
+      "commit": "696dfe8db30e65a67a7ee4ad5260c8b7bcbb53f6"
+    },
+    {
+      "project": "u-boot",
+      "path": "ArcherC7v2_en_gpl/ap136/boot/u-boot",
+      "tree": "aed0783fd914a232ccdba111899e7b5490487ede",
+      "version": "1.1.4",
+      "profile": "ap136_config",
+      "commit": "a016f5f58480e36ded45894ec8fe3ecd7951d2e4"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "2bb20e35ad9eb708f36e142edf72a0e9c9640424"
+}

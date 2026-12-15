@@ -1,0 +1,35 @@
+{
+  "vendor": "TP-Link",
+  "url": "https://static.tp-link.com/upload/gpl-code/2024/202404/20240423/X80-5G.tar",
+  "download": "https://static.tp-link.com/upload/gpl-code/2024/202404/20240423/X80-5G.tar",
+  "version": "X80-5G.tar",
+  "bytes": "1180549632",
+  "models": [
+    "Deco X80-5G v1"
+  ],
+  "chips": [
+    "IPQ8074A"
+  ],
+  "model": "Deco X80-5G v1",
+  "sha256": "774975683ff52ed15fb4c36267b07e3bb4f3d0f6c3e2066c635d55f85a14847f",
+  "components": [
+    {
+      "project": "linux",
+      "path": "qca/src/linux-4.4",
+      "tree": "e2e5c019b1ee4306f6dcf021c3b9d8f148f8a498",
+      "version": "4.4.60",
+      "profile": "shipped",
+      "commit": "5c985d7d2674e431f06f805cdda35fb578b28bec"
+    },
+    {
+      "project": "u-boot",
+      "path": "qca/src/u-boot-2016",
+      "tree": "47feeda193a1df4ca723c82b83e38d4f55297c33",
+      "version": "2016.01",
+      "profile": "ipq807x_defconfig",
+      "commit": "f4d665c43d99c41a01bac8ff18da6617017fce0b"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "2bb20e35ad9eb708f36e142edf72a0e9c9640424"
+}

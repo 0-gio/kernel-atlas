@@ -127,6 +127,10 @@ u-boot)
     if [[ $board == ipq40xx_cdp_config ]]; then
         make CROSS_COMPILE="$target-" include/generated/generic-asm-offsets.h
     fi
+    if [[ $board == ipq*_defconfig ]] && grep -q '^combine_dtb_Linker:' Makefile; then
+        # The combined DTB is produced as a side effect. Order its consumers.
+        printf '\ndtb_combined: combine_dtb_Linker\n$(compressed_dtb-dirs): dtb_combined.bin\ncombine_dtb_Linker: $(u-boot-init) $(u-boot-main)\n' >> Makefile
+    fi
     make -j"$jobs" CROSS_COMPILE="$target-" HOSTCC="gcc -fcommon -std=gnu89" u-boot
     file=u-boot
     ;;
@@ -696,7 +700,7 @@ iproute2)
         sed -i '1i#include <linux/types.h>' lib/rt_names.c
         sed -i '/asm\/bitops.h/d' include/utils.h
     fi
-    make -j"$jobs" KERNEL_INCLUDE=/usr/include EXTRA_INCLUDE_FLAGS="-fcommon -I$work/compat" CC="gcc -fcommon -I$work/compat"
+    make -j"$jobs" AR=ar KERNEL_INCLUDE=/usr/include EXTRA_INCLUDE_FLAGS="-fcommon -I$work/compat" CC="gcc -fcommon -I$work/compat"
     if [[ -s ip/ip ]]; then file=ip/ip
     elif grep -Eq '^IP=[[:space:]]*$' Makefile; then
         echo 'This vendor Makefile explicitly omits ip. Checking tc.'
