@@ -1,0 +1,47 @@
+{
+  "vendor": "TP-Link",
+  "url": "https://static.tp-link.com/resources/gpl/TL_WR1043v3_GPL.rar",
+  "download": "https://static.tp-link.com/resources/gpl/TL_WR1043v3_GPL.rar",
+  "version": "TL_WR1043v3_GPL.rar",
+  "bytes": "209296546",
+  "models": [
+    "TL-WR1043ND v3.x"
+  ],
+  "chips": [
+    "QCA9558"
+  ],
+  "model": "TL-WR1043ND v3.x",
+  "sha256": "aef2727f1cbc90efca5b84b9d6db7e5e603a4d324bfae4a4789928cedfd4426e",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "TL_WR1043v3_GPL/soho5_qca_trunk_prep/apps/busybox-1.01",
+      "tree": "ffccb79fb1c8c8b5fc70881a6e8b0105b86f3ac3",
+      "commit": "c680fb27cc1d3f3fedc621acdf4a789a56714bdf"
+    },
+    {
+      "project": "iproute2",
+      "path": "TL_WR1043v3_GPL/soho5_qca_trunk_prep/apps/ipv6_tools/iproute2-2.6.31",
+      "tree": "5077267b3270c2f71c9017ac460db25f00701d80",
+      "commit": "c9c0859d41a40cda487858a69ecf09b1ba5f8768"
+    },
+    {
+      "project": "linux",
+      "path": "TL_WR1043v3_GPL/soho5_qca_trunk_prep/ap135_hnat/linux/kernels/mips-linux-2.6.31",
+      "tree": "d60878987986071c1b2ff672e57e66df9f28763c",
+      "version": "2.6.31",
+      "profile": "mips/ap135_hnat_1043_defconfig",
+      "commit": "f3f32ee326b64baa0798a00cb510b7e419a53071"
+    },
+    {
+      "project": "u-boot",
+      "path": "TL_WR1043v3_GPL/soho5_qca_trunk_prep/ap135_hnat/boot/u-boot",
+      "tree": "10a4994a236ed292b47845b8ce57eb730da8de1d",
+      "version": "1.1.4",
+      "profile": "ap135_hnat_config",
+      "commit": "2c5648587b5a8cfa93233544e92268f061a44b3d"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "9da755f3dd0b7596751ec7297b874d7435b3c549"
+}

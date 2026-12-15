@@ -1,0 +1,27 @@
+{
+  "vendor": "TP-Link",
+  "url": "https://static.tp-link.com/resources/gpl/c58hp_gpl.tar.bz2",
+  "download": "https://static.tp-link.com/resources/gpl/c58hp_gpl.tar.bz2",
+  "version": "c58hp_gpl.tar.bz2",
+  "bytes": "194034885",
+  "models": [
+    "Archer C58HP v1.x"
+  ],
+  "chips": [
+    "QCA9561"
+  ],
+  "model": "Archer C58HP v1.x",
+  "sha256": "97b4a97a8480fb7e3e7f074d351a11e3ea340f9fccaf633d7fa6ed73f5670cc5",
+  "components": [
+    {
+      "project": "linux",
+      "path": "model_qca_qca9561/sdk/ILQ_1_2_Post-CS_0_0_036_1/qca/src/linux",
+      "tree": "f60b5377fc2c46e6c512e8e3acece51c4187989a",
+      "version": "3.4.0",
+      "profile": "mips/malta_defconfig",
+      "commit": "6949f42032a1e07ceb783d54f0f28c8f09ddfcee"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "9da755f3dd0b7596751ec7297b874d7435b3c549"
+}

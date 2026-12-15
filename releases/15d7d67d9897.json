@@ -1,0 +1,40 @@
+{
+  "vendor": "Buffalo",
+  "url": "https://dl.buffalo.jp/php/los.php?to=gpl/wireless/gpl_wsr-1166dhp_1.08.tar.gz",
+  "download": "https://dl.buffalo.jp/php/los.php?to=gpl/wireless/gpl_wsr-1166dhp_1.08.tar.gz",
+  "version": "gpl_wsr-1166dhp_1.08.tar.gz",
+  "bytes": "119169678",
+  "models": [
+    "WSR-1166DHP"
+  ],
+  "chips": [
+    "MT7621AT"
+  ],
+  "model": "WSR-1166DHP",
+  "sha256": "d4ed0c66132435fc3aeba93953fd957b6f478cbe3aa2aa2d25b3e0b3c06f6ac2",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "gpl_WSR-1166DHP/apps/busybox-1.18.5.tar.gz!busybox-1.18.5",
+      "tree": "68538ca517af9e644fedb0bca725e23fb8d0bc48",
+      "version": "1.18.5",
+      "commit": "f1ff31936e39b44ae83f7bd6d58badd4d5522a69"
+    },
+    {
+      "project": "iproute2",
+      "path": "gpl_WSR-1166DHP/apps/iproute2-2.6.35.tar.gz!iproute2-2.6.35",
+      "tree": "f04e74733dd04aa1c58d5e2f5f293cd34f28b802",
+      "commit": "4e6316f2d837b13e56c142224c6474f6e82c14aa"
+    },
+    {
+      "project": "linux",
+      "path": "gpl_WSR-1166DHP/kernel/linux-2.6.tar.gz!linux-2.6/linux-2.6.36.x",
+      "tree": "24b0cc4813cf24abfc9b97de453db5c2b651cb82",
+      "version": "2.6.36",
+      "profile": "shipped",
+      "commit": "228174b72b22628a3950b5b4c508e9d2fe078969"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "9da755f3dd0b7596751ec7297b874d7435b3c549"
+}

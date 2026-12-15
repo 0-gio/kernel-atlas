@@ -1,0 +1,35 @@
+{
+  "vendor": "TP-Link",
+  "url": "https://static.tp-link.com/resources/gpl/GPL_M5.tar.gz",
+  "download": "https://static.tp-link.com/resources/gpl/GPL_M5.tar.gz",
+  "version": "GPL_M5.tar.gz",
+  "bytes": "171867833",
+  "models": [
+    "Deco M5 v1"
+  ],
+  "chips": [
+    "IPQ4019"
+  ],
+  "model": "Deco M5 v1",
+  "sha256": "e5b7fce803dd11e0fd9089a4ab5f22694073bd7859393f173c0a621f24123228",
+  "components": [
+    {
+      "project": "linux",
+      "path": "GPL_M5_2/qca/src/linux-3.14",
+      "tree": "13fb405f0d0e318e5ce2557c7f823b9f5d86677e",
+      "version": "3.14.43",
+      "profile": "shipped",
+      "commit": "97761e8e8d9be19f8acb147b9b41400804f7df62"
+    },
+    {
+      "project": "u-boot",
+      "path": "GPL_M5_2/qca/src/uboot-1.0",
+      "tree": "1577c53422f976a6304a3384791fd0d86afc3c26",
+      "version": "2012.07",
+      "profile": "ipq40xx_cdp_config",
+      "commit": "896633e8a2ed64e3eeec2bdbe71873e6972c15bb"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "9da755f3dd0b7596751ec7297b874d7435b3c549"
+}

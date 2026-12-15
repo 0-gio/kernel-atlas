@@ -1,0 +1,56 @@
+{
+  "vendor": "Zyxel",
+  "url": "https://github.com/rbeede/ZyXEL_EMG2926-Q10A/tree/31bef257086384301a71060cab65cd64824f17f1",
+  "download": "https://codeload.github.com/rbeede/ZyXEL_EMG2926-Q10A/tar.gz/31bef257086384301a71060cab65cd64824f17f1",
+  "version": "V1.00(AAVK.7)C0",
+  "bytes": "358376796",
+  "models": [
+    "EMG2926-Q10A"
+  ],
+  "chips": [
+    "QCA9558"
+  ],
+  "model": "EMG2926-Q10A",
+  "sha256": "3af365dcb11defce27a1c79a2e4f1b50b2c190c7d49dcdeb982dd2b1514b9895",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "ZyXEL_EMG2926-Q10A-31bef257086384301a71060cab65cd64824f17f1/TT-7C0/Release_AAVK/dl/busybox-1.19.4.tar.bz2!busybox-1.19.4",
+      "tree": "11793447075d012f20bcd4bb1a8291d86f94520a",
+      "version": "1.19.4",
+      "commit": "8e3bb97c2e78d0b84f06bf7328d14204e9e7889a"
+    },
+    {
+      "project": "iproute2",
+      "path": "ZyXEL_EMG2926-Q10A-31bef257086384301a71060cab65cd64824f17f1/TT-7C0/Release_AAVK/dl/iproute2-3.3.0.tar.bz2!iproute2-3.3.0",
+      "tree": "9ab8e8cc2533e6bbdf256541509f74439976f450",
+      "commit": "0f45376736f51aa5cde358cd575500aa116f7504"
+    },
+    {
+      "project": "linux",
+      "path": "ZyXEL_EMG2926-Q10A-31bef257086384301a71060cab65cd64824f17f1/TT-7C0/Release_AAVK/dl/linux-3.3.8.tar.xz!linux-3.3.8",
+      "tree": "49e547dd4551f1df74bdd9c210962fda4f1751a8",
+      "version": "3.3.8",
+      "profile": "mips/malta_defconfig",
+      "commit": "c3dd349e19977baf63640936b60adfd4c0126747"
+    },
+    {
+      "project": "u-boot",
+      "path": "ZyXEL_EMG2926-Q10A-31bef257086384301a71060cab65cd64824f17f1/TT-7C0/Release_AAVK/dl/u-boot-2009.11.tar.bz2!u-boot-2009.11",
+      "tree": "6054bd3b3a70c5f40cd6354e879837a62e8ad5ff",
+      "version": "2009.11",
+      "profile": "qemu_mips_config",
+      "commit": "01144439edd124e1df0c123f262b4a9d2ca43f84"
+    },
+    {
+      "project": "u-boot",
+      "path": "ZyXEL_EMG2926-Q10A-31bef257086384301a71060cab65cd64824f17f1/TT-7C0/Release_AAVK/dl/u-boot-2012.04.01.tar.bz2!u-boot-2012.04.01",
+      "tree": "86b5bd6c2da366dc95f9f513d54d27b115f3681f",
+      "version": "2012.04.01",
+      "profile": "qemu_mips_config",
+      "commit": "8d5bc935ed9fbc2c29cac8e32452ab2f305c5596"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "9da755f3dd0b7596751ec7297b874d7435b3c549"
+}

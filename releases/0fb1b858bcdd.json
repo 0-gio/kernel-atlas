@@ -1,0 +1,41 @@
+{
+  "vendor": "TP-Link",
+  "url": "https://static.tp-link.com/resources/gpl/branch_ap136.tar.gz",
+  "download": "https://static.tp-link.com/resources/gpl/branch_ap136.tar.gz",
+  "version": "branch_ap136.tar.gz",
+  "bytes": "172684482",
+  "models": [
+    "TL-WR1043ND v2.x"
+  ],
+  "chips": [
+    "QCA9558"
+  ],
+  "model": "TL-WR1043ND v2.x",
+  "sha256": "e0b640ca12c99072940f68034476721897506929ebdd0746390c96b950a48c04",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "branch_ap136/apps/busybox-1.01",
+      "tree": "014b1f4a2a86c766a50ccd7812a24b34eaff84d6",
+      "commit": "1c1740abf782b9976e8f5af72e0be857d066cef1"
+    },
+    {
+      "project": "linux",
+      "path": "branch_ap136/ap135_hnat/linux/kernels/mips-linux-2.6.31",
+      "tree": "f97a99b0cfc8c48f0f19b4c23121dee95b1ade51",
+      "version": "2.6.31",
+      "profile": "mips/ap135_hnat_1043_defconfig",
+      "commit": "f14ccec937cdc74a8737e2cf6a44d4d94da12e33"
+    },
+    {
+      "project": "u-boot",
+      "path": "branch_ap136/ap135_hnat/boot/u-boot",
+      "tree": "1abd959755e5a586252d521688a2bc912f8b031c",
+      "version": "1.1.4",
+      "profile": "ap135_hnat_config",
+      "commit": "9ce2ae0ce5bd6ba54506a8994405be0868644bc6"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "9da755f3dd0b7596751ec7297b874d7435b3c549"
+}

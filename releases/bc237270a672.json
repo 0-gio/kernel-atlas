@@ -1,0 +1,35 @@
+{
+  "vendor": "TP-Link",
+  "url": "https://static.tp-link.com/resources/gpl/GPL_M9Plus.tar.gz",
+  "download": "https://static.tp-link.com/resources/gpl/GPL_M9Plus.tar.gz",
+  "version": "GPL_M9Plus.tar.gz",
+  "bytes": "172201031",
+  "models": [
+    "Deco M9 Plus v1"
+  ],
+  "chips": [
+    "IPQ4019"
+  ],
+  "model": "Deco M9 Plus v1",
+  "sha256": "905b2e8078c10dbbdb2d67ce7ccaf59645a70dba13a4f5eda2033cbde60b7383",
+  "components": [
+    {
+      "project": "linux",
+      "path": "GPL/qca/src/linux-3.14",
+      "tree": "387b9a8f170337749f9350aebf6a04f404cbe0bf",
+      "version": "3.14.77",
+      "profile": "shipped",
+      "commit": "315341bf6b475feb9e0c743159fcb593c736f580"
+    },
+    {
+      "project": "u-boot",
+      "path": "GPL/qca/src/uboot-1.0",
+      "tree": "21ecd71215f250673b0fcee9f0acee19db1d277b",
+      "version": "2012.07",
+      "profile": "ipq40xx_cdp_config",
+      "commit": "01bcdddd84d95f19314493cd1bc7c174067bcd49"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "9da755f3dd0b7596751ec7297b874d7435b3c549"
+}

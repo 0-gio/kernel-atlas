@@ -1,0 +1,27 @@
+{
+  "vendor": "Google",
+  "url": "https://chromium.googlesource.com/chromiumos/third_party/kernel/+/refs/heads/chromeos-3.18/",
+  "download": "git+https://chromium.googlesource.com/chromiumos/third_party/kernel@b4b93b1ca3f929d787ca181406be4464ba588eb0",
+  "version": "chromeos-3.18",
+  "bytes": "647413760",
+  "models": [
+    "Wifi AC-1304"
+  ],
+  "chips": [
+    "IPQ4019"
+  ],
+  "model": "Wifi AC-1304",
+  "sha256": "c003f7cbbc76c5b777fecff81e902fc5d6996902b11e09a8759a24d6cd5c63ae",
+  "components": [
+    {
+      "project": "linux",
+      "path": "linux-3.18",
+      "tree": "a4240421ba27a2dee81771d8ae908c05a8800be7",
+      "version": "3.18.0",
+      "profile": "arm/ipq4019_gale_defconfig",
+      "commit": "2dcd3be92cd1e254fd6637a6eef9be379bd2cd82"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "9da755f3dd0b7596751ec7297b874d7435b3c549"
+}
