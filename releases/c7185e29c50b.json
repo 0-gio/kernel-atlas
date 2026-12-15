@@ -1,0 +1,47 @@
+{
+  "model": "fritzrepeater-1700",
+  "version": "08.06",
+  "bytes": "809573363",
+  "url": "https://osp.avm.de/fritzwlan/fritzrepeater-1700/source-files-FRITZ.Repeater_1700-08.06.tar.gz",
+  "sha256": "97f9182090fbc23d3f3aef81c4f47b5baba36152e6d72cafaeb5cbc641591493",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "sources/busybox-1.36.1/busybox-1.36.1.tar.bz2!busybox-1.36.1",
+      "tree": "23cec2160ba50ef104ec6212dfd5a62f8147d7cb",
+      "version": "1.36.1",
+      "package": "20af481cd121ea7ccb9bb90942e18a7314b58398",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-libbb-sockaddr2str-ensure-only-printable-characters-.patch",
+        "0004-nslookup-sanitize-all-printed-strings-with-printable.patch",
+        "0005-seedrng-fix-for-glibc-2.24-not-providing-getrandom.patch",
+        "0006-avm-telnetd.patch",
+        "0006-seedrng-fix-for-glibc-2.24-not-providing-random-head.patch",
+        "0007-seedrng-fix-getrandom-detection-for-non-glibc-libc.patch",
+        "0007-sysctl-ignore-EIO-of-stable_secret-below-proc-sys-ne.patch",
+        "0008-shell-fix-SIGWINCH-and-SIGCHLD-in-hush-interrupting-.patch"
+      ],
+      "commit": "db9120cd7efdedcfd26b3eac68de5f4ce82e012c",
+      "package_commit": "b43c9098722920c2f7b5784ccfd15ed4facda487"
+    },
+    {
+      "project": "iproute2",
+      "path": "sources/iproute2",
+      "tree": "46b38f8d76392e35deee00777ca3f93ee1955a64",
+      "commit": "9b4c9ac3493aacd7c3e849453764245e57d76267"
+    },
+    {
+      "project": "linux",
+      "path": "sources/kernel/linux",
+      "tree": "b8d0023503567cf95961ff5bf7b64942c7026e78",
+      "version": "4.19.294",
+      "commit": "dc67282cbdbb24869e804c7e77631a31ea0588d5"
+    }
+  ],
+  "configs": {
+    "conf/buildroot/busybox.config.brcm6764": "c2f10a9aaa982698a1edfd256cdae9790edad5cca4d80be0b48f2c918228bafd"
+  },
+  "atlas_revision": "4de630af72d7588cbe99b9e4e592f791af470ef2"
+}

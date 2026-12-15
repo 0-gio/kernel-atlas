@@ -1,0 +1,52 @@
+{
+  "model": "fritzbox-4690",
+  "version": "08.03",
+  "bytes": "656732830",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-4690/source-files-FRITZ.Box_4690-08.03.tar.gz",
+  "sha256": "470735e5b61b938a74d14d8cc198a889a460caaec5d211ecdc385861059330f6",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "sources/busybox-1.36.1/busybox-1.36.1.tar.bz2!busybox-1.36.1",
+      "tree": "23cec2160ba50ef104ec6212dfd5a62f8147d7cb",
+      "version": "1.36.1",
+      "package": "20af481cd121ea7ccb9bb90942e18a7314b58398",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-libbb-sockaddr2str-ensure-only-printable-characters-.patch",
+        "0004-nslookup-sanitize-all-printed-strings-with-printable.patch",
+        "0005-seedrng-fix-for-glibc-2.24-not-providing-getrandom.patch",
+        "0006-avm-telnetd.patch",
+        "0006-seedrng-fix-for-glibc-2.24-not-providing-random-head.patch",
+        "0007-seedrng-fix-getrandom-detection-for-non-glibc-libc.patch",
+        "0007-sysctl-ignore-EIO-of-stable_secret-below-proc-sys-ne.patch",
+        "0008-shell-fix-SIGWINCH-and-SIGCHLD-in-hush-interrupting-.patch"
+      ],
+      "commit": "a9dedb988a3c5210aab41f415b37feaca584c821",
+      "package_commit": "ecc2543090e0324264d81b86ea2521b539c45267"
+    },
+    {
+      "project": "iproute2",
+      "path": "sources/iproute2",
+      "tree": "45a805ba6738f4cc0970b573b386df4fd577c67b",
+      "commit": "f383d29402262f3e3d269a38561f563171b55bde",
+      "nss_header": {
+        "commit": "9ec4203471971b03de1a3315aefebfb42751757d",
+        "path": "include/uapi/linux/pkt_sched.h",
+        "blob": "99b79b3a06e001cfccea4f3f9c78bbfc695e21be"
+      }
+    },
+    {
+      "project": "linux",
+      "path": "sources/kernel/linux",
+      "tree": "5a8ab98b43c63ec23289fa453f02e711b94a9296",
+      "version": "5.4.213",
+      "commit": "9ec4203471971b03de1a3315aefebfb42751757d"
+    }
+  ],
+  "configs": {
+    "conf/buildroot/busybox.config.alder": "dacbeb5e3cfc1eac62d5ba90d46ae2e4af280ff79f13328f3ada16f89445626d"
+  },
+  "atlas_revision": "4de630af72d7588cbe99b9e4e592f791af470ef2"
+}

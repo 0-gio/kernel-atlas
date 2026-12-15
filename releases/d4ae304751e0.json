@@ -1,0 +1,48 @@
+{
+  "model": "fritzbox-7530-ax",
+  "version": "08.20",
+  "bytes": "804664694",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-7530-ax/source-files-FRITZ.Box_7530_AX-08.20.tar.gz",
+  "sha256": "02fb3c4b68abb7c0eaa7091a2335f092c4a099a3aeca99d97886ee4b6ba40c2f",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "sources/busybox-1.36.1/busybox-1.36.1.tar.bz2!busybox-1.36.1",
+      "tree": "23cec2160ba50ef104ec6212dfd5a62f8147d7cb",
+      "version": "1.36.1",
+      "package": "20af481cd121ea7ccb9bb90942e18a7314b58398",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-libbb-sockaddr2str-ensure-only-printable-characters-.patch",
+        "0004-nslookup-sanitize-all-printed-strings-with-printable.patch",
+        "0005-seedrng-fix-for-glibc-2.24-not-providing-getrandom.patch",
+        "0006-avm-telnetd.patch",
+        "0006-seedrng-fix-for-glibc-2.24-not-providing-random-head.patch",
+        "0007-seedrng-fix-getrandom-detection-for-non-glibc-libc.patch",
+        "0007-sysctl-ignore-EIO-of-stable_secret-below-proc-sys-ne.patch",
+        "0008-shell-fix-SIGWINCH-and-SIGCHLD-in-hush-interrupting-.patch"
+      ],
+      "commit": "d4c4a7d3006b6573f0492e68490ea020329af6ff",
+      "package_commit": "df246d1df1edd2814c1c308d914ce214090bdcaa"
+    },
+    {
+      "project": "iproute2",
+      "path": "sources/iproute2",
+      "tree": "46b38f8d76392e35deee00777ca3f93ee1955a64",
+      "commit": "5a3dadee1af9097a688668d8092f0bb93291d6cc"
+    },
+    {
+      "project": "linux",
+      "path": "sources/kernel/linux",
+      "tree": "0cb20bdd9145420c303b14b81886ae5bd973f468",
+      "version": "4.19.183",
+      "commit": "f9e6ce6efab83ade3ffcb38cd98b2079e7ac615e"
+    }
+  ],
+  "configs": {
+    "conf/buildroot/busybox.config.brcma9": "c2f10a9aaa982698a1edfd256cdae9790edad5cca4d80be0b48f2c918228bafd",
+    "conf/kernel/linux.config": "613f880ad0dacfa8b1c697cac539ab8ca7984d269186607814b0db36e2451aa1"
+  },
+  "atlas_revision": "4de630af72d7588cbe99b9e4e592f791af470ef2"
+}
