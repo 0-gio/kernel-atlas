@@ -241,7 +241,7 @@ linux)
             # The backported flow table requires nf_hookfn.
             sed -i 's/^# CONFIG_NETFILTER is not set$/CONFIG_NETFILTER=y/' .config
             sed -i '/^#include <linux\/in.h>/a#include <linux/netfilter.h>' include/net/netfilter/nf_flow_table.h ;;
-        24b0cc4*) sed -i 's|linux/autoconf.h|generated/autoconf.h|' arch/mips/ralink/nvram.c ;;
+        24b0cc4*) sed -i 's|linux/autoconf.h|generated/autoconf.h|' arch/mips/ralink/nvram.{c,h} ;;
     esac
     gcc=8.5.0
     case "$(get version)-$arch" in
@@ -567,9 +567,10 @@ busybox)
         # Rebuild bundled host programs using the runner compiler.
         rm -f scripts/config/conf scripts/config/*.o
     fi
-    if [[ $id == 0fb1b858bcdd || $id == 27400f5cc9a6 || $id == 2c2cd71e921f ]] && [[ -s .config ]]; then
+    if [[ -s .config ]] && grep -qs 'LIBRARIES+=-lmsglog' networking/udhcp/Makefile.in; then
         echo 'Omit DHCP applets requiring external TP-Link logging libraries'
         sed -i -E 's/^(CONFIG_UDHCP[CSD][A-Z_]*)=y/# \1 is not set/' .config
+        sed -i '/LIBRARIES+=-lmsglog/d' networking/udhcp/Makefile.in
     fi
     if [[ $(jq -r .vendor "$record") == ASUS ]]; then
         touch ../.config
