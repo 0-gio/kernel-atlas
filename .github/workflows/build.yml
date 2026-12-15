@@ -34,10 +34,11 @@ jobs:
         with:
           persist-credentials: false
       - name: Dependencies
+        timeout-minutes: 5
         run: |
           test -s /etc/apt/sources.list.d/ubuntu.sources
-          sudo apt-get -qq -o Dir::Etc::sourcelist=/etc/apt/sources.list.d/ubuntu.sources -o Dir::Etc::sourceparts=- update
-          sudo apt-get -qq install bc gawk flex bison libelf-dev libssl-dev libmpc3 libmnl-dev libdb-dev libtirpc-dev rsync libc6-dev-i386
+          sudo apt-get -qq -o Acquire::Retries=2 -o Acquire::https::Timeout=30 -o Acquire::http::Timeout=30 -o Dir::Etc::sourcelist=/etc/apt/sources.list.d/ubuntu.sources -o Dir::Etc::sourceparts=- update
+          sudo apt-get -qq -o Acquire::Retries=2 -o Acquire::https::Timeout=30 -o Acquire::http::Timeout=30 install bc gawk flex bison libelf-dev libssl-dev libmpc3 libmnl-dev libdb-dev libtirpc-dev rsync libc6-dev-i386
       - name: Compile and inspect ELF
         env:
           TASK: ${{ matrix.task }}

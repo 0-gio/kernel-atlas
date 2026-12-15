@@ -1,15 +1,17 @@
 {
-  "parallel": 10,
+  "parallel": 12,
   "tasks": [
-    "bc6341ab66ad-0-linux",
-    "43b4b0990ce2-3-linux",
-    "13b522ca62fc-0-linux",
-    "ee692e87b278-2-linux",
-    "15d7d67d9897-2-linux",
-    "2c2cd71e921f-0-busybox",
-    "ee744a34c250-0-busybox",
-    "8e36d3d6a084-0-busybox",
-    "27400f5cc9a6-0-busybox",
-    "0fb1b858bcdd-0-busybox"
+    "de82dc273146-2-linux",
+    "353355fbd08d-10-linux",
+    "353355fbd08d-9-linux",
+    "9b968a5a4612-0-busybox",
+    "2c2cd71e921f-1-iproute2",
+    "9c719beb9673-0-linux",
+    "f66801974a95-3-linux",
+    "5c2bedb2057d-2-linux",
+    "8287f65606b6-0-linux",
+    "6c8b9ae8f9e6-1-iproute2",
+    "353355fbd08d-1-busybox",
+    "32d2109f11c0-0-busybox"
   ]
 }

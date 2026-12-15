@@ -238,6 +238,8 @@ linux)
             # This vendor config points into the publisher's local firmware build.
             sed -i 's|^CONFIG_INITRAMFS_SOURCE=.*|CONFIG_INITRAMFS_SOURCE=""|' .config ;;
         f60b537*)
+            # The MIPS sigaction structure has no restorer field.
+            sed -i '/ka->sa.sa_restorer = NULL;/d' kernel/signal.c
             # This vendor thread flag exists only on ARM. Keep mmput on MIPS.
             sed -i '/^\s*if (mm_released)$/i#ifdef TIF_MM_RELEASED
                 /set_tsk_thread_flag(tsk, TIF_MM_RELEASED);/a#endif' kernel/exit.c ;;
@@ -250,11 +252,12 @@ linux)
             }' net/core/skbuff_recycle.c ;;
         80c3d6d*) echo '# CONFIG_RALINK_GPIO is not set' >> .config ;;
         f427904*|95c8669*)
+            echo CONFIG_IPV6=y >> .config
             # Generic arm64 defaults select virtio drivers from another API revision.
             sed -i -E 's/^(CONFIG_(VIRTIO_[A-Z_]+|NET_9P_VIRTIO))=y/# \1 is not set/' .config ;;
         f338bf8*|4986c4c*|10b3360*) echo CONFIG_IMQ=y >> .config ;;
         56f4c9c*) echo CONFIG_IP_MROUTE_MULTIPLE_TABLES=y >> .config ;;
-        7fabf32*) printf 'CONFIG_DNI_CONSOLE_REDIRECT_DEBUG=y\nCONFIG_MFD_QCOM_RPM=y\n' >> .config ;;
+        7fabf32*) printf 'CONFIG_DNI_CONSOLE_REDIRECT_DEBUG=y\nCONFIG_MFD_QCOM_RPM=y\nCONFIG_BRIDGE=y\n' >> .config ;;
         7f260c8*) echo CONFIG_NF_CONNTRACK_EVENTS=y >> .config ;;
         55b74d1*) echo CONFIG_TP_IGMP_SNOOPING=y >> .config ;;
         4f948de*)
@@ -582,6 +585,11 @@ HEADER
             sed -i '/^ALL_SUB_DIRS.*:=/s/$(subdir-m) $(subdir-n) $(subdir-)//' Rules.make
             kmake dep "${modules[@]}" ;;
         3.4.11) kmake oldnoconfig ;;
+        2.6.30) if [[ $(get tree) == b941481* ]]; then
+                    kmake malta_defconfig
+                else
+                    kmake oldconfig < <(yes '')
+                fi ;;
         2.6.31) if [[ $id == c2dd2d61096e ]]; then
                     # Use the non-interactive Kconfig target for this board.
                     kmake ap99_defconfig
@@ -679,6 +687,7 @@ busybox)
         echo 'LDLIBS += tirpc' >> Makefile.flags
     fi
     if grep -qs 'cms_util.h' networking/ftpgetput.c; then
+        sed -i -E '/^LDLIBS.*cms_msg/s/ (cms_msg|cms_util|cms_boardctl|bcm_flashutil|bcm_crc)\b//g' Makefile.flags
         sed -i -E 's/^(CONFIG_(FTPGET|FTPPUT|PING|PING6|TFTP|TFTPD|TRACEROUTE|TRACEROUTE6|KLOGD|SYSLOGD))=y/# \1 is not set/' .config
         make oldconfig < <(yes '')
     fi
@@ -777,6 +786,7 @@ iproute2)
     elif [[ $id == 6c8b9ae8f9e6 ]]; then
         sed -i '1i#include <linux/types.h>' lib/rt_names.c
         sed -i '/asm\/bitops.h/d; /linux\/inetdevice.h/d' include/utils.h
+        sed -i '/^__PF(ECHO,echo)/d' lib/ll_proto.c
     fi
     if [[ $(get tree) == 59e90c3* ]]; then sed -i 's/^SUBDIRS=tc$/SUBDIRS=lib ip/' Makefile; fi
     make -j"$jobs" AR=ar KERNEL_INCLUDE=/usr/include EXTRA_INCLUDE_FLAGS="-fcommon -I$work/compat" CC="gcc -fcommon -I$work/compat"
