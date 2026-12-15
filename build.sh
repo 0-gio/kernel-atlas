@@ -277,7 +277,8 @@ linux)
             sed -i '/^#include <linux\/in.h>/a#include <linux/netfilter.h>' include/net/netfilter/nf_flow_table.h ;;
         24b0cc4*)
             ln -s mach-ralink arch/mips/include/asm/rt2880
-            sed -i 's|linux/autoconf.h|generated/autoconf.h|' arch/mips/ralink/nvram.{c,h} ;;
+            # Match the configuration header layout of this Linux 2.6.36 tree.
+            ln -s ../generated/autoconf.h include/linux/autoconf.h ;;
     esac
     gcc=8.5.0
     case "$(get version)-$arch" in
