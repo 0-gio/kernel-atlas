@@ -787,7 +787,7 @@ iproute2)
             if [[ -f $f ]]; then sed -i '1i#include "nda.h"' "$f"; fi
         done
     elif [[ $id == 6c8b9ae8f9e6 ]]; then
-        sed -i '1i#include <linux/types.h>' lib/rt_names.c
+        sed -i '1i#include <linux/types.h>' include/rt_names.h
         sed -i '/asm\/bitops.h/d; /linux\/inetdevice.h/d' include/utils.h
         sed -i '/^__PF(ECHO,echo)/d' lib/ll_proto.c
         sed -i 's/struct net_device_stats/struct rtnl_link_stats/g' ip/ipaddress.c
