@@ -58,11 +58,13 @@ u-boot)
     target=mips-linux
     gcc=8.5.0
     install_compiler
+    echo 'CFLAGS += -std=gnu89 -fcommon' >> config.mk
     make CROSS_COMPILE=mips-linux- qemu_mips_config
     make -j"$jobs" CROSS_COMPILE=mips-linux- HOSTCFLAGS="-O2 -fcommon" u-boot
     file=u-boot
     ;;
 linux)
+    sed -i -e 's/^config %config:/%config:/' -e 's|^/ %/:|%/:|' Makefile
     vars=.kernelvariables.avm
     if [[ ! -s "$vars" ]]; then vars=.kernelvariables; fi
     if [[ -f .config.avm ]]; then cp .config.avm .config
@@ -174,7 +176,7 @@ HEADER
     # Early AVM wrapper directories store Linux-facing headers alongside drivers.
     for h in drivers/char/avm_{new,power}/linux_avm_*.h drivers/net/avm_cpmac/linux_avm_cpmac.h; do
         dest=include/linux/$(basename "$h" | sed 's/^linux_//')
-        if [[ -f "$h" && ! -e "$dest" && ! -L "$dest" ]]; then cp "$h" "$dest"; fi
+        if [[ -f "$h" && ! -e "$dest" ]]; then cp --remove-destination "$h" "$dest"; fi
     done
     for d in drivers/char/avm_new drivers/char/avm_power; do
         if [[ -f "$d/Makefile.26" && ! -e "$d/Makefile" && $(get version) == 2.6.* ]]; then
@@ -209,6 +211,13 @@ HEADER
         (cd "$events/event/struct" && perl -I. avm_event_generate.pl)
         cp --remove-destination "$events/event/struct/avm_event_gen_types.h" "$events/include/uapi/avm/event/gen-types.h"
     fi
+    if [[ "$arch" == mips ]] && ! grep -qx CONFIG_64BIT=y .config; then
+        python3 "$root/mips_compat.py"
+    fi
+    if [[ -f drivers/char/avm_new/include/avm/sammel/simple_proc.h && "$gcc" == 4.9.4 ]]; then
+        # GCC 4.9 for ARM rejects the options stack used for diagnostic pragmas.
+        sed -i '/^#pragma GCC .*_options/d' drivers/char/avm_new/include/avm/sammel/simple_proc.h
+    fi
     # Vendor -Werror defaults predate diagnostics added by newer GCC.
     export KCFLAGS="${KCFLAGS:-} -Wno-error"
     kmake() { make -s ARCH="$arch" CC="$target_cc" CROSS_COMPILE="$target-" HOSTCFLAGS="-O2 -fcommon" "$@"; }
@@ -223,7 +232,7 @@ HEADER
             fi
             sed -i '/^ALL_SUB_DIRS.*:=/s/$(subdir-m) $(subdir-n) $(subdir-)//' Rules.make
             kmake dep "${modules[@]}" ;;
-        2.6.*) kmake oldconfig < <(yes '');;
+        2.6.*|3.4.*) kmake oldconfig < <(yes '');;
         *) kmake olddefconfig ;;
     esac
     kmake -j"$jobs" vmlinux
@@ -237,6 +246,8 @@ busybox)
         echo 'LIBRARIES += -ltirpc' >> Rules.mak
     fi
     if [[ -f scripts/config/mkconfigs ]]; then sed -i '1s|^#!/bin/sh|#!/bin/bash|' scripts/config/mkconfigs; fi
+    if [[ -f util-linux/mkswap.c ]]; then sed -i '\|^#include <asm/page.h>|d' util-linux/mkswap.c; fi
+    if [[ -f networking/libiproute/iptunnel.c ]]; then sed -i '1i#include <netinet/in.h>' networking/libiproute/iptunnel.c; fi
     if [[ -f shell/ash.c ]]; then sed -i '1i#include <sys/resource.h>' shell/ash.c; fi
     if [[ -f include/libbb.h ]]; then sed -i '1i#include <sys/sysmacros.h>' include/libbb.h; fi
     if [[ -f docs/autodocifier.pl ]]; then chmod +x docs/autodocifier.pl; fi
@@ -291,7 +302,10 @@ busybox)
         sed -i 's/^CONFIG_MKFS_EXT2=y/# CONFIG_MKFS_EXT2 is not set/' .config
         make oldconfig < <(yes '')
     fi
-    make -s -j"$jobs" EXTRA_CFLAGS="-fcommon -U_FORTIFY_SOURCE"
+    if [[ -f Rules.mak ]] && grep -q '^include/bb_config.h:' Makefile; then
+        make SHELL=/bin/bash include/bb_config.h
+    fi
+    make -s SHELL=/bin/bash -j"$jobs" EXTRA_CFLAGS="-fcommon -U_FORTIFY_SOURCE"
     file=busybox
     ;;
 iproute2)
@@ -316,12 +330,20 @@ iproute2)
         test "$(git hash-object "$header")" = "$(get nss_header.blob)"
         sed -i '1i#include "nss.h"' tc/q_nss.c
     fi
+    sed -i -E 's/(^|[[:space:]])-Werror([[:space:]]|$)/\1\2/g' Makefile
+    if [[ -f include/linux/types.h ]] && ! grep -q '__aligned_u64' include/linux/types.h; then
+        sed -i 's|-I../include|-idirafter ../include|g' Makefile
+    fi
     if grep -q '^all: config.mk' Makefile && ! grep -q '^config.mk:' Makefile; then
         sed -i 's|-I../include|-idirafter ../include|g' Makefile.iproute
         bash configure
     fi
     make -j"$jobs" KERNEL_INCLUDE=/usr/include EXTRA_INCLUDE_FLAGS="-fcommon -I$work/compat" CC="gcc -fcommon -I$work/compat"
-    file=ip/ip
+    if [[ -s ip/ip ]]; then file=ip/ip
+    elif grep -Eq '^IP=[[:space:]]*$' Makefile; then
+        echo 'This vendor Makefile explicitly omits ip. Checking tc.'
+        file=tc/tc
+    else exit 1; fi
     ;;
 *) echo "Unknown build profile $project"; exit 1 ;;
 esac

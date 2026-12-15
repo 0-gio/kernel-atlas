@@ -17,7 +17,14 @@ def supplement(record, archive, out):
             if not entry.isreg: continue
             path=clean(entry.pathname)
             leaf=path.split('/')[-1].lower()
-            if re.fullmatch(r'(?:GPL/)?(?:base/)?kernel_(.+)_build/Config[.]\1',path):
+            if re.fullmatch(r'kernel-src-\d+.tar.gz',leaf):
+                with libarchive.memory_reader(b''.join(entry.get_blocks(65536))) as kernel:
+                    for part in kernel:
+                        name=clean(part.pathname)
+                        if part.isreg and re.fullmatch(r'kernel_(.+)_build/Config[.]\1',name):
+                            configs[path+'!'+name]=b''.join(part.get_blocks())
+                continue
+            if re.fullmatch(r'(?:GPL/|fritzbox_opensrc/)?(?:base/)?kernel_(.+)_build/Config[.]\1',path):
                 configs[path]=b''.join(entry.get_blocks())
             if leaf not in ('gcc.tar.gz','gcc.tar.bz2','gpl-iproute2.tar.gz','iproute2.tar.gz'):
                 continue
