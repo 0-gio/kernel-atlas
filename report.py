@@ -35,7 +35,7 @@ if __name__=='__main__':
     records=[]
     for f in Path('releases').glob('*.json'):
         r=json.loads(f.read_text())
-        records.append((r['model'],r['version'],f.stem,r))
+        records.append(((r['vendor']+' ' if 'vendor' in r else '')+r['model'],r['version'],f.stem,r))
     records.sort()
     grouped=collections.defaultdict(dict)
     rows=[]
@@ -59,7 +59,7 @@ if __name__=='__main__':
         writer.writerows(rows)
     with open('RESULTS.md','w') as out:
         def line(s=''):print(s,file=out)
-        line('# AVM compilation results')
+        line('# Component compilation results')
         line()
         line(f'{len(records)} publications and {len(index)} source associations. '
              'The [full index](results.csv) links each snapshot to its CI job and build revision.')

@@ -67,7 +67,21 @@ linux)
     sed -i -e 's/^config %config:/%config:/' -e 's|^/ %/:|%/:|' Makefile
     vars=.kernelvariables.avm
     if [[ ! -s "$vars" ]]; then vars=.kernelvariables; fi
-    if [[ -f .config.avm ]]; then cp .config.avm .config
+    if [[ $(get profile) != null ]]; then
+        profile=$(get profile)
+        echo "Source compilation profile: $profile"
+        if [[ $profile != shipped ]]; then
+            [[ $profile =~ ^(mips|arm|arm64)/[a-zA-Z0-9._+-]+$ ]]
+            cp "arch/${profile%/*}/configs/${profile#*/}" .config
+        fi
+        if ! grep -Eq '^CONFIG_(ARM|ARM64|MIPS|X86|X86_64)=y' .config; then
+            case "$profile" in
+                arm/*) echo CONFIG_ARM=y >> .config ;;
+                arm64/*) echo CONFIG_ARM64=y >> .config ;;
+                mips/*) echo CONFIG_MIPS=y >> .config ;;
+            esac
+        fi
+    elif [[ -f .config.avm ]]; then cp .config.avm .config
     elif [[ -s "$vars" ]] && grep -Eq '^export (AVM_)?KCONFIG_CONFIG =' "$vars"; then
         selected=$(sed -nE 's|^export (AVM_)?KCONFIG_CONFIG = .*/(linux-[a-zA-Z0-9._-]+)$|\2|p' "$vars")
         echo "Using avm/conf/$selected"

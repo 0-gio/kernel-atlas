@@ -82,3 +82,22 @@ Run `python3 report.py` with the GitHub CLI to refresh the results. This reads
 Actions jobs and saves the index and new build diagnostics locally. It does not launch builds.
 With full Git history, run `python3 check_inputs.py` to check the inventory,
 configuration digests and shared build inputs against the recorded CI revisions.
+
+## Router comparisons
+
+[Router inventory](routers.csv) covers 104 model and revision entries. The
+GPL source URL groups them into disclosures. Match distinguishes secondary
+chips and related families from the same chip. Hardware data adapted from
+TechInfoDepot, WikiDevi and OpenWrt via [DeviceCode](https://github.com/armijnhemel/devicecode-data/blob/138e8afdef93488a430cbf9d62cd0ef84e4e1e7f/LICENSE.md).
+The table uses [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+Source code retains its own licenses.
+
+For these releases use the record's download field and the SHA-256 from
+the record. With the same sibling repositories as above, save the archive
+as ID.arc and run `python routers.py ID.arc` to inspect extraction before
+publication. A GitHub source mirror is pinned by commit. Shared archives
+have one record with all model names. Run verify.py as above to compare
+component trees. The imported source may be an unpatched package inside
+an SDK. A component profile names the supplied architecture config used
+for a compilation check or `shipped` for an included .config. Reference
+board builds and host utility builds do not verify device firmware.

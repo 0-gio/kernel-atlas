@@ -25,10 +25,12 @@ def snapshot(row, c, branch, tree, revision, path):
         raise ValueError(path)
     ref='refs/heads/'+branch
     old=git(project,'for-each-ref','--format=%(objectname)',ref).decode().strip()
-    msg=(f"AVM {row['model']} {row['version']} · {project} {branch}\n\n"
+    vendor=row.get('vendor','AVM')
+    recipe='routers.csv' if 'vendor' in row else 'archives.csv'
+    msg=(f"{vendor} {row['model']} {row['version']} · {project} {branch}\n\n"
          "Synthetic snapshot. Parent records import order only.\n\n"
          f"Source-URL: {row['url']}\nSource-SHA256: {row['sha256']}\nSource-Path: {path}\n"
-         f"Atlas-Revision: {revision}\nAtlas-Recipe: archives.csv\n")
+         f"Atlas-Revision: {revision}\nAtlas-Recipe: {recipe}\n")
     if 'source_tree' in c:
         msg+=f"Original-Tree: {c['source_tree']}\nExcluded-Indexes: {', '.join(c['omitted_indexes'])}\n"
     args=['-p',old] if old else []
@@ -40,7 +42,7 @@ def publish(file,revision):
     r=json.loads(file.read_text())
     k=file.stem
     row=inventory()[k]
-    assert all(r[n]==v for n,v in row.items())
+    assert all(r[n]==v for n,v in row.items() if n!='bytes' or v)
     target=ROOT/'releases'/file.name
     if target.exists(): raise ValueError('already recorded '+k)
     target.parent.mkdir(exist_ok=True)

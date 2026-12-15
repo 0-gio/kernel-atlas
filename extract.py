@@ -11,7 +11,13 @@ def key(row):
 
 def inventory():
     with (ROOT/'archives.csv').open() as f:
-        return {key(row):row for row in csv.DictReader(f)}
+        rows = {key(row):row for row in csv.DictReader(f)}
+    if (ROOT/'routers.csv').exists():
+        from routers import inventory as routers
+        extra = routers()
+        if rows.keys() & extra.keys(): raise ValueError('duplicate disclosure')
+        rows.update(extra)
+    return rows
 
 def git(project,*args,**kw):
     return subprocess.check_output(['git','-C',ROOT.parent/project,*args],**kw)
@@ -26,7 +32,10 @@ def clean(name):
     name=os.fsdecode(name)
     return '/'.join(part for part in name.split('/') if part not in ('','.'))
 
-def scan(reader, origin, groups, configs, hints, depth=0):
+router_component = re.compile(r'^(?P<path>(?:[^/]+/){0,18}?(?P<name>linux|busybox|iproute2?|u-?boot)(?:[._-]?(?:v?\d|git|source|src|kernel|mtk|qca|ralink|vendor)[^/]*)?)/(?P<rel>.+)$',re.I)
+router_packed = re.compile(r'\.(?:tar(?:\.(?:gz|bz2|xz|lzma|zst|bzip2))?|tgz|tbz2?|txz|zip|rar|7z)$',re.I)
+
+def scan(reader, origin, groups, configs, hints, depth=0, router=False):
     if depth>4:
         raise ValueError('excessive archive nesting')
     with reader as archive:
@@ -35,12 +44,16 @@ def scan(reader, origin, groups, configs, hints, depth=0):
             path=clean(entry.pathname)
             if '..' in path.split('/') or '.git' in path.lower().split('/'): continue
             leaf=path.rsplit('/',1)[-1]
-            m=component.match(path)
+            m=(router_component if router else component).match(path)
+            if router and any(x in path.split('/') for x in ('.svn','.hg','__MACOSX')): continue
             if m and ('linux-headers' in m['path'].lower() or '/toolchain/' in '/'+m['path'].lower()): continue
             if m and m['name'].lower()=='linux' and not re.search(r'(^|/)(kernel|kernel_build|sources?|linux[^/]*)(/|$)',m['path'],re.I): continue
             if not m and path.count('/')<=3 and re.search(r'kernel|busybox|iproute|u-?boot|linux',leaf,re.I):
                 hints.add(origin+path)
             nested=packed.search(leaf) and container.search(leaf) and path.count('/')<=4 and 'linux-headers' not in path.lower()
+            if router:
+                nested=router_packed.search(leaf) and (container.search(leaf) or entry.size>12000000 and not re.search(r'toolchain|gcc-|binutils|cross.compil|glibc|linux-headers',leaf,re.I))
+                if nested: hints.add(origin+path)
             config=not m and re.search(r'kernel_build/Config[.]Fritz[^/]*$|linux\.config|busybox.config|\.config\.(?:kernel|linux|busybox)|(?:kernel|busybox).*/\.config$',path,re.I)
             if not (m or nested or config): continue
             if entry.issym:
@@ -51,13 +64,19 @@ def scan(reader, origin, groups, configs, hints, depth=0):
                 mode='100755' if entry.mode & 0o100 else '100644'
                 data=b''.join(entry.get_blocks(65536))
             else: continue
-            if config and mode.startswith('100') and len(data)<2000000:
+            if not router and config and mode.startswith('100') and len(data)<2000000:
                 configs[origin+path]=data
             if nested and mode.startswith('100') and data and (not m or '/' not in m['rel']):
                 # One AVM publication contains a truncated, unrelated library.
                 if path=='GPL/GPL-avmacllib.tar.gz' and hashlib.sha256(data).hexdigest()=='9c9d986597f03e470e2790d8b81c8f1f183a58f214214ff2b07d786d381a8354':
                     continue
-                scan(libarchive.memory_reader(data),origin+path+'!',groups,configs,hints,depth+1)
+                try:
+                    scan(libarchive.memory_reader(data),origin+path+'!',groups,configs,hints,depth+1,router)
+                except libarchive.exception.ArchiveError as error:
+                    if not router: raise
+                    for k in list(groups):
+                        if k[1].startswith(origin+path+'!'): del groups[k]
+                    hints.add('Unreadable: '+origin+path+' '+str(error))
             if m:
                 name=m['name'].lower()
                 project={'iproute':'iproute2','uboot':'u-boot'}.get(name,name)
@@ -103,7 +122,7 @@ def extract(row,archive,output):
         result['issue']='Empty file on the vendor server'
         return result
     try:
-        scan(libarchive.file_reader(str(archive)),'',groups,configs,hints)
+        scan(libarchive.file_reader(str(archive)),'',groups,configs,hints,router='vendor' in row)
     except libarchive.exception.ArchiveError as error:
         # Verified by listing this exact tar. The last, incomplete entry is
         # host-sources/binutils-2.42/binutils-2.42.tar.xz after sources and conf.

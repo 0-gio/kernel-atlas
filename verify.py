@@ -8,6 +8,7 @@ from publish import publication_tree
 def verify(key,archive):
     record=json.loads((ROOT/'releases'/f'{key}.json').read_text())
     row=inventory()[key]
+    if 'vendor' in row and not row['bytes']: row['bytes']=record['bytes']
     with archive.open('rb') as f:
         if hashlib.file_digest(f,'sha256').hexdigest()!=record['sha256']:
             raise ValueError('archive checksum mismatch')
