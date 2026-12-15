@@ -49,6 +49,12 @@ linux)
         selected=$(sed -nE 's|^export AVM_KCONFIG_CONFIG = .*/(linux-[a-zA-Z0-9._-]+)$|\1|p' "$vars")
         echo "Using avm/conf/$selected"
         cp "avm/conf/$selected" .config
+    elif [[ $(get path) == *'!dl/linux-'* && ! -s .config ]]; then
+        echo 'Toolchain input. Using a generic Malta configuration for a separate check.'
+        make ARCH=mips HOSTCFLAGS="-O2 -fcommon" malta_defconfig
+    elif [[ ! -s .config && -f arch/arm/configs/bcm963138_defconfig && -f Kconfig.bcm ]]; then
+        echo 'Empty external configuration. Checking the supplied BCM963138 defconfig.'
+        cp arch/arm/configs/bcm963138_defconfig .config
     elif [[ $(get path) == */realtek_sdk/* && ! -s .config ]]; then
         echo 'Secondary Realtek tree. Using MIPS defconfig for a generic compilation check.'
         make ARCH=mips HOSTCFLAGS="-O2 -fcommon" defconfig
@@ -76,7 +82,9 @@ linux)
     esac
     cd ..
     tool=x86_64-gcc-$gcc-nolibc-$target.tar.xz
-    curl -fsSL --retry 4 --retry-all-errors --connect-timeout 20 "https://mirrors.edge.kernel.org/pub/tools/crosstool/files/bin/x86_64/$gcc/$tool" -o "$tool"
+    for host in cdn.kernel.org www.kernel.org mirrors.edge.kernel.org; do
+        if curl -fsSL --retry 1 --connect-timeout 15 "https://$host/pub/tools/crosstool/files/bin/x86_64/$gcc/$tool" -o "$tool"; then break; fi
+    done
     grep -F "  $tool" "$root/gcc.sha256" | sha256sum -c -
     tar xf "$tool"
     export PATH="$work/gcc-$gcc-nolibc/$target/bin:$PATH"
@@ -134,6 +142,8 @@ HEADER
     ;;
 busybox)
     export CROSS= CROSS_COMPILE=
+    sed -i -e 's/^config %config:/%config:/' -e 's|^/ %/:|%/:|' Makefile
+    if [[ -f networking/ntpd.c ]]; then sed -i '1i#include <sys/resource.h>' networking/ntpd.c; fi
     if [[ -f shell/shell_common.c ]]; then sed -i '1i#include <sys/resource.h>' shell/shell_common.c; fi
     if [[ -f libbb/printf.c ]]; then sed -i 's/defined(_STDIO_USES_IOSTREAM)/defined(_IO_ERR_SEEN)/' libbb/printf.c; fi
     if [[ -f libbb/procps.c ]]; then
@@ -158,10 +168,10 @@ busybox)
     if [[ $(get path) == */realtek_sdk/* && ! -s .config ]]; then
         make defconfig
     elif config 'buildroot/busybox.config' || config 'busybox.config' || [[ -s .config ]]; then
-        sed -i 's/^CONFIG_EXTRA_CFLAGS=.*/CONFIG_EXTRA_CFLAGS=""/' .config
+        sed -i -E 's/^(CONFIG_EXTRA_(CFLAGS|LDFLAGS))=.*/\1=""/' .config
         if [[ -f Rules.mak ]]; then
             # This early insmod implementation does not support x86-64.
-            sed -i 's/^CONFIG_INSMOD=y/# CONFIG_INSMOD is not set/' .config
+            sed -i -E 's/^(CONFIG_(INSMOD|FEATURE_QUERY_MODULE_INTERFACE))=y/# \1 is not set/' .config
         fi
         sed -i -E 's/^((CONFIG_)?CROSS_COMPILER_PREFIX)=.*/\1=""/' .config
         make oldconfig < <(yes '')
@@ -169,7 +179,7 @@ busybox)
         echo 'No unique external configuration. Using host defconfig.'
         make defconfig
     fi
-    sed -i 's/^CONFIG_EXTRA_CFLAGS=.*/CONFIG_EXTRA_CFLAGS=""/' .config
+    sed -i -E 's/^(CONFIG_EXTRA_(CFLAGS|LDFLAGS))=.*/\1=""/' .config
     if grep -qx CONFIG_FEATURE_INETD_RPC=y .config && [[ -f Makefile.flags ]]; then
         echo 'CFLAGS += -I/usr/include/tirpc' >> Makefile.flags
         echo 'LDLIBS += tirpc' >> Makefile.flags
@@ -179,7 +189,7 @@ busybox)
         sed -i 's/^CONFIG_TC=y/# CONFIG_TC is not set/' .config
         make oldconfig < <(yes '')
     fi
-    make -s -j"$jobs" EXTRA_CFLAGS=-fcommon
+    make -s -j"$jobs" EXTRA_CFLAGS="-fcommon -U_FORTIFY_SOURCE"
     file=busybox
     ;;
 iproute2)
@@ -203,6 +213,9 @@ iproute2)
         curl -fsSL --retry 4 --retry-all-errors --connect-timeout 20 "https://raw.githubusercontent.com/0-gio/linux/$(get nss_header.commit)/$(get nss_header.path)" -o "$header"
         test "$(git hash-object "$header")" = "$(get nss_header.blob)"
         sed -i '1i#include "nss.h"' tc/q_nss.c
+    fi
+    if grep -q '^all: config.mk' Makefile && ! grep -q '^config.mk:' Makefile; then
+        bash configure
     fi
     make -j"$jobs" KERNEL_INCLUDE=/usr/include CC="gcc -fcommon -I$work/compat"
     file=ip/ip
