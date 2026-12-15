@@ -18,8 +18,14 @@ def verify(key,archive):
             import shutil
             base=record['base_url'].split('/')[-1]
             shutil.copyfile(archive.parent/base,Path(temp)/base)
-            result=build(row,archive,Path(temp))
-            for field in ('base_url','base_sha256','patches','layers'):
+            fields=['base_url','base_sha256']
+            if record.get('overlay'):
+                from sdk_overlay import prepare
+                result=prepare(row,archive,Path(temp))
+            else:
+                result=build(row,archive,Path(temp))
+                fields.extend(['patches','layers'])
+            for field in fields:
                 if result[field]!=record[field]: raise ValueError(field)
         else:
             result=extract(row,archive,Path(temp))

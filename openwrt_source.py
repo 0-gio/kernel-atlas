@@ -8,8 +8,7 @@ from routers import inventory
 bases={
  '4.14.241':'b5bb04bb70154ba27a08bc1c067eb7c08fc3d513da58e6a33d6645b3a1889f7d',
  '3.10.108':'3849ea8119517f605f9d53c57dd6c539af8d584c2f1d9031f4f56283af3409a5'}
-targets={'4825d20bf021':'4.14.241','a1f54fa28a95':'3.10.108',
-         'da09582d3d97':'3.10.108','f0c07ac2f254':'3.10.108'}
+targets={'4825d20bf021':'4.14.241'}
 
 def digest(file):
     with file.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()

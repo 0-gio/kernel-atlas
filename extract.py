@@ -126,9 +126,11 @@ def extract(row,archive,output):
     except libarchive.exception.ArchiveError as error:
         # Verified by listing this exact tar. The last, incomplete entry is
         # host-sources/binutils-2.42/binutils-2.42.tar.xz after sources and conf.
-        if sha!='a585c0466b1c657e3a47d413b0502109e39e7d2152aa93d052b70c8a54e94784' or 'Truncated input' not in str(error):
+        if sha=='3d8b0712680cfb3ba35846e4f2e7b8d77f2b747bb412b0e1c72be8a07b7b9fb1' and 'Damaged tar archive' in str(error):
+            result['issue']='Incomplete X73-DSL publication. All bytes after offset 24408064 are zero. Only complete entries before the damaged tar header were recovered.'
+        elif sha!='a585c0466b1c657e3a47d413b0502109e39e7d2152aa93d052b70c8a54e94784' or 'Truncated input' not in str(error):
             raise
-        result['issue']='Truncated archive in host binutils. Selected components precede the damage.'
+        else: result['issue']='Truncated archive in host binutils. Selected components precede the damage.'
     output.mkdir(exist_ok=True,parents=True)
     for path,data in sorted(configs.items()):
         h=hashlib.sha256(data).hexdigest()

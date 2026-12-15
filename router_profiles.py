@@ -29,6 +29,7 @@ def profiles(record):
             if 'profile' in c:continue
             chip=record['chips'][0]
             if record['vendor']=='Google':options=['arm/ipq4019_gale_defconfig']
+            elif '/ap136/' in c['path']:options=['mips/ap136_defconfig']
             elif chip.startswith('IPQ'):
                 options=['arm/qcom_defconfig','arm/multi_v7_defconfig']
                 if chip.startswith(('IPQ50','IPQ80')):options.insert(0,'arm64/defconfig')
@@ -38,10 +39,16 @@ def profiles(record):
             else:options=['mips/ap135_hnat_1043_defconfig','mips/ap135_hnat_defconfig','mips/ap136_defconfig','mips/ath79_defconfig','mips/malta_defconfig']
             c['profile']=next(x for x in options if 'arch/'+x.replace('/','/configs/') in names)
         else:
-            if 'include/configs/ipq40xx_cdp.h' in names:c['profile']='ipq40xx_cdp_config'
+            if 'configs/ipq5018_defconfig' in names and 'IPQ5018' in record['chips']:c['profile']='ipq5018_defconfig'
+            elif 'configs/ipq807x_defconfig' in names and 'IPQ8074A' in record['chips']:c['profile']='ipq807x_defconfig'
+            elif 'configs/qemu_mips_defconfig' in names:c['profile']='qemu_mips_defconfig'
+            elif '/ap136/' in c['path'] and 'ap136_config:' in read('show',tree+':Makefile'):c['profile']='ap136_config'
+            elif 'include/configs/ipq40xx_cdp.h' in names:c['profile']='ipq40xx_cdp_config'
             elif 'ap135_hnat_config:' in read('show',tree+':Makefile'):c['profile']='ap135_hnat_config'
             elif 'include/configs/qemu-mips.h' in names:c['profile']='qemu_mips_config'
             elif '.config' in names:c['profile']='shipped'
+            elif 'include/config.mk' in read('ls-tree','--name-only',tree,'include/config.mk') and 'MT7621_MP' in read('show',tree+':Makefile') and record['vendor']=='TP-Link':
+                c['profile']='mt7621_mp'
             else:
                 files=read('ls-tree','--name-only',tree).splitlines()
                 c['profile']=next(f for f in ('config_n800hp','config_acrh26','config_ac85p','config_ac85u','config_ac65u')

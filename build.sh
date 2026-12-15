@@ -20,6 +20,18 @@ checkout() {
 checkout src "$(get commit)" "$(get tree)"
 if [[ $(get package) != null ]]; then
     checkout package "$(get package_commit)" "$(get package)"
+    if [[ $(get overlay) == 3.10.108 ]]; then
+        for layer in generic ramips; do
+            cp -a "package/$layer/files-3.10.108/." src/
+        done
+        for patchfile in package/{generic,ramips}/patches-3.10.108/*.patch; do
+            echo "Applying $patchfile"
+            if ! patch -d src -p1 --batch --forward < "$patchfile"; then
+                echo "error: $patchfile needs a different MediaTek base"
+                exit 1
+            fi
+        done
+    else
     while read -r patchfile flags || [[ -n "$patchfile" ]]; do
         [[ -z "$patchfile" || "$patchfile" == \#* ]] && continue
         [[ "$patchfile" != */* && -z "$flags" ]] || exit 1
@@ -30,8 +42,18 @@ if [[ $(get package) != null ]]; then
             git -C src apply --whitespace=nowarn "../package/$patchfile"
         fi
     done < package/series
+    fi
 fi
 cd src
+if [[ $(jq -r .vendor "$record") != null ]]; then
+    # Vendor tarballs can include a completed build. Require a fresh link.
+    case "$project" in
+        linux) rm -f vmlinux .tmp_vmlinux* System.map ;;
+        u-boot) rm -f u-boot ;;
+        busybox) rm -f busybox busybox_unstripped ;;
+        iproute2) rm -f ip/ip tc/tc ;;
+    esac
+fi
 config() {
     local hash
     hash=$(jq -r --arg pattern "$1" '[.configs | to_entries[] | select(.key|test($pattern;"i")) | .value] | unique | if length==1 then .[0] else empty end' "$record")
@@ -62,8 +84,8 @@ u-boot)
     board=$(get profile)
     case "$board" in
         null|qemu_mips_config) board=qemu_mips_config; target=mips-linux ;;
-        ipq40xx_cdp_config) target=arm-linux-gnueabi ;;
-        config_*|shipped) target=mips-linux ;;
+        ipq40xx_cdp_config|ipq5018_defconfig|ipq807x_defconfig) target=arm-linux-gnueabi ;;
+        config_*|shipped|mt7621_mp|qemu_mips_defconfig) target=mips-linux ;;
         ap135_hnat_config|ap136_config|ap135_config) target=mips-linux ;;
         *) echo "Unsupported U-Boot profile $board"; exit 1 ;;
     esac
@@ -77,6 +99,8 @@ u-boot)
     if [[ $board == config_* ]]; then
         [[ $board =~ ^config_[a-z0-9_]+$ ]]
         cp "$board" .config
+    elif [[ $board == mt7621_mp ]]; then
+        export MT7621_MP=y
     elif [[ $board != shipped ]]; then
         make CROSS_COMPILE="$target-" "$board"
     fi

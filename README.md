@@ -115,3 +115,10 @@ in order and merges the MT7621 configuration fragments. verify.py repeats
 the procedure. The generated kernel tree includes applied SDK changes.
 The merged configuration is a compilation profile, independent of package
 selection in a complete OpenWrt firmware build.
+
+When the record has `overlay: true`, use `sdk_overlay.py` instead. These
+TP-Link disclosures ship files and patches that refer to MediaTek changes
+missing from the kernel.org tarball. The Linux snapshot is the candidate
+base. Its package commit holds the separate SDK inputs. CI stops at the
+first failed patch so a pristine upstream build cannot count as a router
+kernel. The two RouterOS checks share one snapshot across ARM and MIPS.

@@ -31,6 +31,8 @@ def snapshot(row, c, branch, tree, revision, path):
          "Synthetic snapshot. Parent records import order only.\n\n"
          f"Source-URL: {row['url']}\nSource-SHA256: {row['sha256']}\nSource-Path: {path}\n"
          f"Atlas-Revision: {revision}\nAtlas-Recipe: {recipe}\n")
+    if c.get('overlay'):
+        msg+=f"Base-URL: {row['base_url']}\nBase-SHA256: {row['base_sha256']}\n"
     if 'source_tree' in c:
         msg+=f"Original-Tree: {c['source_tree']}\nExcluded-Indexes: {', '.join(c['omitted_indexes'])}\n"
     args=['-p',old] if old else []
@@ -63,7 +65,7 @@ def publish(file,revision):
             commits[identity]=snapshot(r,c,'imports',publication_tree(c),revision,c['path'])
         c['commit']=commits[identity]
         if 'package' in c:
-            path=c['path'].rsplit('!',1)[0].rsplit('/',1)[0]
+            path=c.get('package_path') or c['path'].rsplit('!',1)[0].rsplit('/',1)[0]
             c['package_commit']=snapshot(r,c,'packages',c['package'],revision,path)
     target.write_text(json.dumps(r,indent=2)+'\n')
     print(k,r['model'],r['version'],flush=True)
