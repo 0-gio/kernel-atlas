@@ -54,12 +54,13 @@ for header in ('include/asm-mips/div64.h', 'arch/mips/include/asm/div64.h'):
         continue
     text = path.read_bytes().decode('latin1')
     start = text.find('__asm__("divu')
-    end = text.find('GCC_REG_ACCUM);', start) + len('GCC_REG_ACCUM);')
+    end = text.find(');', start) + 2
     block = text[start:end]
     if (start >= 0 and len(block) < 260 and '"=h" (__upper), "=l" (__high)' in block
-            and '"Jr" (__high), "Jr" (__base)' in block and block.endswith('GCC_REG_ACCUM);')):
+            and re.search(r'"Jr" \(__high\), "Jr" \((?:__)?base\)', block)):
         print('Computing high-word quotient and remainder in C')
-        text = text[:start] + '{ __upper = __high % __base; __high /= __base; }' + text[end:]
+        base = '__base' if '(__base)' in block else '(base)'
+        text = text[:start] + f'{{ unsigned long __divisor32 = {base}; __upper = __high % __divisor32; __high /= __divisor32; }}' + text[end:]
         path.write_bytes(text.encode('latin1'))
 
 # A vendor __ndelay references the other function's argument. Widen

@@ -220,11 +220,11 @@ HEADER
     fi
     ar9=arch/mips/include/asm/mach-infineon/ar9/ar9_avm_fritz_box.h
     if [[ -f $ar9 ]] && grep -qx CONFIG_USB_HOST_IFX_B=y .config; then
-        sed -i '/^#if defined(CONFIG_USB_HOST_IFX) || defined(CONFIG_USB_HOST_IFX_MODULE)$/s/$/ || defined(CONFIG_USB_HOST_IFX_B)/' "$ar9"
+        sed -i '/^#if defined(CONFIG_USB_HOST_IFX) || defined(CONFIG_USB_HOST_IFX_MODULE)$/s/$/ || defined(CONFIG_AR9_AVM_FRITZ_BOX)/' "$ar9"
     fi
     if [[ -d brcm_sdk/bcmdrivers && -f brcm_sdk/shared/opensource/boardparms/bcm963xx/pinmux_table_63178.c ]] && grep -qx CONFIG_BCM_CHIP_NUMBER=63178 .config; then
         # The SDK uses BRCM_CHIP to select its pinmux table and BCM_KF to link board drivers.
-        export BRCM_CHIP=63178 BCM_KF=y
+        export BRCM_CHIP=63178 BCM_KF=y KERNEL_DIR="$PWD"
     fi
     # Some 2.6.13 releases omit lzma_decode.a. Build the later AVM decoder
     # only against the exact header shipped with that implementation.
@@ -238,16 +238,31 @@ HEADER
         test "$(git hash-object "$decoder")" = 842963227583a6053500dcdaaf989d1fe8fd4582
         sed -i 's/lzma_decode[.]a/LzmaDecode.o/' fs/squashfs/Makefile
     fi
+    if [[ $arch == mips && $(get version) == 2.6.13 ]]; then
+        # The compiler emits 64-bit shifts on 32-bit MIPS. Reuse this tree's
+        # portable C implementations, selecting the MIPS word order.
+        cp arch/arm/lib/{ashldi3,ashrdi3,lshrdi3}.c arch/mips/lib/
+        sed 's/__ARMEB__/__MIPSEB__/' arch/arm/lib/gcclib.h > arch/mips/lib/gcclib.h
+        echo 'lib-y += ashldi3.o ashrdi3.o lshrdi3.o' >> arch/mips/lib/Makefile
+    fi
+    cpmac=drivers/net/avm_cpmac
+    if [[ $(get version) == 2.6.* && -f $cpmac/init_cpmac ]] && grep -q '^for i in .*Makefile' "$cpmac/init_cpmac"; then
+        # This wrapper sets the PHY revision lists and installs driver headers.
+        (cd "$cpmac" && bash init_cpmac 26 avm_cpmac)
+        sed -i '/^extra-y.*cpmacconfig/d' "$cpmac/Makefile"
+    fi
     # Early AVM wrapper directories store Linux-facing headers alongside drivers.
     for h in drivers/char/avm_{new,power}/linux_avm_*.h drivers/net/avm_cpmac/linux_*.h drivers/char/ubik2/linux_*.h drivers/char/avm_new/linux_{ar7wdt,simple_proc,irq_on}.h drivers/isdn/capi_oslib/linux_*.h drivers/char/avm_net_trace/avm_net_trace*.h; do
         dest=include/linux/$(basename "$h" | sed 's/^linux_//')
         if [[ -f "$h" && ! -e "$dest" ]]; then cp --remove-destination "$h" "$dest"; fi
     done
-    if [[ $(get version) == 2.6.* ]]; then
-        # The AVM wrapper usually links Makefile to Makefile.26 by absolute path.
-        for rules in drivers/*/*/Makefile.26; do
-            if [[ -f "$rules" && ! -e ${rules%.26} ]]; then
-                cp --remove-destination "$rules" "${rules%.26}"
+    if [[ $(get version) == 2.[46].* ]]; then
+        # The AVM wrapper selects Makefile.24 or Makefile.26 by kernel series.
+        suffix=26
+        if [[ $(get version) == 2.4.* ]]; then suffix=24; fi
+        for rules in drivers/{*,*/*}/Makefile."$suffix"; do
+            if [[ -f "$rules" && ! -e ${rules%.*} ]]; then
+                cp --remove-destination "$rules" "${rules%.*}"
             fi
         done
     fi
