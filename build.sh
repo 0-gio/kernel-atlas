@@ -235,7 +235,13 @@ linux)
                 /^\s*unsigned long flags;$/d
                 /^\s*int cpu;$/a\    unsigned long flags;
             }' net/core/skbuff_recycle.c ;;
-        7fabf32*) echo CONFIG_SERIAL_8250=y >> .config ;;
+        7fabf32*) echo CONFIG_DNI_CONSOLE_REDIRECT_DEBUG=y >> .config ;;
+        7f260c8*) echo CONFIG_NF_CONNTRACK_EVENTS=y >> .config ;;
+        55b74d1*) echo CONFIG_TP_IGMP_SNOOPING=y >> .config ;;
+        4f948de*)
+            # This SDK moved the MIPS headers into the common include tree.
+            mkdir -p arch/mips/include
+            ln -s ../../../include/asm arch/mips/include/asm ;;
         80c3d6d*) echo '# CONFIG_RALINK_GPIO is not set' >> .config ;;
         0499c80*)
             echo CONFIG_MTD_COMPLEX_MAPPINGS=y >> .config
@@ -555,6 +561,12 @@ HEADER
             sed -i '/^ALL_SUB_DIRS.*:=/s/$(subdir-m) $(subdir-n) $(subdir-)//' Rules.make
             kmake dep "${modules[@]}" ;;
         3.4.11) kmake oldnoconfig ;;
+        2.6.31) if [[ $id == c2dd2d61096e ]]; then
+                    # Use the non-interactive Kconfig target for this board.
+                    kmake ap99_defconfig
+                else
+                    kmake oldconfig < <(yes '')
+                fi ;;
         2.6.*|3.[0-6].*) kmake oldconfig < <(yes '');;
         *) kmake olddefconfig ;;
     esac
@@ -646,7 +658,7 @@ busybox)
         echo 'LDLIBS += tirpc' >> Makefile.flags
     fi
     if grep -qs 'cms_util.h' networking/ftpgetput.c; then
-        sed -i -E 's/^(CONFIG_FTP(GET|PUT))=y/# \1 is not set/' .config
+        sed -i -E 's/^(CONFIG_(FTPGET|FTPPUT|PING|PING6|TFTP|TFTPD|TRACEROUTE|TRACEROUTE6|KLOGD|SYSLOGD))=y/# \1 is not set/' .config
         make oldconfig < <(yes '')
     fi
     if [[ -f scripts/mkdep.c && -f Rules.mak ]]; then rm -f scripts/mkdep; fi
@@ -712,7 +724,7 @@ iproute2)
     fi
     # Host headers no longer export the kernel-private net_device_stats.
     if [[ -f misc/ifstat.c ]] && grep -q 'struct net_device_stats' misc/ifstat.c; then
-        sed -i -E '/^SUBDIRS=.* ip tc /s/ misc / /' Makefile
+        sed -i -E '/^SUBDIRS=.* ip tc /s/ misc( |$)/ /' Makefile
     fi
     if [[ "$id" == 6c8b9ae8f9e6 || "$id" == 703a0bc90960 || "$id" == 284448fa5a92 ]]; then
         # Use the installed UAPI headers before these pre-UAPI kernel copies.
