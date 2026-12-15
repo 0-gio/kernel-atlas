@@ -1,0 +1,36 @@
+{
+  "model": "fritzwlan-repeater-310",
+  "version": "05.24",
+  "bytes": "310718056",
+  "url": "https://osp.avm.de/fritzwlan/fritzwlan-repeater-310/fritz_wlan_repeater_310_source_files.05.24.tar.gz",
+  "sha256": "c3959344474987ff57a6d5bf9ce176e5fddd056dfa17b62dd92c5e668b7533f0",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL/GPL-gcc.tar.gz!dl/busybox-1.19.3.tar.bz2!busybox-1.19.3",
+      "tree": "6044a3e180389e63c55173f5018bf2ddaa195cd6",
+      "version": "1.19.3",
+      "commit": "41b12a16098a95794425591546a85bef4386f497"
+    },
+    {
+      "project": "linux",
+      "path": "GPL/GPL-release_kernel.tar.gz!linux-2.6.32",
+      "tree": "c4639a72a6a9e868849ae256d2932fc96d94e697",
+      "version": "2.6.32",
+      "commit": "5339da152573b67aebcca8ff3f8ccbadd3ce3636"
+    }
+  ],
+  "configs": {
+    "GPL/GPL-gcc.tar.gz!busybox.config.ar10": "3a314c9c828f67510c8db31ed66eda7cd29e4da75000484a3071bc45b9bdd461",
+    "GPL/GPL-gcc.tar.gz!busybox.config.ar9": "3a314c9c828f67510c8db31ed66eda7cd29e4da75000484a3071bc45b9bdd461",
+    "GPL/GPL-gcc.tar.gz!busybox.config.arm1176": "97bcd186b93b705e2886c981ae267d1e0040769eea25bcf406689217c0ba366f",
+    "GPL/GPL-gcc.tar.gz!busybox.config.iks": "30a5a0dabc870a83833f36250d48fe91493454c6b1abe09e79cdc65b22cd36bc",
+    "GPL/GPL-gcc.tar.gz!busybox.config.iks34": "30a5a0dabc870a83833f36250d48fe91493454c6b1abe09e79cdc65b22cd36bc",
+    "GPL/GPL-gcc.tar.gz!busybox.config.ur8": "3a314c9c828f67510c8db31ed66eda7cd29e4da75000484a3071bc45b9bdd461",
+    "GPL/GPL-gcc.tar.gz!busybox.config.virian": "3a314c9c828f67510c8db31ed66eda7cd29e4da75000484a3071bc45b9bdd461",
+    "GPL/GPL-gcc.tar.gz!busybox.config.vr9": "30a5a0dabc870a83833f36250d48fe91493454c6b1abe09e79cdc65b22cd36bc",
+    "GPL/GPL-gcc.tar.gz!busybox.config.wasp": "3a314c9c828f67510c8db31ed66eda7cd29e4da75000484a3071bc45b9bdd461",
+    "GPL/GPL-gcc.tar.gz!busybox.config.x86": "73b469e9f96e29fed29719316d8e8d310f9514ca55335855d786afe64f703583"
+  },
+  "atlas_revision": "5cab4fe6d9e142ce7f37571b71b6e81fb239dc72"
+}
