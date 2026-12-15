@@ -1,0 +1,53 @@
+{
+  "model": "fritzbox-7620",
+  "version": "08.26",
+  "bytes": "675103086",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-7620/source-files-FRITZ.Box_7620-miami-08.26.tar.gz",
+  "sha256": "4d2f16c3f116ce89ba0b80144fe7c5c5adb560b768f63b5135056b102dbe2a34",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "sources/busybox-1.36.1/busybox-1.36.1.tar.bz2!busybox-1.36.1",
+      "tree": "23cec2160ba50ef104ec6212dfd5a62f8147d7cb",
+      "version": "1.36.1",
+      "package": "20af481cd121ea7ccb9bb90942e18a7314b58398",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-libbb-sockaddr2str-ensure-only-printable-characters-.patch",
+        "0004-nslookup-sanitize-all-printed-strings-with-printable.patch",
+        "0005-seedrng-fix-for-glibc-2.24-not-providing-getrandom.patch",
+        "0006-avm-telnetd.patch",
+        "0006-seedrng-fix-for-glibc-2.24-not-providing-random-head.patch",
+        "0007-seedrng-fix-getrandom-detection-for-non-glibc-libc.patch",
+        "0007-sysctl-ignore-EIO-of-stable_secret-below-proc-sys-ne.patch",
+        "0008-shell-fix-SIGWINCH-and-SIGCHLD-in-hush-interrupting-.patch"
+      ],
+      "commit": "e7d9b6b8ff6ef11e4d1ef062a8ff45bae9bdbeff",
+      "package_commit": "9c806cae7be7763ed140cea66e8307dce9184787"
+    },
+    {
+      "project": "iproute2",
+      "path": "sources/iproute2",
+      "tree": "6ac51741400c2ef91c2df377779d72fb63cf8d1b",
+      "commit": "1364699b818fb9a42bc1293d27c3c3b23f88f49d",
+      "nss_header": {
+        "commit": "70ea6095dc95698a3ef4a49dda61f5e9ba9cbac0",
+        "path": "include/uapi/linux/pkt_sched.h",
+        "blob": "aeafc4626e0feee4376cc3818b06d093d3add362"
+      }
+    },
+    {
+      "project": "linux",
+      "path": "sources/kernel/linux",
+      "tree": "71640af2f6d3b41001018b6efa222f4281796ae0",
+      "version": "5.4.213",
+      "commit": "70ea6095dc95698a3ef4a49dda61f5e9ba9cbac0"
+    }
+  ],
+  "configs": {
+    "conf/buildroot/busybox.config.miami": "41acbbe952f6de91494e01c59c9c7c5ba81d5a175ac8d96b1a31e0fedd88b56b",
+    "conf/kernel/linux.config": "2d008e03be2d329fd1ba7ba47fb541ce6b65c6f8f24e4105b4e01e48c5beb4a2"
+  },
+  "atlas_revision": "6c5548fe737c005fb68db2a6c25ece3c9b88e890"
+}

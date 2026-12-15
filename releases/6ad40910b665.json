@@ -1,0 +1,48 @@
+{
+  "model": "fritzbox-5690-xgs",
+  "version": "08.25",
+  "bytes": "732546142",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-5690-xgs/source-files-FRITZ.Box_5690_XGS-airoha01-08.25.tar.gz",
+  "sha256": "05b0a1fcddda141ddc57c592c0b442235811f7bb1146d0b5465c2e31cff38869",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "sources/busybox-1.36.1/busybox-1.36.1.tar.bz2!busybox-1.36.1",
+      "tree": "23cec2160ba50ef104ec6212dfd5a62f8147d7cb",
+      "version": "1.36.1",
+      "package": "20af481cd121ea7ccb9bb90942e18a7314b58398",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-libbb-sockaddr2str-ensure-only-printable-characters-.patch",
+        "0004-nslookup-sanitize-all-printed-strings-with-printable.patch",
+        "0005-seedrng-fix-for-glibc-2.24-not-providing-getrandom.patch",
+        "0006-avm-telnetd.patch",
+        "0006-seedrng-fix-for-glibc-2.24-not-providing-random-head.patch",
+        "0007-seedrng-fix-getrandom-detection-for-non-glibc-libc.patch",
+        "0007-sysctl-ignore-EIO-of-stable_secret-below-proc-sys-ne.patch",
+        "0008-shell-fix-SIGWINCH-and-SIGCHLD-in-hush-interrupting-.patch"
+      ],
+      "commit": "a2601b874bf90008afe385c08057506ae26d17c4",
+      "package_commit": "a7958daef1a0c4929768613f84efc5752b2be677"
+    },
+    {
+      "project": "iproute2",
+      "path": "sources/iproute2",
+      "tree": "6ac51741400c2ef91c2df377779d72fb63cf8d1b",
+      "commit": "6385e06d19aa5c584ddd8ee19b6ebb3fd4c748df"
+    },
+    {
+      "project": "linux",
+      "path": "sources/kernel/linux",
+      "tree": "78475cfd5ebb6ae7f46effde78a2ee3eb9c4b5b8",
+      "version": "5.4.293",
+      "commit": "3028d156c2d8463bef5334270355a73fd5fd6d82"
+    }
+  ],
+  "configs": {
+    "conf/buildroot/busybox.config.airoha01": "7519d5a2bb01759444af8f83c923236cf1d72f097914f3203782ff03291d46a0",
+    "conf/kernel/linux.config": "bcd3092ae8ae802f52d45fcd16dd63645d3f9f3c3ca96b055ad903d7e5f47f2d"
+  },
+  "atlas_revision": "6c5548fe737c005fb68db2a6c25ece3c9b88e890"
+}
