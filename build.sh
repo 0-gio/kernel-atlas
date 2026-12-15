@@ -676,6 +676,9 @@ busybox)
         sed -i -E 's/^(CONFIG_(FTPGET|FTPPUT|PING|PING6|TFTP|TFTPD|TRACEROUTE|TRACEROUTE6|KLOGD|SYSLOGD))=y/# \1 is not set/' .config
         make oldconfig < <(yes '')
     fi
+    if grep -qs 'bcm_local_kernel_include/linux/netdevice.h' networking/interface.c; then
+        sed -i 's|bcm_local_kernel_include/linux/netdevice.h|linux/netdevice.h|' networking/interface.c
+    fi
     if grep -qs 'ssl->state != SSL_ST_OK' networking/wget.c; then
         sed -i 's/ssl->state != SSL_ST_OK/!SSL_is_init_finished(ssl)/' networking/wget.c
     fi
