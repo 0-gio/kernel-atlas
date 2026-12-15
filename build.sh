@@ -59,7 +59,7 @@ linux)
     case "$(get version)" in
         2.*|3.*)
             gcc=4.9.4
-            curl -fsSL --retry 3 https://archive.debian.org/debian/pool/main/m/mpfr4/libmpfr4_3.1.5-1_amd64.deb -o ../mpfr.deb
+            curl -fsSL --retry 4 --retry-all-errors --connect-timeout 20 https://archive.debian.org/debian/pool/main/m/mpfr4/libmpfr4_3.1.5-1_amd64.deb -o ../mpfr.deb
             echo "95730a4709b898ffaf677f9b3ab6f6ebef5a96866589a8cf5f775448b3413a98  ../mpfr.deb" | sha256sum -c -
             dpkg-deb -x ../mpfr.deb ../tools
             export LD_LIBRARY_PATH="$work/tools/usr/lib/x86_64-linux-gnu"
@@ -67,7 +67,7 @@ linux)
     esac
     cd ..
     tool=x86_64-gcc-$gcc-nolibc-$target.tar.xz
-    curl -fsSL --retry 3 "https://mirrors.edge.kernel.org/pub/tools/crosstool/files/bin/x86_64/$gcc/$tool" -o "$tool"
+    curl -fsSL --retry 4 --retry-all-errors --connect-timeout 20 "https://mirrors.edge.kernel.org/pub/tools/crosstool/files/bin/x86_64/$gcc/$tool" -o "$tool"
     grep -F "  $tool" "$root/gcc.sha256" | sha256sum -c -
     tar xf "$tool"
     export PATH="$work/gcc-$gcc-nolibc/$target/bin:$PATH"
@@ -89,12 +89,25 @@ HEADER
         export KAFLAGS="-include $work/legacy-fpu.h" KCFLAGS="-include $work/legacy-fpu.h"
     fi
     if [[ -f kernel/timeconst.pl ]]; then sed -i 's/!defined(@val)/!@val/' kernel/timeconst.pl; fi
+    if grep -qx CONFIG_CPU_MIPS_74K=y .config; then
+        export KCFLAGS="${KCFLAGS:-} -march=74kc" KAFLAGS="${KAFLAGS:-} -march=74kc"
+    fi
+    # These are separately installed userspace programs requiring a libc.
+    if [[ -f drivers/block/compcache/Makefile ]]; then
+        sed -i '/^extra-y.*rzscontrol/d' drivers/block/compcache/Makefile
+    fi
+    if [[ -f drivers/net/avm_cpmac/lib/Makefile ]]; then
+        sed -i '/^subdir-.*notify_avmnet/d' drivers/net/avm_cpmac/lib/Makefile
+    fi
     kmake() { make -s ARCH="$arch" CC="$target-gcc" CROSS_COMPILE="$target-" HOSTCFLAGS="-O2 -fcommon" "$@"; }
     case "$(get version)" in
         2.4.*)
             kmake oldconfig < <(yes '')
             # Limit dependency generation to built-ins. AVM omits several modules.
             mapfile -t modules < <(sed -n 's/^\(CONFIG_[A-Za-z0-9_]*\)=m$/\1=/p' .config)
+            if grep -qx CONFIG_ISDN_CAPI_FCCLASSIC=m .config; then
+                sed -i '/^mod-subdirs/s/ fcclassic//g' drivers/isdn/Makefile
+            fi
             kmake dep "${modules[@]}" ;;
         2.6.*) kmake oldconfig < <(yes '');;
         *) kmake olddefconfig ;;
@@ -104,6 +117,10 @@ HEADER
     ;;
 busybox)
     export CROSS= CROSS_COMPILE=
+    if [[ -f libbb/procps.c ]]; then
+        # The host runner uses 4 KiB pages.
+        sed -i 's|^#include <asm/page.h>|#define PAGE_SHIFT 12|' libbb/procps.c
+    fi
     for f in coreutils/date.c util-linux/rdate.c; do
         if [[ -f "$f" ]] && grep -qw stime "$f"; then
             sed -i '1i#include <time.h>' "$f"
@@ -111,7 +128,7 @@ busybox)
         fi
     done
     if [[ -f networking/inetd.c ]]; then sed -i '1i#include <sys/resource.h>' networking/inetd.c; fi
-    if [[ -f networking/libiproute/iptunnel.c ]] && grep -q linux/if_tunnel.h networking/libiproute/iptunnel.c; then
+    if [[ -f networking/libiproute/iptunnel.c ]] && grep -q '^#include <linux/if_tunnel.h>' networking/libiproute/iptunnel.c; then
         sed -i '/#include <netinet\/ip.h>/d' networking/libiproute/iptunnel.c
     fi
     if [[ -f loginutils/passwd.c ]] && grep -q RLIMIT_FSIZE loginutils/passwd.c; then
@@ -148,12 +165,12 @@ iproute2)
     if [[ $(get cake_header) != null ]]; then
         header=../compat/avm/avm_pa/pkt_sched_cake.h
         mkdir -p "$(dirname "$header")"
-        curl -fsSL --retry 3 "https://raw.githubusercontent.com/0-gio/linux/$(get cake_header.commit)/$(get cake_header.path)" -o "$header"
+        curl -fsSL --retry 4 --retry-all-errors --connect-timeout 20 "https://raw.githubusercontent.com/0-gio/linux/$(get cake_header.commit)/$(get cake_header.path)" -o "$header"
         test "$(git hash-object "$header")" = "$(get cake_header.blob)"
     fi
     if [[ $(get nss_header) != null ]]; then
         header=../compat/nss.h
-        curl -fsSL --retry 3 "https://raw.githubusercontent.com/0-gio/linux/$(get nss_header.commit)/$(get nss_header.path)" -o "$header"
+        curl -fsSL --retry 4 --retry-all-errors --connect-timeout 20 "https://raw.githubusercontent.com/0-gio/linux/$(get nss_header.commit)/$(get nss_header.path)" -o "$header"
         test "$(git hash-object "$header")" = "$(get nss_header.blob)"
         sed -i '1i#include "nss.h"' tc/q_nss.c
     fi

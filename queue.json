@@ -1,10 +1,12 @@
 {
   "parallel": 8,
   "tasks": [
-    "3b934ff2c5ce-0-busybox",
+    "3b934ff2c5ce-1-linux",
     "12bbed1ca06e-0-busybox",
+    "3b934ff2c5ce-0-busybox",
     "12bbed1ca06e-1-linux",
-    "fb8af9bfc6e1-0-busybox",
-    "3b934ff2c5ce-1-linux"
+    "098c16956156-2-linux",
+    "7cf7ea8c9d2e-2-linux",
+    "fb8af9bfc6e1-2-linux"
   ]
 }
