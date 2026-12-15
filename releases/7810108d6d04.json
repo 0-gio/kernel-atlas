@@ -1,0 +1,49 @@
+{
+  "model": "fritzbox-6670-cable",
+  "version": "08.21",
+  "bytes": "719442610",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-6670-cable/source-files-FRITZ.Box_6670_Cable-armp7-08.21.tar.gz",
+  "sha256": "82a33272cb3ebeb198ff1a1fc520d531bc4a78941d1ce6d36bf9e46da11ad5c1",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "sources/busybox-1.36.1/busybox-1.36.1.tar.bz2!busybox-1.36.1",
+      "tree": "23cec2160ba50ef104ec6212dfd5a62f8147d7cb",
+      "version": "1.36.1",
+      "package": "2ecb17c679a88ecb48b444885e5c28fb651d9f13",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-libbb-sockaddr2str-ensure-only-printable-characters-.patch",
+        "0004-nslookup-sanitize-all-printed-strings-with-printable.patch",
+        "0005-seedrng-fix-for-glibc-2.24-not-providing-getrandom.patch",
+        "0006-avm-telnetd.patch",
+        "0006-seedrng-fix-for-glibc-2.24-not-providing-random-head.patch",
+        "0007-seedrng-fix-getrandom-detection-for-non-glibc-libc.patch",
+        "0007-sysctl-ignore-EIO-of-stable_secret-below-proc-sys-ne.patch",
+        "0008-shell-fix-SIGWINCH-and-SIGCHLD-in-hush-interrupting-.patch",
+        "0008-TFTP-support-for-Docsis-specification.patch"
+      ],
+      "commit": "5fbc4e583f4acc4e959b411a82db595fca73c046",
+      "package_commit": "991c89c49a87e994e3552a13d97e00d6ee03f01b"
+    },
+    {
+      "project": "iproute2",
+      "path": "sources/iproute2",
+      "tree": "b85845bd8a15fa3cd97b40752dc0f604bc3acad6",
+      "commit": "912bc07003b4f2efcfb08f0bed0e3a9d290b3ea1"
+    },
+    {
+      "project": "linux",
+      "path": "sources/kernel/linux",
+      "tree": "6b918094ab7d471d4ed87fe2e9d7570ed99a7fc3",
+      "version": "5.15.179",
+      "commit": "a1234cd8f65c361740ffdd523bc4f756dddc458f"
+    }
+  ],
+  "configs": {
+    "conf/buildroot/busybox.config.armp7": "95b387ffe136cd5d859b0a3d2186cc3cec5073efac84eb99a9f43e4d5a75067e",
+    "conf/kernel/linux.config": "adbc76688271a274d6951d78ba362b6316451f210c1b5e764c8e22eb85fca0e8"
+  },
+  "atlas_revision": "797942cc51abf842aed04c05c8103a8b707af82d"
+}
