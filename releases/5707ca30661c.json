@@ -1,0 +1,49 @@
+{
+  "model": "fritzbox-6660-cable",
+  "version": "07.56",
+  "bytes": "574909660",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-6660-cable/source-files-FRITZ.Box_6660_Cable-armp7-07.56.tar.gz",
+  "sha256": "e5ac609ca7ba8b639698a40051591ccb403b4a507806935744622bcf89f58e72",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "sources/busybox-1.29.3/busybox-1.29.3.tar.bz2!busybox-1.29.3",
+      "tree": "d5e6553813860efc2a32b3faceb608c14e15d183",
+      "version": "1.29.3",
+      "package": "1fdca24acfbf71367ebb59f3942c2965a857a2c8",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-install.sh-don-t-clobber-dangling-symlinks.patch",
+        "0004-udhcpc-check-that-4-byte-options-are-indeed-4-byte-closes-11506.patch",
+        "0005-udhcpc-when-decoding-DHCP_SUBNET-ensure-it-is-4-bytes-long.patch",
+        "0006-avm-telnetd.patch",
+        "0008-TFTP-support-for-Docsis-specification.patch"
+      ],
+      "commit": "3cbd7003213d27872ee5024fcfc999abc816df70",
+      "package_commit": "64b5a8f9de3c9a1584203b5a1bb47fb0899f97c1"
+    },
+    {
+      "project": "iproute2",
+      "path": "sources/iproute2",
+      "tree": "ca55893a7abb7554e6d142b896d6a41f9c1baba5",
+      "commit": "603dc34e3a87de0d5f172d11cef05ddd49ec1550",
+      "cake_header": {
+        "commit": "79006e75a9ef38e22bb36394350dcb22d0ff5eb9",
+        "path": "net/avm_pa/include/uapi/avm/avm_pa/pkt_sched_cake.h",
+        "blob": "823b8c997e0679ed4c639de3888611fd509022e4"
+      }
+    },
+    {
+      "project": "linux",
+      "path": "sources/kernel/linux",
+      "tree": "d6e9f8cd2fb2086e4630cddf0c7f562c08ff1309",
+      "version": "4.9.279",
+      "commit": "79006e75a9ef38e22bb36394350dcb22d0ff5eb9"
+    }
+  ],
+  "configs": {
+    "conf/buildroot/busybox.config.armp7": "5b929b50dc100dd3691e9a74ac12f568c1ef944a67b9b76680c65ca5f5c8c662"
+  },
+  "atlas_revision": "6b45dd91ef25b1e50d143f0142b016093d470740"
+}

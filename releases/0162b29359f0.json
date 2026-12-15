@@ -1,0 +1,48 @@
+{
+  "model": "fritzbox-6591-cable",
+  "version": "07.56",
+  "bytes": "674627189",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-6591-cable/source-files-FRITZ.Box_6591_Cable-atomp7-07.56.tar.gz",
+  "sha256": "d9a96c3d1e1af70e8cbbceda9a6537a0bab259c7bb80095e06524fecb27f4238",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "sources/busybox-1.29.3/busybox-1.29.3.tar.bz2!busybox-1.29.3",
+      "tree": "d5e6553813860efc2a32b3faceb608c14e15d183",
+      "version": "1.29.3",
+      "package": "f45511262dc15e6c08f7d1dcd6d5e7c2c0957ca4",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-install.sh-don-t-clobber-dangling-symlinks.patch",
+        "0004-udhcpc-check-that-4-byte-options-are-indeed-4-byte-closes-11506.patch",
+        "0005-udhcpc-when-decoding-DHCP_SUBNET-ensure-it-is-4-bytes-long.patch",
+        "0006-avm-telnetd.patch"
+      ],
+      "commit": "ee61877f5dea0c0026b0fbf8f8e6e74bee2b3075",
+      "package_commit": "516b0bab49b62f9544e1cf6f8d1996fb00591eba"
+    },
+    {
+      "project": "iproute2",
+      "path": "sources/iproute2",
+      "tree": "ca55893a7abb7554e6d142b896d6a41f9c1baba5",
+      "commit": "fc2fd7c47733708e13894fd98f0a23ef75b7b467",
+      "cake_header": {
+        "commit": "8317f201562b7491c4da6ea3dbce9769d71fa5fc",
+        "path": "net/avm_pa/include/uapi/avm/avm_pa/pkt_sched_cake.h",
+        "blob": "823b8c997e0679ed4c639de3888611fd509022e4"
+      }
+    },
+    {
+      "project": "linux",
+      "path": "sources/kernel/linux",
+      "tree": "6b37a83369660723477903966f381262d19a447d",
+      "version": "4.9.279",
+      "commit": "8317f201562b7491c4da6ea3dbce9769d71fa5fc"
+    }
+  ],
+  "configs": {
+    "conf/buildroot/busybox.config.atomp7": "f745786799825f37bf7c6a70476fc263b5e46889b86c792d74f36e70f68fcc07"
+  },
+  "atlas_revision": "6b45dd91ef25b1e50d143f0142b016093d470740"
+}

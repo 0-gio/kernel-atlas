@@ -1,0 +1,43 @@
+{
+  "model": "fritzbox-7490",
+  "version": "07.56",
+  "bytes": "525166622",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-7490/source-files-FRITZ.Box_7490-vr9-07.56.tar.gz",
+  "sha256": "fd7829ca6e1e693eb7e58e10c7f5334fcad973813ebfcc0853ca9ef0ee88f697",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "sources/busybox-1.29.3/busybox-1.29.3.tar.bz2!busybox-1.29.3",
+      "tree": "d5e6553813860efc2a32b3faceb608c14e15d183",
+      "version": "1.29.3",
+      "package": "f45511262dc15e6c08f7d1dcd6d5e7c2c0957ca4",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-install.sh-don-t-clobber-dangling-symlinks.patch",
+        "0004-udhcpc-check-that-4-byte-options-are-indeed-4-byte-closes-11506.patch",
+        "0005-udhcpc-when-decoding-DHCP_SUBNET-ensure-it-is-4-bytes-long.patch",
+        "0006-avm-telnetd.patch"
+      ],
+      "commit": "60f354e571374b3106117968b5ae12485a432387",
+      "package_commit": "f95ea0539e107145313f1b5b416875f3101168db"
+    },
+    {
+      "project": "iproute2",
+      "path": "sources/iproute2",
+      "tree": "69293d108fd7b460daddb0d9e6df6455b045fd61",
+      "commit": "cd6a236ccbfcf1c7e39d492b6a56628b10ccac58"
+    },
+    {
+      "project": "linux",
+      "path": "sources/kernel/linux",
+      "tree": "a41ee43389c35d24fe2f0a9e592796d5846e9baa",
+      "version": "3.10.107",
+      "commit": "9ae720035c62c8b9106a7a9ab6d9c721b4c084b6"
+    }
+  ],
+  "configs": {
+    "conf/buildroot/busybox.config.vr9": "11b24186c8b3f8c571e5bf40183b7f1f79621e6634a557a829663f43e60331bf"
+  },
+  "atlas_revision": "6b45dd91ef25b1e50d143f0142b016093d470740"
+}
