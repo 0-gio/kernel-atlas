@@ -359,7 +359,7 @@ HEADER
             sed -i 's/(u32)tot_len += len;/tot_len += len;/' fs/read_write.c
             sed -i '/^#include <net\/sock.h>/a#include <net/snmp.h>' include/net/{icmp,ipv6}.h
             sed -i -E 's/\*\(\((__u[0-9]+)\*\)buf\)\+\+, adr\+z\);/*(const \1*)buf, adr+z); buf += sizeof(\1);/' drivers/mtd/chips/cfi_cmdset_0001.c
-            perl -0777 -i -pe 's/(printk\(\w+\s+)__FUNCTION__(\s*(?:"[^"]*"\s*)+)(?=[,)])/$1"%s"$2, __func__/g' net/8021q/vlan{,proc,_dev}.c
+            perl -0777 -i -pe 's/(printk *\(\w+\s+)__FUNCTION__(\s*(?:"[^"]*"\s*)+)(?=[,)])/$1"%s"$2, __func__/g' net/8021q/vlan{,proc,_dev}.c fs/{file,fcntl}.c
             sed -i 's/panic(__FUNCTION__ ": unable to allocate root device");/panic("%s: unable to allocate root device", __func__);/' fs/super.c
             sed -i '/__FUNCTION__/s/" __FUNCTION__ "/%s/; /(%d):%s/s/__LINE__);/__LINE__, __func__);/' include/linux/rtnetlink.h net/netlink/af_netlink.c
             sed -i 's/((char \*) dirent) += reclen;/dirent = (void *)((char *)dirent + reclen);/' fs/readdir.c
