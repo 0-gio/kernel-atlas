@@ -27,11 +27,11 @@ def verify(key,archive):
                 fields.extend(['patches','layers'])
             for field in fields:
                 if result[field]!=record[field]: raise ValueError(field)
+        elif 'vendor' in record:
+            from routers import recover
+            result=recover(row,archive,Path(temp))
         else:
             result=extract(row,archive,Path(temp))
-        if any(c.get('linked_files') for c in record['components']):
-            from linked_sources import supplement as linked
-            linked(result,archive)
         if 'vendor' in record:
             from router_profiles import profiles
             profiles(result)
@@ -41,7 +41,7 @@ def verify(key,archive):
             if record.get('supplement_revision'):
                 result['components'].extend(more['components'])
         def identity(c):
-            return c['project'],c['path'],c.get('source_tree',c['tree']),c['tree'],c.get('package')
+            return c['project'],c['path'],c.get('source_tree',c['tree']),c['tree'],c.get('package'),c.get('profile') if 'vendor' in record else None
         for component in result['components']:
             publication_tree(component)
         if sorted(map(identity,result['components']))!=sorted(map(identity,record['components'])):

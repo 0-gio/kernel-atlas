@@ -109,3 +109,5 @@ if __name__=='__main__':
             line(f'- [{model} {version}](releases/{k}.json) · {project} · [{result}]({url}) · {task}')
             if row[-1]:
                 line(f'  - `` {row[-1]} ``')
+    from router_report import generate
+    generate()

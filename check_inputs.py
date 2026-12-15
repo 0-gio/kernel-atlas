@@ -10,6 +10,8 @@ from plan import inputs
 
 def check():
     inventory = {row['url'] for row in csv.DictReader(Path('archives.csv').open())}
+    inventory.update(row['GPL source'] for row in csv.DictReader(
+        Path('routers.csv').open(encoding='utf-8-sig')))
     current = {}
     for path in Path('releases').glob('*.json'):
         record = json.loads(path.read_text())

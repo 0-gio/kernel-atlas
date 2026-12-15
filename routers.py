@@ -28,7 +28,15 @@ def inventory():
 def recover(row,archive,output):
     row=dict(row)
     if not row['bytes']: row['bytes']=str(archive.stat().st_size)
-    return ex.extract(row,archive,output)
+    record=ex.extract(row,archive,output)
+    for c in record['components']:
+        if c['project']=='linux' and '/build_dir/linux-ltqcpe' in c['path']:
+            entry=ex.git('linux','ls-tree',c['tree'],'arch/mips/Kconfig.ifx')
+            if entry.startswith(b'120000 '):
+                from linked_sources import supplement
+                supplement(record,archive)
+                break
+    return record
 
 if __name__=='__main__':
     source=Path(sys.argv[1])
