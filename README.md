@@ -106,3 +106,12 @@ For the Google Wifi record, fetch commit
 `b4b93b1ca3f929d787ca181406be4464ba588eb0` from the ChromiumOS kernel
 repository and run `git archive --prefix=linux-3.18/ --format=tar FETCH_HEAD`
 into the archive file. This pins the Gale kernel independently of branch movement.
+
+For a record with a base_url, place the named kernel.org archive next to
+the vendor archive. Run `python openwrt_source.py /path/to/ID.arc` in a
+fresh working directory with GNU tar, patch and cp. The script checks
+the upstream hash, adds the generic and ramips overlays, applies patches
+in order and merges the MT7621 configuration fragments. verify.py repeats
+the procedure. The generated kernel tree includes applied SDK changes.
+The merged configuration is a compilation profile, independent of package
+selection in a complete OpenWrt firmware build.

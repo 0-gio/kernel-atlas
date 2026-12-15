@@ -13,11 +13,26 @@ def verify(key,archive):
         if hashlib.file_digest(f,'sha256').hexdigest()!=record['sha256']:
             raise ValueError('archive checksum mismatch')
     with tempfile.TemporaryDirectory() as temp:
-        result=extract(row,archive,Path(temp))
+        if 'base_url' in record:
+            from openwrt_source import build
+            import shutil
+            base=record['base_url'].split('/')[-1]
+            shutil.copyfile(archive.parent/base,Path(temp)/base)
+            result=build(row,archive,Path(temp))
+            for field in ('base_url','base_sha256','patches','layers'):
+                if result[field]!=record[field]: raise ValueError(field)
+        else:
+            result=extract(row,archive,Path(temp))
+        if 'vendor' in record:
+            from router_profiles import profiles
+            profiles(result)
         if record.get('supplement_revision') or record.get('config_revision'):
             more=supplement(record,archive,Path(temp))
             result['configs'].update(more['configs'])
-            if record.get('supplement_revision'):
+            if 'vendor' in record:
+            from router_profiles import profiles
+            profiles(result)
+        if record.get('supplement_revision'):
                 result['components'].extend(more['components'])
         def identity(c):
             return c['project'],c['path'],c.get('source_tree',c['tree']),c['tree'],c.get('package')

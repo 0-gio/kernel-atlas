@@ -63,6 +63,7 @@ u-boot)
     case "$board" in
         null|qemu_mips_config) board=qemu_mips_config; target=mips-linux ;;
         ipq40xx_cdp_config) target=arm-linux-gnueabi ;;
+        config_*|shipped) target=mips-linux ;;
         ap135_hnat_config|ap136_config|ap135_config) target=mips-linux ;;
         *) echo "Unsupported U-Boot profile $board"; exit 1 ;;
     esac
@@ -72,8 +73,17 @@ u-boot)
     if [[ $gcc == 4.9.4 ]]; then legacy_mpfr; fi
     install_compiler
     echo 'CFLAGS += -std=gnu89 -fcommon' >> config.mk
-    make CROSS_COMPILE="$target-" "$board"
-    make -j"$jobs" CROSS_COMPILE="$target-" HOSTCFLAGS="-O2 -fcommon" u-boot
+    if [[ -f mkconfig ]]; then chmod +x mkconfig; fi
+    if [[ $board == config_* ]]; then
+        [[ $board =~ ^config_[a-z0-9_]+$ ]]
+        cp "$board" .config
+    elif [[ $board != shipped ]]; then
+        make CROSS_COMPILE="$target-" "$board"
+    fi
+    if [[ $board == ipq40xx_cdp_config ]]; then
+        make CROSS_COMPILE="$target-" include/generated/generic-asm-offsets.h
+    fi
+    make -j"$jobs" CROSS_COMPILE="$target-" HOSTCC="gcc -fcommon -std=gnu89" u-boot
     file=u-boot
     ;;
 linux)
@@ -83,12 +93,28 @@ linux)
         git grep -l -E '(source|include).*([KM][a-z]+(file)?[.]ifx|Kconfig[.]ifx)' -- '*Kconfig*' '*Makefile*' |
             while read -r menu; do sed -i -E '/^[[:space:]]*(source|include).*([Kk]config|Makefile)[.]ifx/d' "$menu"; done
     fi
+    if [[ $id == 15d7d67d9897 ]]; then
+        echo 'Skipping absent MediaTek wireless sources in the wired kernel check'
+        sed -i '/^source "drivers\/net\/wireless\//d' ralink/Kconfig
+    fi
+    if [[ $id == 6c8b9ae8f9e6 ]]; then
+        # A stray duplicate expression follows the complete dx_root_limit check.
+        sed -i '393{/^[[:space:]]*root->info.info_length));$/d;}' fs/ext3/namei.c
+    fi
+    if [[ $id == 8287f65606b6 ]]; then
+        # MSM trace support is specific to ARM, outside the MIPS check.
+        sed -i '/^#include <mach\/msm_rtb.h>/d' kernel/printk.c
+    fi
     vars=.kernelvariables.avm
     if [[ ! -s "$vars" ]]; then vars=.kernelvariables; fi
     if [[ $(get profile) != null ]]; then
         profile=$(get profile)
         echo "Source compilation profile: $profile"
-        if [[ $profile != shipped ]]; then
+        if [[ $profile == mt7621 ]]; then
+            config 'mt7621/linux.config$'
+        elif [[ $profile == config_base || $profile == config_base_7981 ]]; then
+            cp "$profile" .config
+        elif [[ $profile != shipped ]]; then
             [[ $profile =~ ^(mips|arm|arm64)/[a-zA-Z0-9._+-]+$ ]]
             cp "arch/${profile%/*}/configs/${profile#*/}" .config
         fi
@@ -432,7 +458,7 @@ HEADER
             sed -i '/^ALL_SUB_DIRS.*:=/s/$(subdir-m) $(subdir-n) $(subdir-)//' Rules.make
             kmake dep "${modules[@]}" ;;
         3.4.11) kmake oldnoconfig ;;
-        2.6.*|3.4.*) kmake oldconfig < <(yes '');;
+        2.6.*|3.[0-6].*) kmake oldconfig < <(yes '');;
         *) kmake olddefconfig ;;
     esac
     # Old Kbuild visits module-only directories even for vmlinux.
@@ -446,6 +472,14 @@ HEADER
     file=vmlinux
     ;;
 busybox)
+    if [[ $(jq -r .vendor "$record") != null && -f scripts/config/conf.c ]]; then
+        # Rebuild bundled host programs using the runner compiler.
+        rm -f scripts/config/conf scripts/config/*.o
+    fi
+    if [[ $id == 0fb1b858bcdd || $id == 27400f5cc9a6 ]] && [[ -s .config ]]; then
+        echo 'Omit DHCP applets requiring external TP-Link logging libraries'
+        sed -i -E 's/^(CONFIG_UDHCP[CSD][A-Z_]*)=y/# \1 is not set/' .config
+    fi
     export CROSS= CROSS_COMPILE=
     sed -i -e 's/^config %config:/%config:/' -e 's|^/ %/:|%/:|' Makefile
     if [[ -f Rules.mak && -f networking/inetd.c ]] && grep -q 'rpc/rpc.h' networking/inetd.c; then
@@ -568,6 +602,14 @@ iproute2)
     if [[ "$id" == 6c8b9ae8f9e6 || "$id" == 284448fa5a92 ]]; then
         # Use the installed UAPI headers before these pre-UAPI kernel copies.
         sed -i -e 's|-I../include|-idirafter ../include|g' -e 's/^all: check-kernel/all:/' -e 's/^SUBDIRS=.*/SUBDIRS=lib ip/' Makefile
+    fi
+    if [[ $id == 284448fa5a92 ]]; then
+        echo '#ifndef NDA_RTA
+#define NDA_RTA(r) ((struct rtattr *)(((char *)(r)) + NLMSG_ALIGN(sizeof(struct ndmsg))))
+#endif' > ../compat/nda.h
+        sed -i '1i#include "nda.h"' ip/ipneigh.c
+    elif [[ $id == 6c8b9ae8f9e6 ]]; then
+        sed -i '1i#include <linux/types.h>' lib/rt_names.c
     fi
     make -j"$jobs" KERNEL_INCLUDE=/usr/include EXTRA_INCLUDE_FLAGS="-fcommon -I$work/compat" CC="gcc -fcommon -I$work/compat"
     if [[ -s ip/ip ]]; then file=ip/ip

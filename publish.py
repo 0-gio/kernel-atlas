@@ -47,14 +47,21 @@ def publish(file,revision):
     if target.exists(): raise ValueError('already recorded '+k)
     target.parent.mkdir(exist_ok=True)
     (ROOT/'configs').mkdir(exist_ok=True)
+    if 'vendor' in row:
+        from router_profiles import profiles
+        profiles(r)
     r.pop('candidates',None)
     r['atlas_revision']=revision
     for digest in r['configs'].values():
         data=(file.parent/digest).read_bytes()
         assert hashlib.sha256(data).hexdigest()==digest
         (ROOT/'configs'/digest).write_bytes(data)
+    commits={}
     for c in r['components']:
-        c['commit']=snapshot(r,c,'imports',publication_tree(c),revision,c['path'])
+        identity=(c['project'],c['path'],c['tree'])
+        if identity not in commits:
+            commits[identity]=snapshot(r,c,'imports',publication_tree(c),revision,c['path'])
+        c['commit']=commits[identity]
         if 'package' in c:
             path=c['path'].rsplit('!',1)[0].rsplit('/',1)[0]
             c['package_commit']=snapshot(r,c,'packages',c['package'],revision,path)
