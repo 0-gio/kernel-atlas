@@ -265,6 +265,17 @@ HEADER
     # Some AVM generators require PERL5LIB to exist even if empty.
     export PERL5LIB=""
     events=drivers/char/avm_new
+    # init_avm prepends the generated types to the public 3.10 event header.
+    dist=$events/avm_dist_event
+    if [[ $(get version) == 3.10.* && -f $events/init_avm ]] && grep -q 'avm_event_gen_types.h .*avm_event.h' "$events/init_avm"; then
+        if [[ ! -s $events/avm_event.h ]]; then
+            (cd "$dist" && perl -I. avm_event_generate.pl)
+            cat "$dist/avm_event_gen_types.h" "$events/linux_avm_event.h" > "$events/avm_event.h"
+        fi
+        for inc in include/linux include/uapi/linux; do
+            cp --remove-destination "$events/avm_event.h" "$inc/avm_event.h"
+        done
+    fi
     if [[ -f "$events/event/struct/avm_event_generate.pl" && -d "$events/include/uapi/avm/event" && ! -e "$events/include/uapi/avm/event/gen-types.h" ]]; then
         (cd "$events/event/struct" && perl -I. avm_event_generate.pl)
         cp --remove-destination "$events/event/struct/avm_event_gen_types.h" "$events/include/uapi/avm/event/gen-types.h"
