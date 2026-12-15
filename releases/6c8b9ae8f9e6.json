@@ -1,0 +1,39 @@
+{
+  "vendor": "Buffalo",
+  "url": "https://dl.buffalo.jp/php/los.php?to=gpl/wireless/gpl_wbmr-hp-g300h_174.tar.bz2",
+  "download": "https://dl.buffalo.jp/php/los.php?to=gpl/wireless/gpl_wbmr-hp-g300h_174.tar.bz2",
+  "version": "gpl_wbmr-hp-g300h_174.tar.bz2",
+  "bytes": "88272037",
+  "models": [
+    "WBMR-HP-G300H"
+  ],
+  "chips": [
+    "PSB 50810"
+  ],
+  "model": "WBMR-HP-G300H",
+  "sha256": "dff8d80c2549642f1925b4ffee93b401f077944ba35233cfa963682831c68d0a",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "apps/busybox-1.00.tar.gz!busybox-1.00",
+      "tree": "3765a877a93c792964ae23a4fe9c1d27f976803d",
+      "commit": "e83acf3458a5b4cc9a5ac05b1c277304686f7634"
+    },
+    {
+      "project": "iproute2",
+      "path": "apps/iproute2-2.2.4-ss001007.tar.gz!iproute2",
+      "tree": "cef5077a4e55c395682d5c3c344b48864354a158",
+      "commit": "69dcb0ad26b67ca0b5b46e7526639a246d9bf5a6"
+    },
+    {
+      "project": "linux",
+      "path": "kernel/linux-2.6.20.tar.bz2!linux-2.6.20",
+      "tree": "d880b4e81e9aea8aa2da6a715411fc3b53e5559b",
+      "version": "2.6.20",
+      "profile": "mips/malta_defconfig",
+      "commit": "c0b2f7c1c075134fb1c2cb9ce533787eb59f831e"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "3fc42c9026987eeb6b1e14050fb02b034e518c18"
+}

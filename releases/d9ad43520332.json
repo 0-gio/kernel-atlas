@@ -1,0 +1,39 @@
+{
+  "vendor": "Buffalo",
+  "url": "https://dl.buffalo.jp/php/los.php?to=gpl/wireless/gpl_wzr-hp-g450_176.tar.bz2",
+  "download": "https://dl.buffalo.jp/php/los.php?to=gpl/wireless/gpl_wzr-hp-g450_176.tar.bz2",
+  "version": "gpl_wzr-hp-g450_176.tar.bz2",
+  "bytes": "106706248",
+  "models": [
+    "WZR-HP-G450H"
+  ],
+  "chips": [
+    "AR7242"
+  ],
+  "model": "WZR-HP-G450H",
+  "sha256": "a69f9adcd52484bdd9480098840847342b93f1c094caeed50a0b42271d9556ad",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "gpl_wzr-hp-g450_176/apps/busybox-1.00.tar.bz2!busybox-1.00",
+      "tree": "3765a877a93c792964ae23a4fe9c1d27f976803d",
+      "commit": "715baa4091fe7e38c0af78b8e7a433c5ca93d67e"
+    },
+    {
+      "project": "iproute2",
+      "path": "gpl_wzr-hp-g450_176/apps/iproute2-2.6.15-060110.tar.gz!iproute2-2.6.15-060110",
+      "tree": "152c6d16779db211cc51f561db4782e0568f89d0",
+      "commit": "7bcc85bae446810928a226391297ab2b8b3e16b9"
+    },
+    {
+      "project": "linux",
+      "path": "gpl_wzr-hp-g450_176/kernel/linux-2.6.31.tar.bz2!linux-2.6.31",
+      "tree": "4a535ca6f9a00ef2ca6dbbea9765d9e9b05258db",
+      "version": "2.6.31",
+      "profile": "mips/ap99_defconfig",
+      "commit": "ddbe3433ccdd0e1e14f7ec7e22acf6f5134e1121"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "3fc42c9026987eeb6b1e14050fb02b034e518c18"
+}

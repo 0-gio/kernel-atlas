@@ -1,0 +1,39 @@
+{
+  "vendor": "Buffalo",
+  "url": "https://dl.buffalo.jp/php/los.php?to=gpl/wireless/gpl_bhr-4grv_176.tar.bz2",
+  "download": "https://dl.buffalo.jp/php/los.php?to=gpl/wireless/gpl_bhr-4grv_176.tar.bz2",
+  "version": "gpl_bhr-4grv_176.tar.bz2",
+  "bytes": "107830989",
+  "models": [
+    "BHR-4GRV"
+  ],
+  "chips": [
+    "AR7242"
+  ],
+  "model": "BHR-4GRV",
+  "sha256": "004f1a94c421b34588998ea8aebd0f8ad520c7a036d57585b506fb3697cf9dbc",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "gpl_bhr-4grv_176/apps/busybox-1.00.tar.bz2!busybox-1.00",
+      "tree": "3765a877a93c792964ae23a4fe9c1d27f976803d",
+      "commit": "276811c63f7b35732882160bea3a01a238c2828f"
+    },
+    {
+      "project": "iproute2",
+      "path": "gpl_bhr-4grv_176/apps/iproute2-2.6.15-060110.tar.gz!iproute2-2.6.15-060110",
+      "tree": "152c6d16779db211cc51f561db4782e0568f89d0",
+      "commit": "8d47e01c8e5d53317b34709e20d8904f385f11b0"
+    },
+    {
+      "project": "linux",
+      "path": "gpl_bhr-4grv_176/kernel/linux-2.6.31.tar.bz2!linux-2.6.31",
+      "tree": "4a535ca6f9a00ef2ca6dbbea9765d9e9b05258db",
+      "version": "2.6.31",
+      "profile": "mips/ap99_defconfig",
+      "commit": "26c3b68b9bbd50f87220c9a8b98f74eba52f3316"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "3fc42c9026987eeb6b1e14050fb02b034e518c18"
+}

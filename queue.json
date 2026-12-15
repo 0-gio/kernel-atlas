@@ -1,8 +1,11 @@
 {
-  "parallel": 20,
+  "parallel": 15,
   "tasks": [
-    "90b4cf7a97ec-1-linux",
-    "437ed3f7e9b8-1-linux",
-    "be53405dc0eb-1-linux"
+    "284448fa5a92-0-busybox",
+    "284448fa5a92-1-iproute2",
+    "284448fa5a92-2-linux",
+    "6c8b9ae8f9e6-1-iproute2",
+    "6c8b9ae8f9e6-2-linux",
+    "c2dd2d61096e-2-linux"
   ]
 }
