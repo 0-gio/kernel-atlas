@@ -225,6 +225,8 @@ HEADER
     if [[ -d brcm_sdk/bcmdrivers && -f brcm_sdk/shared/opensource/boardparms/bcm963xx/pinmux_table_63178.c ]] && grep -qx CONFIG_BCM_CHIP_NUMBER=63178 .config; then
         # The SDK uses BRCM_CHIP to select its pinmux table and BCM_KF to link board drivers.
         export BRCM_CHIP=63178 BCM_KF=y KERNEL_DIR="$PWD"
+        export INC_BRCMSHARED_PUB_PATH="$PWD/brcm_sdk/shared/opensource/include"
+        export INC_BRCMDRIVER_PUB_PATH="$PWD/brcm_sdk/bcmdrivers/opensource/include"
     fi
     # Some 2.6.13 releases omit lzma_decode.a. Build the later AVM decoder
     # only against the exact header shipped with that implementation.
@@ -256,7 +258,7 @@ HEADER
         dest=include/linux/$(basename "$h" | sed 's/^linux_//')
         if [[ -f "$h" && ! -e "$dest" ]]; then cp --remove-destination "$h" "$dest"; fi
     done
-    if [[ $(get version) == 2.[46].* ]]; then
+    if [[ $(get version) == 2.[46].* || $(get version) == 3.10.* ]]; then
         # The AVM wrapper selects Makefile.24 or Makefile.26 by kernel series.
         suffix=26
         if [[ $(get version) == 2.4.* ]]; then suffix=24; fi
@@ -330,6 +332,13 @@ HEADER
         2.4.*)
             # GCC no longer accepts casts as assignment targets in get_user.
             sed -i -E '/__get_user_(no)?check\(\(__typeof__/s/\(__typeof__\(\*\(ptr\)\)\)\(x\)/(x)/' include/asm-mips/uaccess.h
+            sed -i -E 's/__typeof(_{2})?\(\*\(ptr\)\) __gu_val;/__typeof__(((void)0, *(ptr))) __gu_val;/' include/asm-mips/uaccess.h
+            sed -i 's/((char \*) buffer)++;/buffer = (char *)buffer + 1;/' kernel/sysctl.c
+            sed -i -E 's/KERN_ERR __FUNCTION__ "([^"]*)",/KERN_ERR "%s\1", __func__,/' fs/devfs/util.c
+            # The original build assumes a little-endian linker by default.
+            if grep -qx CONFIG_CPU_LITTLE_ENDIAN=y .config; then
+                sed -i -E '/^(LD|AS)[[:space:]]*=[[:space:]]*\$\(CROSS_COMPILE\)(ld|as)$/s/$/ -EL/' Makefile
+            fi
             if [[ ! -d drivers/atm/sangam_atm ]] && grep -qx CONFIG_MIPS_SANGAM_ATM=m .config; then
                 sed -i 's| -I$(TOPDIR)/drivers/atm/sangam_atm | |' drivers/atm/Makefile
             fi
