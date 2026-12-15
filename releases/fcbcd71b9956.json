@@ -1,0 +1,44 @@
+{
+  "model": "fritzbox-6670-cable",
+  "version": "07.61",
+  "bytes": "708336782",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-6670-cable/source-files-FRITZ.Box_6670_Cable-armp7-07.61.tar.gz",
+  "sha256": "241f5ecce3d1eb63e263e769783363ec7be6ed100343791a2ef40fcdaf757169",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "sources/busybox-1.35.0/busybox-1.35.0.tar.bz2!busybox-1.35.0",
+      "tree": "605788911762c54b7129bfbb05a9d7c4f977b47b",
+      "version": "1.35.0",
+      "package": "1e2100530763d911aeed07bb161d4ffbbd3ac7ee",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-awk-fix-use-after-free-CVE-2022-30065.patch",
+        "0004-libbb-sockaddr2str-ensure-only-printable-characters-.patch",
+        "0005-nslookup-sanitize-all-printed-strings-with-printable.patch",
+        "0006-avm-telnetd.patch",
+        "0008-TFTP-support-for-Docsis-specification.patch"
+      ],
+      "commit": "0b42058d7112aecd3a602b33df827ed43a901f4e",
+      "package_commit": "814c808f866e47bce22a3324e4d8d0603262e4c3"
+    },
+    {
+      "project": "iproute2",
+      "path": "sources/iproute2",
+      "tree": "4561ff1c276fae50352bc356280785d100185e05",
+      "commit": "e40769246afacf6247d7f8f0cba895d30510a81d"
+    },
+    {
+      "project": "linux",
+      "path": "sources/kernel/linux",
+      "tree": "62670eba0fa19e4764e48910f4ba01719d9b5a6e",
+      "version": "5.15.111",
+      "commit": "13e3861a27051076b4da6dafbc6c88592621ee5f"
+    }
+  ],
+  "configs": {
+    "conf/buildroot/busybox.config.armp7": "7c3edc2cb7622add02787ae800d7a970ba1990661acafb9b64b8a64eb0e5cbfe"
+  },
+  "atlas_revision": "3e70551a55b2e5646e4100b299912eead35aaeb2"
+}

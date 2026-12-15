@@ -1,0 +1,43 @@
+{
+  "model": "fritzbox-6670-cable",
+  "version": "07.62",
+  "bytes": "854459919",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-6670-cable/source-files-FRITZ.Box_6670_Cable-atomp7-07.62.tar.gz",
+  "sha256": "f50fa0a8d8fc7499db7b74f3c046eb950c98afdd608e8f5d09e00139957f94cb",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "sources/busybox-1.35.0/busybox-1.35.0.tar.bz2!busybox-1.35.0",
+      "tree": "605788911762c54b7129bfbb05a9d7c4f977b47b",
+      "version": "1.35.0",
+      "package": "1a2913ca4ddabfabacf8725174184dacf217e37c",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-awk-fix-use-after-free-CVE-2022-30065.patch",
+        "0004-libbb-sockaddr2str-ensure-only-printable-characters-.patch",
+        "0005-nslookup-sanitize-all-printed-strings-with-printable.patch",
+        "0006-avm-telnetd.patch"
+      ],
+      "commit": "ba5d53bd8eb54991385167f16fd1d7ac2b2732b2",
+      "package_commit": "a951f97e89edd72f41e0612dc6d3445a0cb8a2d8"
+    },
+    {
+      "project": "iproute2",
+      "path": "sources/iproute2",
+      "tree": "4561ff1c276fae50352bc356280785d100185e05",
+      "commit": "adb711833809dbcfcd98b6e3dc58e5aa24666d70"
+    },
+    {
+      "project": "linux",
+      "path": "sources/kernel/linux",
+      "tree": "c5f346b81c33293a113ed5fdb2ff0a67e8291536",
+      "version": "5.15.111",
+      "commit": "0bf5d358ff706dc8989de9ddee9553ea6aa30354"
+    }
+  ],
+  "configs": {
+    "conf/buildroot/busybox.config.atomp7": "9cc2876380e1050044d83dcaf2d4a85d497a4a631a527095559eb9d0cd5b4265"
+  },
+  "atlas_revision": "3e70551a55b2e5646e4100b299912eead35aaeb2"
+}

@@ -1,0 +1,48 @@
+{
+  "model": "fritzbox-7690",
+  "version": "07.62",
+  "bytes": "632962603",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-7690/source-files-FRITZ.Box_7690-miami-07.62.tar.gz",
+  "sha256": "d1d782de4d875fda1947308f77798ecb676c2b404d4a22958078a77bde44c6ee",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "sources/busybox-1.35.0/busybox-1.35.0.tar.bz2!busybox-1.35.0",
+      "tree": "605788911762c54b7129bfbb05a9d7c4f977b47b",
+      "version": "1.35.0",
+      "package": "1a2913ca4ddabfabacf8725174184dacf217e37c",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-awk-fix-use-after-free-CVE-2022-30065.patch",
+        "0004-libbb-sockaddr2str-ensure-only-printable-characters-.patch",
+        "0005-nslookup-sanitize-all-printed-strings-with-printable.patch",
+        "0006-avm-telnetd.patch"
+      ],
+      "commit": "d93f6a4707df4ad966f0a161e14ab8452d94247b",
+      "package_commit": "7c13e1a98d1e84a01cffb8211688edd601a23c67"
+    },
+    {
+      "project": "iproute2",
+      "path": "sources/iproute2",
+      "tree": "a8221eaf87106427292f4dbc6cae5e96ec276041",
+      "commit": "a937e32d5d40bd4b3e705bb0295ef2e749dcfedc",
+      "nss_header": {
+        "commit": "b062eb2835367c0883915ca6afcdff905701e707",
+        "path": "include/uapi/linux/pkt_sched.h",
+        "blob": "99b79b3a06e001cfccea4f3f9c78bbfc695e21be"
+      }
+    },
+    {
+      "project": "linux",
+      "path": "sources/kernel/linux",
+      "tree": "1e34815e91ccc1b0d14a5b173ddf02dc4b042811",
+      "version": "5.4.213",
+      "commit": "b062eb2835367c0883915ca6afcdff905701e707"
+    }
+  ],
+  "configs": {
+    "conf/buildroot/busybox.config.miami": "5b372e491a4d59dee092a7f2bd0f2312695d4275ecf10d7f9e5815c04f8b7b85"
+  },
+  "atlas_revision": "3e70551a55b2e5646e4100b299912eead35aaeb2"
+}
