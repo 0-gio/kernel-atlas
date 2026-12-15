@@ -21,7 +21,10 @@
   ],
   "configs": {
     "GPL/base-src-50.tar.gz!base_4mb_build/Fritz_Box_2MB.busybox.config": "73641707da2cc34bf1fcad3b4fac7c781292d39cf9ba0388b93917c2bbc2420b",
-    "GPL/base-src-50.tar.gz!base_4mb_build/Fritz_Box_All.busybox.config": "1b32749e7cb98bef0745985a58a46c943d291f325aaef975071747af6db92090"
+    "GPL/base-src-50.tar.gz!base_4mb_build/Fritz_Box_All.busybox.config": "1b32749e7cb98bef0745985a58a46c943d291f325aaef975071747af6db92090",
+    "GPL/kernel_4mb_build/Config.4mb": "32db1bdd226fa9b716183cf1b9f43d0cf336eb6f55918f569268fa341f6666f0",
+    "GPL/kernel-src-723.tar.gz!kernel_4mb_build/Config.4mb": "32db1bdd226fa9b716183cf1b9f43d0cf336eb6f55918f569268fa341f6666f0"
   },
-  "atlas_revision": "269b55dbe322d4335fb5bb3a196406320ab7ea33"
+  "atlas_revision": "269b55dbe322d4335fb5bb3a196406320ab7ea33",
+  "supplement_revision": "7d5fb74d8737241ecd77a6287903e4dd67b104e6"
 }

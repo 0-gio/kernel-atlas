@@ -22,7 +22,9 @@
   "configs": {
     "GPL/base-src-55.tar.gz!base_ohio-8mb_build/2mb.busybox.config": "c668a21ee5950b6f3cf88b002109cca64db80f95ff2d14530192ee3a57f51b90",
     "GPL/base-src-55.tar.gz!base_ohio-8mb_build/4mb.busybox.config": "87a1bf45f5e09dd1824240ce4e9901015b766549eb376a875861f85fd225bdf3",
-    "GPL/base-src-55.tar.gz!base_ohio-8mb_build/8mb.busybox.config": "fdc38c85acec8698cee17528d9d2f4a60c90468e7a1a45f5ee0d1b8309448865"
+    "GPL/base-src-55.tar.gz!base_ohio-8mb_build/8mb.busybox.config": "fdc38c85acec8698cee17528d9d2f4a60c90468e7a1a45f5ee0d1b8309448865",
+    "GPL/kernel-src-920.tar.gz!kernel_ohio-8mb_build/Config.ohio-8mb": "5ac29ddec30d3f2b41daa4b57e53f454639ba07001512c7f04e308a9f7577af9"
   },
-  "atlas_revision": "1bbf2fc3209a70d377c056ca7c20ad6fbc362a21"
+  "atlas_revision": "1bbf2fc3209a70d377c056ca7c20ad6fbc362a21",
+  "supplement_revision": "7d5fb74d8737241ecd77a6287903e4dd67b104e6"
 }
