@@ -1,0 +1,48 @@
+{
+  "model": "fritzrepeater-2700",
+  "version": "08.26",
+  "bytes": "947799334",
+  "url": "https://osp.avm.de/fritzwlan/fritzrepeater-2700/source-files-FRITZ.Repeater_2700-08.26.tar.gz",
+  "sha256": "918926226bbbbfefce9d36ab32b4026226da3756a4871c55e1fd316dcf2d823e",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "sources/busybox-1.36.1/busybox-1.36.1.tar.bz2!busybox-1.36.1",
+      "tree": "23cec2160ba50ef104ec6212dfd5a62f8147d7cb",
+      "version": "1.36.1",
+      "package": "20af481cd121ea7ccb9bb90942e18a7314b58398",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-libbb-sockaddr2str-ensure-only-printable-characters-.patch",
+        "0004-nslookup-sanitize-all-printed-strings-with-printable.patch",
+        "0005-seedrng-fix-for-glibc-2.24-not-providing-getrandom.patch",
+        "0006-avm-telnetd.patch",
+        "0006-seedrng-fix-for-glibc-2.24-not-providing-random-head.patch",
+        "0007-seedrng-fix-getrandom-detection-for-non-glibc-libc.patch",
+        "0007-sysctl-ignore-EIO-of-stable_secret-below-proc-sys-ne.patch",
+        "0008-shell-fix-SIGWINCH-and-SIGCHLD-in-hush-interrupting-.patch"
+      ],
+      "commit": "0e8f251c0bf1d31f328d2c173eb6ff4c8fe8c230",
+      "package_commit": "99c403b9c1fcec0056d4a9e2e475c7866eb9b072"
+    },
+    {
+      "project": "iproute2",
+      "path": "sources/iproute2",
+      "tree": "b85845bd8a15fa3cd97b40752dc0f604bc3acad6",
+      "commit": "b90a8b73e77fdf0f35560539c001fc98ad9d4939"
+    },
+    {
+      "project": "linux",
+      "path": "sources/kernel/linux",
+      "tree": "a1609a5823b9f423a85c0baca96601b9a52c08fc",
+      "version": "5.15.176",
+      "commit": "f2b6fed825e3fe9274e97e7622d8e4c98938c2ba"
+    }
+  ],
+  "configs": {
+    "conf/buildroot/busybox.config.brcm6766": "c2f10a9aaa982698a1edfd256cdae9790edad5cca4d80be0b48f2c918228bafd",
+    "conf/kernel/linux.config": "1fe03f8c4b9ee6b0e7ed18b005ddb7bb34f2ae601d08a96432f55c2dfb0b17ca"
+  },
+  "atlas_revision": "783c92d647722427dd3f9625afc3acb5e8ef33bf"
+}

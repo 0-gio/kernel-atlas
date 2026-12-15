@@ -1,0 +1,49 @@
+{
+  "model": "fritzbox-6591-cable",
+  "version": "08.26",
+  "bytes": "593321984",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-6591-cable/source-files-FRITZ.Box_6591_Cable-atomp7-08.26.tar.gz",
+  "sha256": "a585c0466b1c657e3a47d413b0502109e39e7d2152aa93d052b70c8a54e94784",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "sources/busybox-1.36.1/busybox-1.36.1.tar.bz2!busybox-1.36.1",
+      "tree": "23cec2160ba50ef104ec6212dfd5a62f8147d7cb",
+      "version": "1.36.1",
+      "package": "20af481cd121ea7ccb9bb90942e18a7314b58398",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-libbb-sockaddr2str-ensure-only-printable-characters-.patch",
+        "0004-nslookup-sanitize-all-printed-strings-with-printable.patch",
+        "0005-seedrng-fix-for-glibc-2.24-not-providing-getrandom.patch",
+        "0006-avm-telnetd.patch",
+        "0006-seedrng-fix-for-glibc-2.24-not-providing-random-head.patch",
+        "0007-seedrng-fix-getrandom-detection-for-non-glibc-libc.patch",
+        "0007-sysctl-ignore-EIO-of-stable_secret-below-proc-sys-ne.patch",
+        "0008-shell-fix-SIGWINCH-and-SIGCHLD-in-hush-interrupting-.patch"
+      ],
+      "commit": "1e3e9e32b44cab391ed7f2e4af1b8f82ffdc2db3",
+      "package_commit": "0c6abe939882fa5ebd5049bdc8e7245dabc25577"
+    },
+    {
+      "project": "iproute2",
+      "path": "sources/iproute2",
+      "tree": "b85845bd8a15fa3cd97b40752dc0f604bc3acad6",
+      "commit": "4ce3c9b944819f60811f3ef4f5d39122e03126ca"
+    },
+    {
+      "project": "linux",
+      "path": "sources/kernel/linux",
+      "tree": "b17414fc7bdcd6e4312aab60c2fae48e3cb4b93e",
+      "version": "5.15.179",
+      "commit": "22a88b2180a01697714e992cba3c5d9f8189f9f4"
+    }
+  ],
+  "configs": {
+    "conf/buildroot/busybox.config.atomp7": "a06dec28a0f8a40fb2c90fbcdbb54a2980f53fc0185b2354f9b8e5add9350f3c",
+    "conf/kernel/linux.config": "1d88d8462a4a8cf5f2d09cd573019e2bb175c2c5447ee1337239a96b01cd28f8"
+  },
+  "issue": "Truncated archive in host binutils. Selected components precede the damage.",
+  "atlas_revision": "783c92d647722427dd3f9625afc3acb5e8ef33bf"
+}

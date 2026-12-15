@@ -1,0 +1,53 @@
+{
+  "model": "fritzbox-5530-fiber",
+  "version": "08.25",
+  "bytes": "626665461",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-5530-fiber/source-files-FRITZ.Box_5530_Fiber-prxI-08.25.tar.gz",
+  "sha256": "dc10cfd43bd69e8e9d286461b24a0d20db713a3a4b41c065e51d40e6e08585b8",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "sources/busybox-1.36.1/busybox-1.36.1.tar.bz2!busybox-1.36.1",
+      "tree": "23cec2160ba50ef104ec6212dfd5a62f8147d7cb",
+      "version": "1.36.1",
+      "package": "20af481cd121ea7ccb9bb90942e18a7314b58398",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-libbb-sockaddr2str-ensure-only-printable-characters-.patch",
+        "0004-nslookup-sanitize-all-printed-strings-with-printable.patch",
+        "0005-seedrng-fix-for-glibc-2.24-not-providing-getrandom.patch",
+        "0006-avm-telnetd.patch",
+        "0006-seedrng-fix-for-glibc-2.24-not-providing-random-head.patch",
+        "0007-seedrng-fix-getrandom-detection-for-non-glibc-libc.patch",
+        "0007-sysctl-ignore-EIO-of-stable_secret-below-proc-sys-ne.patch",
+        "0008-shell-fix-SIGWINCH-and-SIGCHLD-in-hush-interrupting-.patch"
+      ],
+      "commit": "76a490a138bbc133f80b2bec01c2c603f02b8b26",
+      "package_commit": "24af48c9c808d828ae204c105dc6558fe4987b11"
+    },
+    {
+      "project": "iproute2",
+      "path": "sources/iproute2",
+      "tree": "05b45e4ecdfaad740e982595ab0d8ad7fb097fd6",
+      "commit": "a1f074f26a3996f602b134b157967bc96a7f9419",
+      "cake_header": {
+        "commit": "17d69917e53d6243f93dbb0c95aac2257c607b5b",
+        "path": "net/avm_pa/include/uapi/avm/avm_pa/pkt_sched_cake.h",
+        "blob": "133a63e706f2a8501c75762da694225319a9f5b8"
+      }
+    },
+    {
+      "project": "linux",
+      "path": "sources/kernel/linux",
+      "tree": "c863b73f502a29692f59b58f29069c750ba27221",
+      "version": "4.9.337",
+      "commit": "17d69917e53d6243f93dbb0c95aac2257c607b5b"
+    }
+  ],
+  "configs": {
+    "conf/buildroot/busybox.config.prxI": "41f7baad7eba040a477cc9090bea689274171705545ce21c2fc1bbf38519f3b8",
+    "conf/kernel/linux.config": "6a221096b0bd21af2baa3afb28900f90a413bf155d282bd241a6ad865638c186"
+  },
+  "atlas_revision": "783c92d647722427dd3f9625afc3acb5e8ef33bf"
+}
