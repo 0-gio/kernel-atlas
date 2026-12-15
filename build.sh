@@ -208,14 +208,23 @@ HEADER
     fi
     for dir in drivers/net/avm_cpmac drivers/mtd/nand arch/mips/kernel; do
         if [[ -d $dir ]]; then
-            find "$dir" -type f -name Makefile -exec sed -i -E 's/(^|[[:space:]])-Werror([[:space:]]|$)/\1\2/g' {} +
+            find "$dir" -type f \( -name Makefile -o -name Makefile.26 \) -exec sed -i -E 's/(^|[[:space:]])-Werror([[:space:]]|$)/\1\2/g' {} +
         fi
     done
     if [[ -f arch/arm/include/asm/glue-cache.h ]]; then
-        sed -i 's/^inline void nop_flush_icache_all(/static inline void nop_flush_icache_all(/' arch/arm/include/asm/glue-cache.h
+        sed -i -E 's/^inline (void|int) nop_/static inline \1 nop_/' arch/arm/include/asm/glue-cache.h
     fi
-    if [[ -f arch/arm/mach-avalanche/include/mach/update_tag.h && -f arch/arm/mach-avalanche/ti_generic/avalanche_generic_setup.c ]]; then
-        sed -i 's|<asm/arch/update_tag.h>|<mach/update_tag.h>|' arch/arm/mach-avalanche/ti_generic/avalanche_generic_setup.c
+    mach=arch/arm/mach-avalanche/include/mach
+    if [[ -f $mach/update_tag.h && ! -e arch/arm/include/asm/arch ]]; then
+        ln -sfn "../../mach-avalanche/include/mach" arch/arm/include/asm/arch
+    fi
+    ar9=arch/mips/include/asm/mach-infineon/ar9/ar9_avm_fritz_box.h
+    if [[ -f $ar9 ]] && grep -qx CONFIG_USB_HOST_IFX_B=y .config; then
+        sed -i '/^#if defined(CONFIG_USB_HOST_IFX) || defined(CONFIG_USB_HOST_IFX_MODULE)$/s/$/ || defined(CONFIG_USB_HOST_IFX_B)/' "$ar9"
+    fi
+    if [[ -d brcm_sdk/bcmdrivers && -f brcm_sdk/shared/opensource/boardparms/bcm963xx/pinmux_table_63178.c ]] && grep -qx CONFIG_BCM_CHIP_NUMBER=63178 .config; then
+        # The SDK uses BRCM_CHIP to select its pinmux table and BCM_KF to link board drivers.
+        export BRCM_CHIP=63178 BCM_KF=y
     fi
     # Early AVM wrapper directories store Linux-facing headers alongside drivers.
     for h in drivers/char/avm_{new,power}/linux_avm_*.h drivers/net/avm_cpmac/linux_*.h drivers/char/ubik2/linux_*.h drivers/char/avm_new/linux_ar7wdt.h drivers/isdn/capi_oslib/linux_*.h drivers/char/avm_net_trace/avm_net_trace*.h; do
@@ -292,6 +301,11 @@ HEADER
     kmake() { make -s ARCH="$arch" CC="$target_cc" CROSS_COMPILE="$target-" HOSTCFLAGS="-O2 -fcommon" "$@"; }
     case "$(get version)" in
         2.4.*)
+            # GCC no longer accepts casts as assignment targets in get_user.
+            sed -i -E '/__get_user_(no)?check\(\(__typeof__/s/\(__typeof__\(\*\(ptr\)\)\)\(x\)/(x)/' include/asm-mips/uaccess.h
+            if [[ ! -d drivers/atm/sangam_atm ]] && grep -qx CONFIG_MIPS_SANGAM_ATM=m .config; then
+                sed -i 's| -I$(TOPDIR)/drivers/atm/sangam_atm | |' drivers/atm/Makefile
+            fi
             if [[ ! -e include/linux/nsp.h ]]; then sed -i '/scripts\/split-include include\/linux\/nsp.h/d' Makefile; fi
             kmake oldconfig < <(yes '')
             # Limit dependency generation to built-ins. AVM omits several modules.
@@ -308,7 +322,7 @@ HEADER
     # Old Kbuild visits module-only directories even for vmlinux.
     if [[ $(get version) == 2.6.* && -f scripts/Makefile.lib ]]; then
         sed -i '/^subdir-ym[[:space:]]*:=/s/ $(subdir-m)//' scripts/Makefile.lib
-        if [[ ! -f fusiv_src/Makefile ]] && grep -qx '# CONFIG_MIPS_FUSIV is not set' .config; then
+        if [[ ! -f fusiv_src/Makefile ]] && ! grep -Eq '^CONFIG_(MIPS_FUSIV|MACH_ADI_FUSIV|MACH_IKAN_MIPS|FUSIV_.*)=y' .config; then
             sed -i '/^fusiv_src-y[[:space:]]*:= fusiv_src\/$/d' Makefile
         fi
     fi
