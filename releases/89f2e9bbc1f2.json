@@ -1,0 +1,25 @@
+{
+  "model": "fritzbox-7240",
+  "version": "04.87",
+  "bytes": "176075805",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-7240/fritzbox7240-source-files-04.87.tar.gz",
+  "sha256": "dc29ca8731305ba952ff56206186cd3903e8aeae4e03f1846e02a28622abb132",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "opensrc/GPL-busybox.tar.gz!busybox-1.8.2.tar.bz2!busybox-1.8.2",
+      "tree": "07c0fa542020ae7f25e8b00ef109d046743ca7d9",
+      "version": "1.8.2",
+      "commit": "90f94cba065fa9c47a490e5e2022fb6340bb833b"
+    },
+    {
+      "project": "linux",
+      "path": "opensrc/GPL-release_kernel.tar.gz!linux-2.6.19.2",
+      "tree": "b5312d15b54134cf10d13ece090a1a4ddaa0d2cd",
+      "version": "2.6.19",
+      "commit": "1945c0565d4a6009f8230c6c27df4595b9a55e61"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "269b55dbe322d4335fb5bb3a196406320ab7ea33"
+}
