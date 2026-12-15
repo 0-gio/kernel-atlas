@@ -14,7 +14,9 @@
     }
   ],
   "configs": {
-    "GPL/base_8mb_26_build/config/busybox.config": "0fec97e338660c0bbe00d275fa17671af869dac3b3b590101deb2825cedf355c"
+    "GPL/base_8mb_26_build/config/busybox.config": "0fec97e338660c0bbe00d275fa17671af869dac3b3b590101deb2825cedf355c",
+    "GPL/kernel_8mb_26_build/Config.8mb_26": "3e24829682750ef80a46b936fc105ddc78cefa800b1fc3fee59b739b18e6881b"
   },
-  "atlas_revision": "269b55dbe322d4335fb5bb3a196406320ab7ea33"
+  "atlas_revision": "269b55dbe322d4335fb5bb3a196406320ab7ea33",
+  "supplement_revision": "70e6f021b1aa912a4d25cfd29c0b048b38500bb5"
 }

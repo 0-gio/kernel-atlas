@@ -17,5 +17,6 @@
     "GPL/kernel_8mb_26_build/Config.8mb_26": "3e24829682750ef80a46b936fc105ddc78cefa800b1fc3fee59b739b18e6881b"
   },
   "atlas_revision": "d77122d88ac0cdd342ce5b1f48947086f6918f5e",
-  "config_revision": "13af8968ac75044711993c1e3292853f80bb5bbb"
+  "config_revision": "13af8968ac75044711993c1e3292853f80bb5bbb",
+  "supplement_revision": "70e6f021b1aa912a4d25cfd29c0b048b38500bb5"
 }

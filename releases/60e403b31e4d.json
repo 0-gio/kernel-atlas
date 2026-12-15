@@ -11,8 +11,29 @@
       "tree": "bc1711a3c3ef80bd06c6f2c2076aa052441d100d",
       "version": "4.4.60",
       "commit": "bf65a78821bd67a9c5d5ab37f9023c42f1bc33cd"
+    },
+    {
+      "project": "busybox",
+      "path": "GPL/gcc.tar.gz!sources/busybox-1.29.3/busybox-1.29.3.tar.bz2!busybox-1.29.3",
+      "tree": "d5e6553813860efc2a32b3faceb608c14e15d183",
+      "version": "1.29.3",
+      "package": "d9f6e4fc2f102c93faaaf995375b24f482407dfe",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-install.sh-don-t-clobber-dangling-symlinks.patch",
+        "0004-udhcpc-check-that-4-byte-options-are-indeed-4-byte-closes-11506.patch",
+        "0005-udhcpc-when-decoding-DHCP_SUBNET-ensure-it-is-4-bytes-long.patch",
+        "0006-avm-telnetd.patch",
+        "0007-avm-relro.patch"
+      ],
+      "commit": "964fd94437cd24c6cfebe2700e0e0fbeb406ae1e",
+      "package_commit": "1e1de5deaf438a083d43774f36313764173d6c0e"
     }
   ],
-  "configs": {},
-  "atlas_revision": "86b4a38b3d6978adcc33b4949a3b8e6afa2f0502"
+  "configs": {
+    "GPL/gcc.tar.gz!conf/busybox.config.scrpn_Fritz_Box_HW238": "6a4077cbf5c449194f532d08ad39558ac5812aa01bd9f29360c035a2e927af00"
+  },
+  "atlas_revision": "86b4a38b3d6978adcc33b4949a3b8e6afa2f0502",
+  "supplement_revision": "70e6f021b1aa912a4d25cfd29c0b048b38500bb5"
 }

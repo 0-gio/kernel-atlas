@@ -13,6 +13,9 @@
       "commit": "70ced3c89f485029d2725e47392f4b2ef8925975"
     }
   ],
-  "configs": {},
-  "atlas_revision": "1bbf2fc3209a70d377c056ca7c20ad6fbc362a21"
+  "configs": {
+    "base/kernel_8mb_26_build/Config.8mb_26": "b277cbc9965c49aba23bad441c8ea1f3c16430e0c571b4984833e38e6986f51d"
+  },
+  "atlas_revision": "1bbf2fc3209a70d377c056ca7c20ad6fbc362a21",
+  "supplement_revision": "70e6f021b1aa912a4d25cfd29c0b048b38500bb5"
 }
