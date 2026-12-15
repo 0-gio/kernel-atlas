@@ -1,6 +1,24 @@
 """Create signed local component commits and link them in release records."""
 from extract import ROOT, PROJECTS, git, inventory, Path, json, hashlib, sys
 
+def publication_tree(component):
+    """Retain the original tree ID if a generated GNU Global database exceeds GitHub's limit."""
+    tree=component['tree']
+    if component['project']!='linux': return tree
+    names=('GTAGS','GRTAGS','GSYMS')
+    omitted={}
+    for line in git('linux','ls-tree','-l',tree,*names).decode().splitlines():
+        mode,kind,oid,size,name=line.split()
+        if kind=='blob':
+            omitted[name]=dict(blob=oid,bytes=int(size),mode=mode)
+    if not any(item['bytes']>100*1024**2 for item in omitted.values()):return tree
+    component['source_tree']=tree
+    component['omitted_indexes']=omitted
+    lines=git('linux','ls-tree','-z',tree).split(b'\0')
+    keep=[line for line in lines if line and line.split(b'\t',1)[1] not in (b'GTAGS',b'GRTAGS',b'GSYMS')]
+    component['tree']=git('linux','mktree','-z',input=b'\0'.join(keep)+b'\0').decode().strip()
+    return component['tree']
+
 def snapshot(row, c, branch, tree, revision, path):
     project=c['project']
     if project not in PROJECTS or git(project,'ls-tree',tree,'.github/workflows'):
@@ -11,6 +29,8 @@ def snapshot(row, c, branch, tree, revision, path):
          "Synthetic snapshot. Parent records import order only.\n\n"
          f"Source-URL: {row['url']}\nSource-SHA256: {row['sha256']}\nSource-Path: {path}\n"
          f"Atlas-Revision: {revision}\nAtlas-Recipe: archives.csv\n")
+    if 'source_tree' in c:
+        msg+=f"Original-Tree: {c['source_tree']}\nExcluded-Indexes: {', '.join(c['omitted_indexes'])}\n"
     args=['-p',old] if old else []
     commit=git(project,'commit-tree','-S',tree,*args,input=msg.encode()).decode().strip()
     git(project,'update-ref',ref,commit,old)
@@ -32,7 +52,7 @@ def publish(file,revision):
         assert hashlib.sha256(data).hexdigest()==digest
         (ROOT/'configs'/digest).write_bytes(data)
     for c in r['components']:
-        c['commit']=snapshot(r,c,'imports',c['tree'],revision,c['path'])
+        c['commit']=snapshot(r,c,'imports',publication_tree(c),revision,c['path'])
         if 'package' in c:
             path=c['path'].rsplit('!',1)[0].rsplit('/',1)[0]
             c['package_commit']=snapshot(r,c,'packages',c['package'],revision,path)
