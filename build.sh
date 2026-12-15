@@ -235,6 +235,8 @@ linux)
     case "$(get tree)" in
         a6a5ff7*) ln -s rt2880 arch/mips/include/asm/mach-ralink ;;
         582a113*)
+            # Translate the SDK compressor options to the runner's xz CLI.
+            sed -i 's/lzma e -d20 -lc1 -lp2 -pb2 -eos -si -so/xz --format=lzma --lzma1=dict=1MiB,lc=1,lp=2,pb=2 -c/' scripts/gen_initramfs_list.sh
             # This vendor config points into the publisher's local firmware build.
             sed -i 's|^CONFIG_INITRAMFS_SOURCE=.*|CONFIG_INITRAMFS_SOURCE=""|' .config ;;
         f60b537*)
@@ -770,11 +772,11 @@ iproute2)
     if [[ -f misc/ifstat.c ]] && grep -q 'struct net_device_stats' misc/ifstat.c; then
         sed -i -E '/^SUBDIRS=.* ip tc /s/ misc( |$)/ /' Makefile
     fi
-    if [[ "$id" == 6c8b9ae8f9e6 || "$id" == 703a0bc90960 || "$id" == 284448fa5a92 ]]; then
+    if [[ $(get tree) == 59e90c3* || "$id" == 6c8b9ae8f9e6 || "$id" == 703a0bc90960 || "$id" == 284448fa5a92 ]]; then
         # Use the installed UAPI headers before these pre-UAPI kernel copies.
         sed -i -e 's|-I../include|-idirafter ../include|g' -e 's/^all: check-kernel/all:/' -e 's/^SUBDIRS=.*/SUBDIRS=lib ip/' Makefile
     fi
-    if [[ $id == 284448fa5a92 || $id == 703a0bc90960 ]]; then
+    if [[ $(get tree) == 59e90c3* || $id == 284448fa5a92 || $id == 703a0bc90960 ]]; then
         echo '#ifndef NDA_RTA
 #define NDA_RTA(r) ((struct rtattr *)(((char *)(r)) + NLMSG_ALIGN(sizeof(struct ndmsg))))
 #endif
@@ -788,6 +790,7 @@ iproute2)
         sed -i '1i#include <linux/types.h>' lib/rt_names.c
         sed -i '/asm\/bitops.h/d; /linux\/inetdevice.h/d' include/utils.h
         sed -i '/^__PF(ECHO,echo)/d' lib/ll_proto.c
+        sed -i 's/struct net_device_stats/struct rtnl_link_stats/g' ip/ipaddress.c
     fi
     if [[ $(get tree) == 59e90c3* ]]; then sed -i 's/^SUBDIRS=tc$/SUBDIRS=lib ip/' Makefile; fi
     make -j"$jobs" AR=ar KERNEL_INCLUDE=/usr/include EXTRA_INCLUDE_FLAGS="-fcommon -I$work/compat" CC="gcc -fcommon -I$work/compat"
