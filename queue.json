@@ -1,12 +1,7 @@
 {
   "parallel": 16,
   "tasks": [
-    "032af424cb21-2-iproute2",
-    "036430fc995f-2-iproute2",
-    "1ce0cff2805f-3-iproute2",
-    "223f5704de67-2-iproute2",
-    "281445c16917-1-busybox",
-    "451026730214-2-iproute2",
-    "7e770298b9b0-2-iproute2"
+    "a23d16aeba3d-6-iproute2",
+    "c642e2ff7249-3-iproute2"
   ]
 }
