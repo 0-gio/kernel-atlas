@@ -1,0 +1,11 @@
+{
+  "model": "fritzbox-7620",
+  "version": "08.51",
+  "bytes": "0",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-7620/source-files-FRITZ.Box_7620-miami-08.51.tar.gz",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "components": [],
+  "configs": {},
+  "atlas_revision": "71df31d2e004fbd0f30bc2c4cd96689f354f3fee",
+  "issue": "Empty file on the vendor server"
+}

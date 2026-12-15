@@ -34,7 +34,12 @@
       "project": "iproute2",
       "path": "sources/iproute2",
       "tree": "62c181f8d65cc8b0ba2f34f214b1b0ebd8789fdd",
-      "commit": "8f5d2356aa6c19b41a9ea62c7980c5dcf7aa7d9f"
+      "commit": "8f5d2356aa6c19b41a9ea62c7980c5dcf7aa7d9f",
+      "nss_header": {
+        "commit": "0ddd3ea425d8561346d934a883233105cfa4441d",
+        "path": "include/uapi/linux/pkt_sched.h",
+        "blob": "aeafc4626e0feee4376cc3818b06d093d3add362"
+      }
     },
     {
       "project": "linux",

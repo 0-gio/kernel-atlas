@@ -1,0 +1,53 @@
+{
+  "model": "fritzbox-6690-cable",
+  "version": "08.51",
+  "bytes": "888058244",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-6690-cable/source-files-FRITZ.Box_6690_Cable-armp7-08.51.tar.gz",
+  "sha256": "678ca8a5f4b81a086f085725b6706e17cae3c00a0a2d1db24c44a53616da0a34",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "sources/busybox-1.37.0/busybox-1.37.0.tar.bz2!busybox-1.37.0",
+      "tree": "bf94d345d3169327eee9f3c974b6c191ebbd0eb2",
+      "version": "1.37.0",
+      "package": "24ef0ba5555e5ec4acf36a936973bfe6244d225d",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-libbb-sockaddr2str-ensure-only-printable-characters-.patch",
+        "0004-nslookup-sanitize-all-printed-strings-with-printable.patch",
+        "0005-seedrng-fix-getrandom-detection-for-non-glibc-libc.patch",
+        "0006-menuconfig-GCC-failing-saying-ncurses-is-not-found.patch",
+        "0007-tc-Fix-compilation-with-Linux-v6.8-rc1.patch",
+        "0008-awk.c-fix-CVE-2023-42366-bug-15874.patch",
+        "0009-hwclock-Check-for-SYS_settimeofday-before-calling-sy.patch",
+        "0010-libbb-sha-add-missing-sha-NI-guard.patch",
+        "0011-syslogd-fix-wrong-OPT_locallog-flag-detection.patch",
+        "0012-archival-libarchive-sanitize-filenames-on-output.patch",
+        "0013-testsuite-tar-tests-fix-test-after-cve-2025-46394.patch",
+        "0014-wget-dont-allow-control-characters-or-spaces-in-the-URL.patch",
+        "0008-TFTP-support-for-Docsis-specification.patch"
+      ],
+      "commit": "3b328d7ee1072f31c66b82fae7c36b85ecaed61f",
+      "package_commit": "4b8ae1244d58b1a72afaa4a89c854800f3589ba6"
+    },
+    {
+      "project": "iproute2",
+      "path": "sources/iproute2",
+      "tree": "9b1ff26aed46f9c8cebc3581de507161985661b0",
+      "commit": "267ca61d88214405a7cc596164b0121df2eff4be"
+    },
+    {
+      "project": "linux",
+      "path": "sources/kernel/linux",
+      "tree": "972e67d109e3702dea89788537d65962f888f4dd",
+      "version": "5.15.215",
+      "commit": "b38f57f27a1bec2d62643bf6e4207499992e9fda"
+    }
+  ],
+  "configs": {
+    "conf/buildroot/busybox.config.armp7": "95b387ffe136cd5d859b0a3d2186cc3cec5073efac84eb99a9f43e4d5a75067e",
+    "conf/kernel/linux.config": "eae0e427bac41ad5f1c40bad4d9055efd22e973578c7c144dade2ab497a84762"
+  },
+  "atlas_revision": "71df31d2e004fbd0f30bc2c4cd96689f354f3fee"
+}
