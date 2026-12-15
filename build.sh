@@ -211,6 +211,12 @@ HEADER
             find "$dir" -type f -name Makefile -exec sed -i -E 's/(^|[[:space:]])-Werror([[:space:]]|$)/\1\2/g' {} +
         fi
     done
+    if [[ -f arch/arm/include/asm/glue-cache.h ]]; then
+        sed -i 's/^inline void nop_flush_icache_all(/static inline void nop_flush_icache_all(/' arch/arm/include/asm/glue-cache.h
+    fi
+    if [[ -f arch/arm/mach-avalanche/include/mach/update_tag.h && -f arch/arm/mach-avalanche/ti_generic/avalanche_generic_setup.c ]]; then
+        sed -i 's|<asm/arch/update_tag.h>|<mach/update_tag.h>|' arch/arm/mach-avalanche/ti_generic/avalanche_generic_setup.c
+    fi
     # Early AVM wrapper directories store Linux-facing headers alongside drivers.
     for h in drivers/char/avm_{new,power}/linux_avm_*.h drivers/net/avm_cpmac/linux_*.h drivers/char/ubik2/linux_*.h drivers/char/avm_new/linux_ar7wdt.h drivers/isdn/capi_oslib/linux_*.h drivers/char/avm_net_trace/avm_net_trace*.h; do
         dest=include/linux/$(basename "$h" | sed 's/^linux_//')
@@ -223,6 +229,12 @@ HEADER
                 cp --remove-destination "$rules" "${rules%.26}"
             fi
         done
+    fi
+    # init_avm starts with an empty push-button list when no rc.*.init is supplied.
+    avm=drivers/char/avm_new
+    if [[ $(get version) == 2.6.* && -f $avm/init_avm && -f $avm/Makefile ]] && grep -q '^AVM_NEW_HWREV_LIST=""' "$avm/init_avm" && ! grep -q AVM_NEW_HWREV_LIST "$avm/Makefile"; then
+        echo 'No button revision list supplied. Using the init_avm empty default.'
+        echo 'EXTRA_CFLAGS += -DAVM_NEW_HWREV_LIST=\"\"' >> "$avm/Makefile"
     fi
     if [[ -f drivers/char/dect_io/Makefile ]]; then
         # The filesystem header export is outside the kernel build.
@@ -282,6 +294,13 @@ HEADER
         2.6.*|3.4.*) kmake oldconfig < <(yes '');;
         *) kmake olddefconfig ;;
     esac
+    # Old Kbuild visits module-only directories even for vmlinux.
+    if [[ $(get version) == 2.6.* && -f scripts/Makefile.lib ]]; then
+        sed -i '/^subdir-ym[[:space:]]*:=/s/ $(subdir-m)//' scripts/Makefile.lib
+        if [[ ! -f fusiv_src/Makefile ]] && grep -qx '# CONFIG_MIPS_FUSIV is not set' .config; then
+            sed -i '/^fusiv_src-y[[:space:]]*:= fusiv_src\/$/d' Makefile
+        fi
+    fi
     kmake -j"$jobs" vmlinux
     file=vmlinux
     ;;
