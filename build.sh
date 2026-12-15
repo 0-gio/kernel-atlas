@@ -228,16 +228,22 @@ HEADER
         export INC_BRCMSHARED_PUB_PATH="$PWD/brcm_sdk/shared/opensource/include"
         export INC_BRCMDRIVER_PUB_PATH="$PWD/brcm_sdk/bcmdrivers/opensource/include"
     fi
+    supplemental_file() {
+        local donor=$1 path=$2 blob=$3
+        echo "Supplemental file from 0-gio/linux@$donor/$path"
+        curl -fsSL --retry 4 "https://raw.githubusercontent.com/0-gio/linux/$donor/$path" -o "$path"
+        test "$(git hash-object "$path")" = "$blob"
+    }
+    # 04.40 and 04.49 share the top-level Makefile and all other 93 scripts.
+    if [[ $(get tree) == b126ec25bba482fcf56ae80184173d3fec0c2cd5 ]]; then
+        supplemental_file cd8bece2b97aeba6083b1ca16e40483cf64687e6 scripts/Makefile.lib 7cf75cc4f849dfe8a75a05a604809c2ec5a19bed
+    fi
     # Some 2.6.13 releases omit lzma_decode.a. Build the later AVM decoder
     # only against the exact header shipped with that implementation.
     if [[ $(get version) == 2.6.13 && ! -e fs/squashfs/lzma_decode.a ]] &&
             grep -qx 'squashfs-objs := inode.o lzma_decode.a' fs/squashfs/Makefile; then
-        donor=b5baa7743875f4f11ec175455b514b0dafc265a8
-        decoder=fs/squashfs/LzmaDecode.c
-        echo "Supplemental SquashFS decoder from 0-gio/linux@$donor"
         test "$(git hash-object include/linux/LzmaDecode.h)" = 35e37ed0dfe1e8394874b98995744be3afadae52
-        curl -fsSL --retry 4 "https://raw.githubusercontent.com/0-gio/linux/$donor/$decoder" -o "$decoder"
-        test "$(git hash-object "$decoder")" = 842963227583a6053500dcdaaf989d1fe8fd4582
+        supplemental_file b5baa7743875f4f11ec175455b514b0dafc265a8 fs/squashfs/LzmaDecode.c 842963227583a6053500dcdaaf989d1fe8fd4582
         sed -i 's/lzma_decode[.]a/LzmaDecode.o/' fs/squashfs/Makefile
     fi
     if [[ $arch == mips && $(get version) == 2.6.13 ]]; then
@@ -252,6 +258,9 @@ HEADER
         # This wrapper sets the PHY revision lists and installs driver headers.
         (cd "$cpmac" && bash init_cpmac 26 avm_cpmac)
         sed -i '/^extra-y.*cpmacconfig/d' "$cpmac/Makefile"
+    fi
+    if [[ $(get version) == 2.6.19 ]] && grep -q '^static int ipv6_generate_eui64(u8 ' net/ipv6/addrconf.c; then
+        sed -i '/^#define ACONF_DEBUG /a static int ipv6_generate_eui64(u8 *, struct net_device *);' net/ipv6/addrconf.c
     fi
     # Early AVM wrapper directories store Linux-facing headers alongside drivers.
     for h in drivers/char/avm_{new,power}/linux_avm_*.h drivers/net/avm_cpmac/linux_*.h drivers/char/ubik2/linux_*.h drivers/char/avm_new/linux_{ar7wdt,simple_proc,irq_on}.h drivers/isdn/capi_oslib/linux_*.h drivers/char/avm_net_trace/avm_net_trace*.h; do
@@ -332,7 +341,7 @@ HEADER
         2.4.*)
             # GCC no longer accepts casts as assignment targets in get_user.
             sed -i -E '/__get_user_(no)?check\(\(__typeof__/s/\(__typeof__\(\*\(ptr\)\)\)\(x\)/(x)/' include/asm-mips/uaccess.h
-            sed -i -E 's/__typeof(_{2})?\(\*\(ptr\)\) __gu_val;/__typeof__(((void)0, *(ptr))) __gu_val;/' include/asm-mips/uaccess.h
+            sed -i -E 's/__typeof(_{2})?\(\*\(ptr\)\) __gu_val;/__typeof__(1 ? *(ptr) : *(ptr)) __gu_val;/' include/asm-mips/uaccess.h
             sed -i 's/((char \*) buffer)++;/buffer = (char *)buffer + 1;/' kernel/sysctl.c
             sed -i -E 's/KERN_ERR __FUNCTION__ "([^"]*)",/KERN_ERR "%s\1", __func__,/' fs/devfs/util.c
             # The original build assumes a little-endian linker by default.

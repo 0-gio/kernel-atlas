@@ -45,7 +45,7 @@ jobs:
           log=$(mktemp)
           if ! bash build.sh "$TASK" 2>&1 | tee "$log"; then
             # Keep a diagnostic in the check even after the full log expires.
-            msg=$(grep -m1 -E "error:|Error: |undefined reference|No rule to make|can't open file|aborted!|multiple definition" "$log" || grep -m1 -F "No such file" "$log" || tail -1 "$log")
+            msg=$(grep -m1 -E "error:|Error: |undefined reference|No rule to make|can't open file|aborted!|multiple definition" "$log" || grep -m1 -E 'make(\[[0-9]+\])?: \*\*\*|^scripts/.*No such file|: cannot find|: relocation truncated' "$log"  || tail -1 "$log")
             msg=${msg:0:300}
             msg=${msg//%/%25}
             msg=${msg//$'\r'/%0D}
