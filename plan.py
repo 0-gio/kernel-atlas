@@ -8,6 +8,8 @@ def inputs(record,component):
     configs={v for k,v in record['configs'].items() if pattern and re.search(pattern,k,re.I)}
     if project=='iproute2' and component.get('cake_header'):
         configs.add(component['cake_header']['blob'])
+    if project=='iproute2' and component.get('nss_header'):
+        configs.add(component['nss_header']['blob'])
     return project,component['tree'],component.get('package'),tuple(sorted(configs))
 
 def connect_headers(record):
@@ -17,9 +19,14 @@ def connect_headers(record):
     if len(kernels)!=1: return
     linux=kernels[0]
     for c in record['components']:
-        if c['project']!='iproute2' or 'cake_header' in c: continue
+        if c['project']!='iproute2': continue
         def read(repo,*args):
             return subprocess.check_output(['git','-C','../'+repo,*args])
+        if read('iproute2','ls-tree',c['tree'],'tc/q_nss.c'):
+            sched='include/uapi/linux/pkt_sched.h'
+            entry=read('linux','ls-tree',linux['tree'],sched)
+            if entry and b'NSSWRED' in read('linux','show',linux['tree']+':'+sched):
+                c['nss_header']=dict(commit=linux['commit'],path=sched,blob=entry.split()[2].decode())
         if not read('iproute2','ls-tree',c['tree'],'tc/q_cake.c'): continue
         if b'avm/avm_pa/pkt_sched_cake.h' not in read('iproute2','show',c['tree']+':tc/q_cake.c'): continue
         entry=read('linux','ls-tree',linux['tree'],path)

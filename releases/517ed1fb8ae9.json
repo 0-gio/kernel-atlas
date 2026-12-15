@@ -35,6 +35,11 @@
         "commit": "6c05804c8bf717b465b962ddaee463ea901524f8",
         "path": "net/avm_pa/include/uapi/avm/avm_pa/pkt_sched_cake.h",
         "blob": "133a63e706f2a8501c75762da694225319a9f5b8"
+      },
+      "nss_header": {
+        "commit": "6c05804c8bf717b465b962ddaee463ea901524f8",
+        "path": "include/uapi/linux/pkt_sched.h",
+        "blob": "94d2f0f47a4b0cd48ef13c2acde9a4228c52ce62"
       }
     },
     {

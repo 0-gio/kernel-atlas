@@ -105,6 +105,12 @@ iproute2)
         curl -fsSL --retry 3 "https://raw.githubusercontent.com/0-gio/linux/$(get cake_header.commit)/$(get cake_header.path)" -o "$header"
         test "$(git hash-object "$header")" = "$(get cake_header.blob)"
     fi
+    if [[ $(get nss_header) != null ]]; then
+        header=../compat/nss.h
+        curl -fsSL --retry 3 "https://raw.githubusercontent.com/0-gio/linux/$(get nss_header.commit)/$(get nss_header.path)" -o "$header"
+        test "$(git hash-object "$header")" = "$(get nss_header.blob)"
+        sed -i '1i#include "nss.h"' tc/q_nss.c
+    fi
     make -j"$jobs" KERNEL_INCLUDE=/usr/include CC="gcc -fcommon -I$work/compat"
     file=ip/ip
     ;;
