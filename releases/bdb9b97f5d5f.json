@@ -1,0 +1,41 @@
+{
+  "model": "fritzpowerline-1240e",
+  "version": "07.14",
+  "bytes": "435542128",
+  "url": "https://osp.avm.de/fritzpowerline/fritzpowerline-1240e/source-files-FRITZ.Powerline_1240E-hbee-07.14.tar.gz",
+  "sha256": "60fdfcdff67c7b91cad8a5c1041200b9db77f2f6f68cfb3c4db52f2b6b16f787",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL/GPL-gcc.tar.gz!dl/busybox-1.24.2.tar.bz2!busybox-1.24.2",
+      "tree": "25da10f27ff0bd5b3dc429a62fcbf640db85b4be",
+      "version": "1.24.2",
+      "commit": "46c2573f9aff6c42f133d247b6066c7bf97a76c7"
+    },
+    {
+      "project": "linux",
+      "path": "GPL/GPL-kernel.tar.gz!linux",
+      "tree": "0600bae9bb8b396971175ffe3c13627cacddb008",
+      "version": "4.4.60",
+      "commit": "cd609ab43eb9330ed5c37c4b301ffa4a85cb7607"
+    }
+  ],
+  "configs": {
+    "GPL/GPL-gcc.tar.gz!conf/busybox.config.armp6": "04bb2fdbed36138896b68af9c4b6e71752b1ab56f21afc96fc217546b58d82f3",
+    "GPL/GPL-gcc.tar.gz!conf/busybox.config.armp7": "c9b643d20863477447fd691f2004f5aa112e96b7ff3148514ceb5e121bdec7b5",
+    "GPL/GPL-gcc.tar.gz!conf/busybox.config.atomp7": "77d4c319d4f11bfd2548972b3e71fddd760b16b3b0c42d827305c15e98575749",
+    "GPL/GPL-gcc.tar.gz!conf/busybox.config.brcma9": "5c5548c97acaf005fffc86d2e1bd6c08fe96257d2a3ced248d071182adf66eba",
+    "GPL/GPL-gcc.tar.gz!conf/busybox.config.cortexa9": "34218be1af0ee1d2436d345fe72afaf46533d265007c9ee2e52a5e6e5d690c77",
+    "GPL/GPL-gcc.tar.gz!conf/busybox.config.drgfly": "c5badc1015b92cb1b5601b6f1e17db165fdec3b296273669b558d9e37b4987e3",
+    "GPL/GPL-gcc.tar.gz!conf/busybox.config.grx5": "786b2edbe561abb012c13166fd61f0c8d758c2f95fb3585e2f014cb535e3b4b6",
+    "GPL/GPL-gcc.tar.gz!conf/busybox.config.grxB5": "5ada323eb285944f4c67b61437fc10b7e1314840d3019592d8f04407fc2b3c17",
+    "GPL/GPL-gcc.tar.gz!conf/busybox.config.hbee": "7b08aadffcaea4ba978e106cb88761df6e4deaa747f0cf6dafb6eff056e47b3d",
+    "GPL/GPL-gcc.tar.gz!conf/busybox.config.qcaarmv8": "34218be1af0ee1d2436d345fe72afaf46533d265007c9ee2e52a5e6e5d690c77",
+    "GPL/GPL-gcc.tar.gz!conf/busybox.config.scrpn": "990b04da2fc3a06c14fb25505ae2ce82396c0a7210eab3a59712789ee307c604",
+    "GPL/GPL-gcc.tar.gz!conf/busybox.config.scrpn_Fritz_Box_HW238": "5de20732324fbf1ebc6cbc99c34fe2a63f680489390041925f37a2e1e33d6199",
+    "GPL/GPL-gcc.tar.gz!conf/busybox.config.vr9": "f4ddacfb4c5313f6458e063e4a3253f04ee05745fe478a23043e0c117a039fd9",
+    "GPL/GPL-gcc.tar.gz!conf/busybox.config.wasp": "c5badc1015b92cb1b5601b6f1e17db165fdec3b296273669b558d9e37b4987e3",
+    "GPL/GPL-gcc.tar.gz!conf/busybox.config.x86": "c3b6a31f366f8d8cedcb79dc9dcc52ffafea570773b4cbd1f7480c1d23b34e8d"
+  },
+  "atlas_revision": "be692de06ba3d0a2330a6ce21ee60a74002f7737"
+}
