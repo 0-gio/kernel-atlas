@@ -229,10 +229,10 @@ HEADER
         export INC_BRCMDRIVER_PUB_PATH="$PWD/brcm_sdk/bcmdrivers/opensource/include"
     fi
     supplemental_file() {
-        local donor=$1 path=$2 blob=$3
+        local donor=$1 path=$2 blob=$3 output=${4:-$2}
         echo "Supplemental file from 0-gio/linux@$donor/$path"
-        curl -fsSL --retry 4 "https://raw.githubusercontent.com/0-gio/linux/$donor/$path" -o "$path"
-        test "$(git hash-object "$path")" = "$blob"
+        curl -fsSL --retry 4 "https://raw.githubusercontent.com/0-gio/linux/$donor/$path" -o "$output"
+        test "$(git hash-object "$output")" = "$blob"
     }
     # 04.40 and 04.49 share the top-level Makefile and all other 93 scripts.
     if [[ $(get tree) == b126ec25bba482fcf56ae80184173d3fec0c2cd5 ]]; then
@@ -253,6 +253,19 @@ HEADER
         sed 's/__ARMEB__/__MIPSEB__/' arch/arm/lib/gcclib.h > arch/mips/lib/gcclib.h
         echo 'lib-y += ashldi3.o ashrdi3.o lshrdi3.o' >> arch/mips/lib/Makefile
     fi
+    # These three older trees need the same compiler runtime operations,
+    # but predate the portable implementations above. Pin them to AVM 04.49.
+    case "$id" in
+        be53405dc0eb|90b4cf7a97ec|437ed3f7e9b8)
+            donor=cd8bece2b97aeba6083b1ca16e40483cf64687e6
+            supplemental_file "$donor" arch/arm/lib/ashldi3.c b62875cfd8f842fdc85c4e32ee9769b93fef920c arch/mips/lib/ashldi3.c
+            supplemental_file "$donor" arch/arm/lib/ashrdi3.c 9a8600a7543faf8159d029bf5b2dce40c8802852 arch/mips/lib/ashrdi3.c
+            supplemental_file "$donor" arch/arm/lib/lshrdi3.c 3681f49d2b6e24c43c3d4b1670e57f2f50ebb1dd arch/mips/lib/lshrdi3.c
+            supplemental_file "$donor" arch/arm/lib/gcclib.h 8b6dcc656de779c3b2d030f0577238fe59e41954 arch/mips/lib/gcclib.h
+            sed -i 's/__ARMEB__/__MIPSEB__/' arch/mips/lib/gcclib.h
+            sed -i '/^include .*Rules.make/i obj-y += ashldi3.o ashrdi3.o lshrdi3.o' arch/mips/lib/Makefile
+            ;;
+    esac
     cpmac=drivers/net/avm_cpmac
     if [[ $(get version) == 2.6.* && -f $cpmac/init_cpmac ]] && grep -q '^for i in .*Makefile' "$cpmac/init_cpmac"; then
         # This wrapper sets the PHY revision lists and installs driver headers.
@@ -348,6 +361,7 @@ HEADER
         2.4.*)
             sed -i 's/__FILE__ ":"__FUNCTION__, __LINE__/__FILE__, __LINE__/g' include/asm-mips/system.h
             sed -i 's/extern void save_fp(void\*);/extern void save_fp(struct task_struct *);/' arch/mips/kernel/process.c
+            sed -i 's/^extern __inline__ char \*strcpy(/static __inline__ char *strcpy(/' include/asm-mips/string.h
             # GCC no longer accepts casts as assignment targets in get_user.
             sed -i -E '/__get_user_(no)?check\(\(__typeof__/s/\(__typeof__\(\*\(ptr\)\)\)\(x\)/(x)/' include/asm-mips/uaccess.h
             sed -i -E 's/__typeof(_{2})?\(\*\(ptr\)\) __gu_val;/__typeof__(__builtin_choose_expr(sizeof(*(ptr)) == 8, 0ULL, 0UL)) __gu_val;/' include/asm-mips/uaccess.h
