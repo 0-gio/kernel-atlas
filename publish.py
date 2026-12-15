@@ -1,0 +1,45 @@
+"""Create signed local component commits and link them in release records."""
+from extract import ROOT, PROJECTS, git, inventory, Path, json, hashlib, sys
+
+def snapshot(row, c, branch, tree, revision, path):
+    project=c['project']
+    if project not in PROJECTS or git(project,'ls-tree',tree,'.github/workflows'):
+        raise ValueError(path)
+    ref='refs/heads/'+branch
+    old=git(project,'for-each-ref','--format=%(objectname)',ref).decode().strip()
+    msg=(f"AVM {row['model']} {row['version']} · {project} {branch}\n\n"
+         "Synthetic snapshot. Parent records import order only.\n\n"
+         f"Source-URL: {row['url']}\nSource-SHA256: {row['sha256']}\nSource-Path: {path}\n"
+         f"Atlas-Revision: {revision}\nAtlas-Recipe: archives.csv\n")
+    args=['-p',old] if old else []
+    commit=git(project,'commit-tree','-S',tree,*args,input=msg.encode()).decode().strip()
+    git(project,'update-ref',ref,commit,old)
+    return commit
+
+def publish(file,revision):
+    r=json.loads(file.read_text())
+    k=file.stem
+    row=inventory()[k]
+    assert all(r[n]==v for n,v in row.items())
+    target=ROOT/'releases'/file.name
+    if target.exists(): raise ValueError('already recorded '+k)
+    target.parent.mkdir(exist_ok=True)
+    (ROOT/'configs').mkdir(exist_ok=True)
+    r.pop('candidates',None)
+    r['atlas_revision']=revision
+    for digest in r['configs'].values():
+        data=(file.parent/digest).read_bytes()
+        assert hashlib.sha256(data).hexdigest()==digest
+        (ROOT/'configs'/digest).write_bytes(data)
+    for c in r['components']:
+        c['commit']=snapshot(r,c,'imports',c['tree'],revision,c['path'])
+        if 'package' in c:
+            path=c['path'].rsplit('!',1)[0].rsplit('/',1)[0]
+            c['package_commit']=snapshot(r,c,'packages',c['package'],revision,path)
+    target.write_text(json.dumps(r,indent=2)+'\n')
+    print(k,r['model'],r['version'],flush=True)
+
+if __name__=='__main__':
+    revision=git('kernel-atlas','rev-parse','HEAD').decode().strip()
+    for arg in sys.argv[1:]:
+        publish(Path(arg),revision)
