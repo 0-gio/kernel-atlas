@@ -263,7 +263,7 @@ HEADER
         sed -i '/^#define ACONF_DEBUG /a static int ipv6_generate_eui64(u8 *, struct net_device *);' net/ipv6/addrconf.c
     fi
     # Early AVM wrapper directories store Linux-facing headers alongside drivers.
-    for h in drivers/char/avm_{new,power}/linux_avm_*.h drivers/net/avm_cpmac/linux_*.h drivers/char/ubik2/linux_*.h drivers/char/avm_new/linux_{ar7wdt,simple_proc,irq_on}.h drivers/isdn/capi_oslib/linux_*.h drivers/char/avm_net_trace/avm_net_trace*.h; do
+    for h in drivers/char/avm_{new,power}/linux_avm_*.h drivers/net/avm_cpmac/linux_*.h drivers/net/avm_cpmac/include/linux_avmnet.h drivers/char/ubik2/linux_*.h drivers/char/avm_new/linux_{ar7wdt,simple_proc,irq_on}.h drivers/isdn/capi_oslib/linux_*.h drivers/char/avm_net_trace/avm_net_trace*.h; do
         dest=include/linux/$(basename "$h" | sed 's/^linux_//')
         if [[ -f "$h" && ! -e "$dest" ]]; then cp --remove-destination "$h" "$dest"; fi
     done
