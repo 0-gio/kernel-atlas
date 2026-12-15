@@ -1,0 +1,25 @@
+{
+  "model": "fritzbox-3270",
+  "version": "04.86",
+  "bytes": "175543264",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-3270/fritz%20box%20wlan%203270%20source%20files%2004.86.tar.gz",
+  "sha256": "6ee6fd3b20c9df349771af651029924973ac6776acdb38154bd1120ab8847d17",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL/GPL-busybox.tar.gz!busybox-1.8.2.tar.bz2!busybox-1.8.2",
+      "tree": "07c0fa542020ae7f25e8b00ef109d046743ca7d9",
+      "version": "1.8.2",
+      "commit": "850636130d0d9fc3f225c218ea425b6b981b7ed2"
+    },
+    {
+      "project": "linux",
+      "path": "GPL/GPL-kernel.tar.gz!linux-2.6.19.2",
+      "tree": "b5312d15b54134cf10d13ece090a1a4ddaa0d2cd",
+      "version": "2.6.19",
+      "commit": "92d14944928022307aa7be197a22554eb29b0213"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "0b1bae30f7fcd1d07a52840ca5487e3465769d45"
+}

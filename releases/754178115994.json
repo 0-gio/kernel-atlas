@@ -1,0 +1,37 @@
+{
+  "model": "fritzbox-7390",
+  "version": "05.50",
+  "bytes": "401006141",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-7390/fritz_box_fon_wlan_7390_source_files.05.50.tar.gz",
+  "sha256": "07e2fd02e5f4ea63ea9552b23205ef61646f175848e7ee8df597a7e8771e2cc8",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL/GPL-gcc.tar.gz!dl/busybox-1.19.3.tar.bz2!busybox-1.19.3",
+      "tree": "6044a3e180389e63c55173f5018bf2ddaa195cd6",
+      "version": "1.19.3",
+      "commit": "f41c366eb3f14811143f10df09dcf3a264733cf9"
+    },
+    {
+      "project": "linux",
+      "path": "GPL/GPL-release_kernel.tar.gz!linux-2.6.28",
+      "tree": "ab791593285e3da23d574c9baeeeaec18114208e",
+      "version": "2.6.28",
+      "commit": "58af70055b7f91994b99588fdc44251b4a1bc7e9"
+    }
+  ],
+  "configs": {
+    "GPL/GPL-gcc.tar.gz!busybox.config.ar10": "f6b8e2547b78bccb31b9181432dc9a1aa8d1f5d51261ab57ebf267de4d89885e",
+    "GPL/GPL-gcc.tar.gz!busybox.config.ar9": "f6b8e2547b78bccb31b9181432dc9a1aa8d1f5d51261ab57ebf267de4d89885e",
+    "GPL/GPL-gcc.tar.gz!busybox.config.arm1176": "97bcd186b93b705e2886c981ae267d1e0040769eea25bcf406689217c0ba366f",
+    "GPL/GPL-gcc.tar.gz!busybox.config.iks": "66d05b5d21b5227b5c748c593174c55ea4af5b866b8b0c7f38ab39c47abd8448",
+    "GPL/GPL-gcc.tar.gz!busybox.config.iks34": "f2cb221bad60ae3175a7e7fbddc8b3f617d7d105fc9dddc821feed4fd3aa60f6",
+    "GPL/GPL-gcc.tar.gz!busybox.config.scrpn": "a7e699c831acdff3c306d81abcb2561c8acc3a347d4f79437b6b1ad9814aa514",
+    "GPL/GPL-gcc.tar.gz!busybox.config.ur8": "3ec6d2f6ece893ab34f0a254634645c07c587c64641e8f3510c26d12ede355a3",
+    "GPL/GPL-gcc.tar.gz!busybox.config.virian": "cc570acccb089ae51374ca6c74c954ce7e1d81911da132d98c70cd4ed8eaac58",
+    "GPL/GPL-gcc.tar.gz!busybox.config.vr9": "f6b8e2547b78bccb31b9181432dc9a1aa8d1f5d51261ab57ebf267de4d89885e",
+    "GPL/GPL-gcc.tar.gz!busybox.config.wasp": "a7e699c831acdff3c306d81abcb2561c8acc3a347d4f79437b6b1ad9814aa514",
+    "GPL/GPL-gcc.tar.gz!busybox.config.x86": "73b469e9f96e29fed29719316d8e8d310f9514ca55335855d786afe64f703583"
+  },
+  "atlas_revision": "0b1bae30f7fcd1d07a52840ca5487e3465769d45"
+}

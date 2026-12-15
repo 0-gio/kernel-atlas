@@ -1,0 +1,18 @@
+{
+  "model": "fritzbox-7390",
+  "version": "05.01",
+  "bytes": "73379071",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-7390/fritz_box_fon_wlan_7390_source_files.05.01.tar.gz",
+  "sha256": "0c8b1feac5f6a9f40d6354c1edb1218ead7213ee03afc18cecab8fbb158686ab",
+  "components": [
+    {
+      "project": "linux",
+      "path": "linux-2.6.28",
+      "tree": "49522ae27614814056ab16eda4b367f584a51ca3",
+      "version": "2.6.28",
+      "commit": "304375b0e94b94773b5a28384ef35ca395dba0d7"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "0b1bae30f7fcd1d07a52840ca5487e3465769d45"
+}

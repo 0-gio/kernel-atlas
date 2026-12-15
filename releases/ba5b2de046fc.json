@@ -1,0 +1,82 @@
+{
+  "model": "fritzbox-7270-v3",
+  "version": "05.21",
+  "bytes": "944406021",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-7270-v3/fritzbox7270-source-files-05.21.tar.gz",
+  "sha256": "b2108b18cb79b663535f1f260ba62b5dfbe45781f5a1ad61a7b349444ef9b81b",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL/GPL-gcc.tar.gz!dl/busybox-1.16.0.tar.bz2!busybox-1.16.0",
+      "tree": "e44b68c54915a3438038056d836b98bb40428cfa",
+      "version": "1.16.0",
+      "commit": "bddc21d32e8f684ea0051c2b0ac71f0d8225cdc7"
+    },
+    {
+      "project": "busybox",
+      "path": "GPL/GPL-gcc.tar.gz!dl/busybox-1.16.1.tar.bz2!busybox-1.16.1",
+      "tree": "922928fdb79cbdb6a02ffbeab7948c03ad501656",
+      "version": "1.16.1",
+      "commit": "a1a1da02dd697e91c4763120b7b5b5b4f1f8398c"
+    },
+    {
+      "project": "busybox",
+      "path": "GPL/GPL-gcc.tar.gz!dl/busybox-1.16.2.tar.bz2!busybox-1.16.2",
+      "tree": "8a76c2d0480d11247536831f8acefd694ea5a96e",
+      "version": "1.16.2",
+      "commit": "e5494e18c7ada1d5ca4318c63bdb98f46e523adf"
+    },
+    {
+      "project": "busybox",
+      "path": "GPL/GPL-gcc.tar.gz!dl/busybox-1.18.5.tar.bz2!busybox-1.18.5",
+      "tree": "17148ca59e5b221bcd0dda72023c6ac4748e93f4",
+      "version": "1.18.5",
+      "commit": "f2e4c42e1adda69ae6ad51f2c88e993f2a9d6766"
+    },
+    {
+      "project": "linux",
+      "path": "GPL/GPL-gcc.tar.gz!dl/linux-2.6.28.tar.gz!linux-2.6.28",
+      "tree": "7e6a0ed855943ad95a70906da72e5fdc9ecbe3a8",
+      "version": "2.6.28",
+      "commit": "1516faa1fe83738bceb120adfe17fe7dce082847"
+    },
+    {
+      "project": "linux",
+      "path": "GPL/GPL-gcc.tar.gz!dl/linux-ar9-2.6.32.41.tar.gz!linux-2.6.32",
+      "tree": "aa3cd949d6e81c8a03dc5b71cbf96e576e6c0bb8",
+      "version": "2.6.32",
+      "commit": "01b48433e709123bcd3bd2dd57b2e3a8b91abc15"
+    },
+    {
+      "project": "linux",
+      "path": "GPL/GPL-gcc.tar.gz!dl/linux-ur8-2.6.32.41.tar.gz!linux-2.6.32",
+      "tree": "55b1ccb57c548aa43ceb7501e05fc26d766c629b",
+      "version": "2.6.32",
+      "commit": "a70616ec2dd5865d15581906edb39f3b33feb555"
+    },
+    {
+      "project": "linux",
+      "path": "GPL/GPL-gcc.tar.gz!dl/linux-vr9-2.6.32.41.tar.gz!linux-2.6.32",
+      "tree": "709029cf05f849aeaf51c44a609e5fd6b408815a",
+      "version": "2.6.32",
+      "commit": "a4fcd94de81cef84b3f9530b0eec002c3318ee3c"
+    },
+    {
+      "project": "linux",
+      "path": "GPL/GPL-release_kernel.tar.gz!linux-2.6.32",
+      "tree": "381d007817f24359e8cfe8668684a1da40426120",
+      "version": "2.6.32",
+      "commit": "5f36b4d21329ff44571fa33a118e0d489f39443e"
+    }
+  ],
+  "configs": {
+    "GPL/GPL-gcc.tar.gz!busybox.config.ar9": "83c979fca81c1ea6afde4732020b55de8bf67e94812cf283125d50db3bc0c338",
+    "GPL/GPL-gcc.tar.gz!busybox.config.arm1176": "4a6ef4457ad544972374811ad501f827b04db0723e5a637077ee8d72c2565bc5",
+    "GPL/GPL-gcc.tar.gz!busybox.config.iks": "83c979fca81c1ea6afde4732020b55de8bf67e94812cf283125d50db3bc0c338",
+    "GPL/GPL-gcc.tar.gz!busybox.config.ur8": "3734da75c4673e4da98d3d2559bb78435611df6c075e2c6ba8b7ca867a5038f4",
+    "GPL/GPL-gcc.tar.gz!busybox.config.virian": "83c979fca81c1ea6afde4732020b55de8bf67e94812cf283125d50db3bc0c338",
+    "GPL/GPL-gcc.tar.gz!busybox.config.vr9": "4a6ef4457ad544972374811ad501f827b04db0723e5a637077ee8d72c2565bc5",
+    "GPL/GPL-gcc.tar.gz!busybox.config.wasp": "83c979fca81c1ea6afde4732020b55de8bf67e94812cf283125d50db3bc0c338"
+  },
+  "atlas_revision": "0b1bae30f7fcd1d07a52840ca5487e3465769d45"
+}

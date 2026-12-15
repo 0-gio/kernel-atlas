@@ -1,0 +1,38 @@
+{
+  "model": "fritzbox-7360-sl",
+  "version": "05.08",
+  "bytes": "294437348",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-7360-sl/source-files-FRITZ.Box_Fon_WLAN_7360_SL.AnnexB-05.08.tar.gz",
+  "sha256": "d1394c40088af9e0abcb2db6215309f2b7ef75ca335d35b2c693b87ff45bb5c2",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL/GPL-gcc.tar.gz!dl/busybox-1.16.0.tar.bz2!busybox-1.16.0",
+      "tree": "e44b68c54915a3438038056d836b98bb40428cfa",
+      "version": "1.16.0",
+      "commit": "8e9d9de47856148062f631cdcbd20e6d0cfe46fe"
+    },
+    {
+      "project": "linux",
+      "path": "GPL/GPL-gcc.tar.gz!dl/linux-2.6.32.9.tar.bz2!linux-2.6.32.9",
+      "tree": "6efe6a7d82dc44272b9a2e565a2ce18fd1355985",
+      "version": "2.6.32",
+      "commit": "be70164dd7042989df85375fd3989bc69c189809"
+    },
+    {
+      "project": "linux",
+      "path": "GPL/GPL-release_kernel.tar.gz!linux-2.6.28",
+      "tree": "1ef7483ba3740428f82a45ef5a74c3b4b697d577",
+      "version": "2.6.28",
+      "commit": "926e771353ae8eb59b461632839dec240e5c485c"
+    }
+  ],
+  "configs": {
+    "GPL/GPL-gcc.tar.gz!busybox.config.ar9": "7dc897d1de6a9dfcbde514e4cdec58ee064969fd8a6342dc617135311d6ad687",
+    "GPL/GPL-gcc.tar.gz!busybox.config.arm1176": "60faffd3c9ee1df37b4b1d951dc3d6695b84f5d4d29fc22842c368c7b57ba7b0",
+    "GPL/GPL-gcc.tar.gz!busybox.config.ur8": "7dc897d1de6a9dfcbde514e4cdec58ee064969fd8a6342dc617135311d6ad687",
+    "GPL/GPL-gcc.tar.gz!busybox.config.virian": "ee38223e62fb952ed5d2303cb334fb4515fde96eb0b7946e2bf4a1e295174046",
+    "GPL/GPL-gcc.tar.gz!busybox.config.vr9": "7dc897d1de6a9dfcbde514e4cdec58ee064969fd8a6342dc617135311d6ad687"
+  },
+  "atlas_revision": "0b1bae30f7fcd1d07a52840ca5487e3465769d45"
+}
