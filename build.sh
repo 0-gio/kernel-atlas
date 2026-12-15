@@ -42,7 +42,16 @@ config() {
 jobs=$(nproc)
 case "$project" in
 linux)
+    vars=.kernelvariables.avm
+    if [[ ! -s "$vars" ]]; then vars=.kernelvariables; fi
     if [[ -f .config.avm ]]; then cp .config.avm .config
+    elif [[ -s "$vars" ]] && grep -q '^export AVM_KCONFIG_CONFIG =' "$vars"; then
+        selected=$(sed -nE 's|^export AVM_KCONFIG_CONFIG = .*/(linux-[a-zA-Z0-9._-]+)$|\1|p' "$vars")
+        echo "Using avm/conf/$selected"
+        cp "avm/conf/$selected" .config
+    elif [[ $(get path) == */realtek_sdk/* && ! -s .config ]]; then
+        echo 'Secondary Realtek tree. Using MIPS defconfig for a generic compilation check.'
+        make ARCH=mips HOSTCFLAGS="-O2 -fcommon" defconfig
     elif [[ ! -s .config && -d avm/conf ]]; then
         files=(avm/conf/linux-*)
         test "${#files[@]}" = 1
@@ -92,6 +101,13 @@ HEADER
     if grep -qx CONFIG_CPU_MIPS_74K=y .config; then
         export KCFLAGS="${KCFLAGS:-} -march=74kc" KAFLAGS="${KAFLAGS:-} -march=74kc"
     fi
+    export FRITZ_BOX_BUILD_DIR="$work" KERNEL_BUILD=output INSTALL_MOD_PATH="$work/out"
+    if [[ -f drivers/net/avm_cpmac/Makefile ]]; then
+        sed -i '/^extra-y.*cpmacconfig/d' drivers/net/avm_cpmac/Makefile
+    fi
+    if [[ -f drivers/char/arht/arht_serdes.c ]]; then
+        export KCFLAGS="${KCFLAGS:-} -Wno-error=sizeof-pointer-memaccess"
+    fi
     # These are separately installed userspace programs requiring a libc.
     if [[ -f drivers/block/compcache/Makefile ]]; then
         sed -i '/^extra-y.*rzscontrol/d' drivers/block/compcache/Makefile
@@ -108,6 +124,7 @@ HEADER
             if grep -qx CONFIG_ISDN_CAPI_FCCLASSIC=m .config; then
                 sed -i '/^mod-subdirs/s/ fcclassic//g' drivers/isdn/Makefile
             fi
+            sed -i '/^ALL_SUB_DIRS.*:=/s/$(subdir-m) $(subdir-n) $(subdir-)//' Rules.make
             kmake dep "${modules[@]}" ;;
         2.6.*) kmake oldconfig < <(yes '');;
         *) kmake olddefconfig ;;
@@ -117,6 +134,8 @@ HEADER
     ;;
 busybox)
     export CROSS= CROSS_COMPILE=
+    if [[ -f shell/shell_common.c ]]; then sed -i '1i#include <sys/resource.h>' shell/shell_common.c; fi
+    if [[ -f libbb/printf.c ]]; then sed -i 's/defined(_STDIO_USES_IOSTREAM)/defined(_IO_ERR_SEEN)/' libbb/printf.c; fi
     if [[ -f libbb/procps.c ]]; then
         # The host runner uses 4 KiB pages.
         sed -i 's|^#include <asm/page.h>|#define PAGE_SHIFT 12|' libbb/procps.c
@@ -136,7 +155,9 @@ busybox)
     fi
     if [[ -f miscutils/time.c ]]; then sed -i '1i#include <sys/resource.h>' miscutils/time.c; fi
     if [[ $(jq -r .url "$record") == *-iks34.tar* ]]; then config 'busybox.config.iks34$'; fi
-    if config 'busybox.config' || [[ -s .config ]]; then
+    if [[ $(get path) == */realtek_sdk/* && ! -s .config ]]; then
+        make defconfig
+    elif config 'buildroot/busybox.config' || config 'busybox.config' || [[ -s .config ]]; then
         sed -i 's/^CONFIG_EXTRA_CFLAGS=.*/CONFIG_EXTRA_CFLAGS=""/' .config
         if [[ -f Rules.mak ]]; then
             # This early insmod implementation does not support x86-64.
@@ -148,14 +169,23 @@ busybox)
         echo 'No unique external configuration. Using host defconfig.'
         make defconfig
     fi
+    sed -i 's/^CONFIG_EXTRA_CFLAGS=.*/CONFIG_EXTRA_CFLAGS=""/' .config
     if grep -qx CONFIG_FEATURE_INETD_RPC=y .config && [[ -f Makefile.flags ]]; then
         echo 'CFLAGS += -I/usr/include/tirpc' >> Makefile.flags
         echo 'LDLIBS += tirpc' >> Makefile.flags
+    fi
+    if [[ -f networking/tc.c ]] && grep -q '^CONFIG_TC=y' .config && ! grep -q 'ifdef TCA_CBQ' networking/tc.c; then
+        # CBQ was removed from the runner's headers. Omit the old host tc applet.
+        sed -i 's/^CONFIG_TC=y/# CONFIG_TC is not set/' .config
+        make oldconfig < <(yes '')
     fi
     make -s -j"$jobs" EXTRA_CFLAGS=-fcommon
     file=busybox
     ;;
 iproute2)
+    if [[ -f ip/iptunnel.c ]] && grep -q '^#include <linux/if_tunnel.h>' ip/iptunnel.c; then
+        sed -i '/#include <netinet\/ip.h>/d' ip/iptunnel.c
+    fi
     if [[ -f tc/tc_core.c ]] && grep -q UINT16_MAX tc/tc_core.c; then sed -i "1i#include <stdint.h>" tc/tc_core.c; fi
     # Recent host headers removed CBQ. Prefer the bundled scheduler API.
     mkdir -p ../compat/linux

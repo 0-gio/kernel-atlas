@@ -16,6 +16,8 @@ def connect_headers(record):
     # q_cake.c includes this interface from AVM's kernel, when present.
     path='net/avm_pa/include/uapi/avm/avm_pa/pkt_sched_cake.h'
     kernels=[c for c in record['components'] if c['project']=='linux']
+    if len(kernels)>1:
+        kernels=[c for c in kernels if c['path']=='sources/kernel/linux']
     if len(kernels)!=1: return
     linux=kernels[0]
     for c in record['components']:
