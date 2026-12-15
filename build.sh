@@ -72,7 +72,7 @@ linux)
         selected=$(sed -nE 's|^export (AVM_)?KCONFIG_CONFIG = .*/(linux-[a-zA-Z0-9._-]+)$|\2|p' "$vars")
         echo "Using avm/conf/$selected"
         cp "avm/conf/$selected" .config
-    elif [[ $(get path) == *'!dl/linux-'* && ! -s .config ]]; then
+    elif [[ ( $(get path) == *'!dl/linux-'* || $(get path) == *'!dl/linux/linux-'* ) && ! -s .config ]]; then
         echo 'Toolchain input. Using a generic Malta configuration for a separate check.'
         make ARCH=mips HOSTCFLAGS="-O2 -fcommon" malta_defconfig
     elif [[ ! -s .config && -f arch/arm/configs/bcm963138_defconfig && -f Kconfig.bcm ]]; then
@@ -173,12 +173,27 @@ HEADER
     if [[ -f arch/mips/Makefile ]]; then
         sed -i -E 's/(^|[[:space:]])-Werror([[:space:]]|$)/\1\2/g; s/-Werror-implicit-function-declaration/-Wimplicit-function-declaration/g' Makefile arch/mips/Makefile
     fi
+    for sub in capi_codec avm_dect; do
+        if [[ -f drivers/isdn/Kconfig && ! -f drivers/isdn/$sub/Kconfig ]] && ! grep -Ei "^CONFIG_.*${sub}.*=y" .config; then
+            sed -i "\\|^[[:space:]]*source \"drivers/isdn/$sub/Kconfig\"|d" drivers/isdn/Kconfig
+        fi
+    done
+    switch=drivers/net/avm_cpmac/switch/ifx/common/swi_ifx_common
+    if [[ -f $switch.c && -f $switch.h ]]; then
+        # The exported function is called from other translation units.
+        sed -i 's/^inline int avm_dev_to_mac_nr(/int avm_dev_to_mac_nr(/' "$switch.c" "$switch.h"
+    fi
+    for dir in drivers/net/avm_cpmac drivers/mtd/nand arch/mips/kernel; do
+        if [[ -d $dir ]]; then
+            find "$dir" -type f -name Makefile -exec sed -i -E 's/(^|[[:space:]])-Werror([[:space:]]|$)/\1\2/g' {} +
+        fi
+    done
     # Early AVM wrapper directories store Linux-facing headers alongside drivers.
-    for h in drivers/char/avm_{new,power}/linux_avm_*.h drivers/net/avm_cpmac/linux_avm_cpmac.h; do
+    for h in drivers/char/avm_{new,power}/linux_avm_*.h drivers/net/avm_cpmac/linux_avm_cpmac.h drivers/char/avm_new/linux_ar7wdt.h drivers/isdn/capi_oslib/linux_zugriff.h; do
         dest=include/linux/$(basename "$h" | sed 's/^linux_//')
         if [[ -f "$h" && ! -e "$dest" ]]; then cp --remove-destination "$h" "$dest"; fi
     done
-    for d in drivers/char/avm_new drivers/char/avm_power; do
+    for d in drivers/char/avm_new drivers/char/avm_power drivers/char/Piglet_noemif; do
         if [[ -f "$d/Makefile.26" && ! -e "$d/Makefile" && $(get version) == 2.6.* ]]; then
             cp --remove-destination "$d/Makefile.26" "$d/Makefile"
         fi
@@ -278,15 +293,16 @@ busybox)
         make defconfig
     elif config 'buildroot/busybox.config' || config 'busybox.config' || [[ -s .config ]]; then
         sed -i -E 's/^(CONFIG_EXTRA_(CFLAGS|LDFLAGS))=.*/\1=""/' .config
-        if [[ -f Rules.mak ]]; then
-            # This early insmod implementation does not support x86-64.
-            sed -i -E 's/^(CONFIG_(INSMOD|RMMOD|LSMOD|FEATURE_QUERY_MODULE_INTERFACE))=y/# \1 is not set/' .config
-        fi
         sed -i -E 's/^((CONFIG_)?CROSS_COMPILER_PREFIX)=.*/\1=""/' .config
         make oldconfig < <(yes '')
     else
         echo 'No unique external configuration. Using host defconfig.'
         make defconfig
+    fi
+    if [[ -f Rules.mak ]]; then
+        # This early insmod implementation does not support x86-64.
+        sed -i -E 's/^(CONFIG_(INSMOD|RMMOD|LSMOD|FEATURE_QUERY_MODULE_INTERFACE))=y/# \1 is not set/' .config
+        make oldconfig < <(yes '')
     fi
     sed -i -E 's/^(CONFIG_EXTRA_(CFLAGS|LDFLAGS))=.*/\1=""/' .config
     if grep -qx CONFIG_FEATURE_INETD_RPC=y .config && [[ -f Makefile.flags ]]; then
@@ -305,7 +321,9 @@ busybox)
     if [[ -f Rules.mak ]] && grep -q '^include/bb_config.h:' Makefile; then
         make SHELL=/bin/bash include/bb_config.h
     fi
-    make -s SHELL=/bin/bash -j"$jobs" EXTRA_CFLAGS="-fcommon -U_FORTIFY_SOURCE"
+    flags="-fcommon -U_FORTIFY_SOURCE"
+    if [[ $(get version) == 1.8.2 ]]; then flags+=" -include netinet/in.h"; fi
+    make -s SHELL=/bin/bash -j"$jobs" EXTRA_CFLAGS="$flags"
     file=busybox
     ;;
 iproute2)
@@ -314,6 +332,7 @@ iproute2)
         cp Makefile.iproute Makefile
         sed -i 's|-I../include|-idirafter ../include|g' Makefile
         export SUBDIRS="lib ip tc"
+        if [[ -f configure ]] && grep -q 'config.mk' configure; then bash configure; fi
     fi
     if [[ -f ip/iptunnel.c ]] && grep -q '^#include <linux/if_tunnel.h>' ip/iptunnel.c; then
         sed -i '/#include <netinet\/ip.h>/d' ip/iptunnel.c
@@ -343,6 +362,10 @@ iproute2)
     if grep -q '^all: config.mk' Makefile && ! grep -q '^config.mk:' Makefile; then
         sed -i 's|-I../include|-idirafter ../include|g' Makefile.iproute
         bash configure
+    fi
+    # Host headers no longer export the kernel-private net_device_stats.
+    if [[ -f misc/ifstat.c ]] && grep -q 'struct net_device_stats' misc/ifstat.c; then
+        sed -i -E '/^SUBDIRS=.* ip tc /s/ misc / /' Makefile
     fi
     make -j"$jobs" KERNEL_INCLUDE=/usr/include EXTRA_INCLUDE_FLAGS="-fcommon -I$work/compat" CC="gcc -fcommon -I$work/compat"
     if [[ -s ip/ip ]]; then file=ip/ip

@@ -21,7 +21,10 @@ if delay.is_file() and not delay.is_symlink():
     text=delay.read_bytes().decode('latin1')
     # GCC removed the h constraint. Compute the high word of the same
     # unsigned product when building a 32-bit target.
-    start=text.find('if (sizeof(long) == 4)')
+    func=text.find('void __udelay(')
+    start=text.find('if (sizeof(long) == 4)',func)
+    if start<0 and func>=0:
+        start=text.find('__asm__("multu',func)
     end=text.find('__delay(usecs);',start)
     region=text[start:end]
     if start>=0 and end>start and len(region)<650 and '"=h" (usecs)' in region and 'multu' in region and '"r" (lpj)' in region:
