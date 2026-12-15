@@ -2,6 +2,7 @@
 
 Read the [mission](MISSION.md) and browse the [AVM inventory](archives.csv).
 Browse [CI results](RESULTS.md) or download the [source and job index](results.csv).
+The [Linux triage](TRIAGE.md) lists fixes, remaining blockers and extra source files used by CI.
 Each [release record](releases) links the archive to commits in the component repositories.
 An inventory entry alone says only that AVM listed the file. Versions are filename hints.
 A missing component means the extractor did not identify a full source tree.

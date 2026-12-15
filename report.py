@@ -88,6 +88,9 @@ if __name__=='__main__':
              'adapt compiler flags or disable obsolete host applets. '
              'The linked source snapshots preserve the vendor files before CI adjustments.')
         line()
+        line('See the [Linux triage](TRIAGE.md) for known gaps, including the '
+             '[additional inputs for early kernels](TRIAGE.md#additional-build-inputs).')
+        line()
         line('## Publication issues')
         for model,version,k,r in records:
             if 'issue' in r:line(f"- [{model} {version}](releases/{k}.json) — {r['issue']}")

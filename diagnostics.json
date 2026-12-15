@@ -58,5 +58,13 @@
   "152536983156": "Period over which RT task cpu usage is measured (in us) (BCM_SCHED_RT_PERIOD) [] (NEW) aborted!",
   "152536983186": "scripts/Makefile.build:17: drivers/block/virtual_fat/Makefile: No such file or directory",
   "152536983204": "scripts/Makefile.build:17: drivers/block/virtual_fat/Makefile: No such file or directory",
-  "152536983386": "scripts/Makefile.build:17: fusiv_src/Makefile: No such file or directory"
+  "152536983386": "scripts/Makefile.build:17: fusiv_src/Makefile: No such file or directory",
+  "152586026694": "drivers/atm/ifxmips_atm/ifxmips_atm_core.c:(.devinit.text+0x25ac): undefined reference to `ifx_mei_atm_showtime_check'",
+  "152587991026": "make[3]: *** No rule to make target 'drivers/net/avm_cpmac/cpmac_product_conf.o', needed by 'drivers/net/avm_cpmac/avm_cpmac.o'.  Stop.",
+  "152588920584": "make[3]: *** No rule to make target 'drivers/net/avm_cpmac/cpmac_product_conf.o', needed by 'drivers/net/avm_cpmac/avm_cpmac.o'.  Stop.",
+  "152594390380": "mips-linux-ld: cannot find drivers/dsl/built-in.o: No such file or directory",
+  "152594390463": "mips-linux-ld: cannot find drivers/dsl/built-in.o: No such file or directory",
+  "152594390506": ": cannot find drivers/dsl/built-in.o: No such file or directory",
+  "152594390615": "mips-linux-ld: cannot find drivers/dsl/built-in.o: No such file or directory",
+  "152594390952": "mips-linux-ld: cannot find drivers/dsl/built-in.o: No such file or directory"
 }
