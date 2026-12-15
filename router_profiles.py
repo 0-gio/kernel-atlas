@@ -32,7 +32,7 @@ def profiles(record):
             if 'profile' in c:continue
             chip=record['chips'][0]
             if record['vendor']=='Google':options=['arm/ipq4019_gale_defconfig']
-            elif '/ap136/' in c['path']:options=['mips/ap136_defconfig']
+            elif '/ap136/' in c['path']:options=['mips/ap136_defconfig','mips/ap136_IPV6_defconfig']
             elif chip.startswith('IPQ'):
                 options=['arm/qcom_defconfig','arm/multi_v7_defconfig']
                 if chip.startswith(('IPQ50','IPQ80')):options.insert(0,'arm64/defconfig')
@@ -54,7 +54,14 @@ def profiles(record):
                 c['profile']='mt7621_mp'
             else:
                 files=read('ls-tree','--name-only',tree).splitlines()
-                c['profile']=next(f for f in ('config_n800hp','config_acrh26','config_ac85p','config_ac85u','config_ac65u')
-                     if f in files and f[7:] in record['model'].lower().replace('-','')) if k!='37b5f2f254f2' else 'config_ac85p'
-                if k=='37b5f2f254f2':
-                    c['note']='No AC65P selection. Using the SDK AC85P reference board.'
+                configs=[f for f in ('config_n800hp','config_acrh26','config_ac85p','config_ac85u','config_ac65u')
+                         if f in files]
+                product=record['model'].lower().replace('-','')
+                match=next((f for f in configs if f[7:] in product),None)
+                if match:
+                    c['profile']=match
+                elif 'config_ac85p' in configs:
+                    c['profile']='config_ac85p'
+                    c['note']='No matching product selection. Using the SDK AC85P reference board.'
+                else:
+                    raise ValueError((k,c['path'],'no U-Boot configuration'))

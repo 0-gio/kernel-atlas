@@ -51,7 +51,9 @@ if [[ $(jq -r .vendor "$record") != null ]]; then
         linux) rm -f vmlinux .tmp_vmlinux* System.map ;;
         u-boot) rm -f u-boot ;;
         busybox) rm -f busybox busybox_unstripped ;;
-        iproute2) rm -f ip/ip tc/tc ;;
+        iproute2)
+            rm -f ip/ip tc/tc
+            find . -type f \( -name '*.o' -o -name '*.a' \) -delete ;;
     esac
 fi
 config() {
@@ -99,10 +101,24 @@ u-boot)
         # Both macros are identical constants on the reference board.
         sed -i '/CONFIG_ENV_SIZE = CONFIG_ENV_SIZE_MAX;/d' common/cmd_nvedit.c
     fi
+    if [[ $board == ap136_config || $board == ap135_hnat_config ]]; then
+        # Vendor makefiles require an explicit choice to link board955x/extra.o.
+        export COMPRESSED_UBOOT=0
+        sed -i '/^\.depend *: *CC *=/d' config.mk
+    fi
     if [[ -f mkconfig ]]; then chmod +x mkconfig; fi
     if [[ $board == config_* ]]; then
         [[ $board =~ ^config_[a-z0-9_]+$ ]]
         cp "$board" .config
+        # The old Menuconfig writes this header only on interactive save.
+        awk -F= '
+            BEGIN {print "#define AUTOCONF_INCLUDED"}
+            /^[A-Za-z_][A-Za-z_0-9]*=/ {
+                v=substr($0,length($1)+2)
+                if (v=="y") v=1
+                else if ($1=="DDR_CHIP") v="\"" v "\""
+                print "#define", $1, v
+            }' .config > autoconf.h
     elif [[ $board == mt7621_mp ]]; then
         export MT7621_MP=y
     elif [[ $board != shipped ]]; then
@@ -185,7 +201,21 @@ linux)
     elif grep -qx CONFIG_X86_64=y .config; then arch=x86; target=x86_64-linux
     elif grep -Eq '^CONFIG_(X86|X86_32)=y' .config; then arch=x86; target=i386-linux
     else echo 'Unknown architecture'; exit 1; fi
+    if [[ ${profile:-} == config_base && -f ralink/Kconfig.misc ]] &&
+        grep -q '^config  *DUAL_TRX' ralink/Kconfig.misc &&
+        grep -qs 'TRX_FIRMWARE_SIZE' drivers/mtd/nand/mtk_nand.c; then
+        echo 'Compile the dual-image variant required by the ASUS NAND source'
+        echo CONFIG_DUAL_TRX=y >> .config
+    fi
     case "$(get tree)" in
+        f96f2d2*)
+            # The IRQ flags are used outside the multi-CPU conditional.
+            sed -i '/^void skb_recycler_print_all_lists(void)/,/^}/ {
+                /^\s*unsigned long flags;$/d
+                /^\s*int cpu;$/a\    unsigned long flags;
+            }' net/core/skbuff_recycle.c ;;
+        7fabf32*) echo CONFIG_SERIAL_8250=y >> .config ;;
+        80c3d6d*) echo '# CONFIG_RALINK_GPIO is not set' >> .config ;;
         0499c80*)
             # The Malta build has no flattened device tree.
             sed -i '/^static int __init fdt_early/i#ifdef CONFIG_OF_FLATTREE
@@ -204,6 +234,9 @@ linux)
             legacy_mpfr
             ;;
     esac
+    if [[ $arch == arm64 && $(get version) == 4.4.60 && $(get profile) != null ]]; then
+        sed -i -E '/^KBUILD_CFLAGS_KERNEL[[:space:]]*\+= -Werror$/d' arch/arm64/Makefile
+    fi
     install_compiler
     # GNU make 3.82+ rejects recipes combining pattern and explicit targets.
     sed -i -e 's/^config %config:/%config:/' -e 's|^/ %/:|%/:|' Makefile
@@ -518,7 +551,7 @@ busybox)
         # Rebuild bundled host programs using the runner compiler.
         rm -f scripts/config/conf scripts/config/*.o
     fi
-    if [[ $id == 0fb1b858bcdd || $id == 27400f5cc9a6 ]] && [[ -s .config ]]; then
+    if [[ $id == 0fb1b858bcdd || $id == 27400f5cc9a6 || $id == 2c2cd71e921f ]] && [[ -s .config ]]; then
         echo 'Omit DHCP applets requiring external TP-Link logging libraries'
         sed -i -E 's/^(CONFIG_UDHCP[CSD][A-Z_]*)=y/# \1 is not set/' .config
     fi
