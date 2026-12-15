@@ -1,0 +1,53 @@
+{
+  "model": "fritzrepeater-1200-ax",
+  "version": "08.25",
+  "bytes": "785346904",
+  "url": "https://osp.avm.de/fritzwlan/fritzrepeater-1200-ax/source-files-FRITZ.Repeater_1200_AX-08.25.tar.gz",
+  "sha256": "b8cc2c2f23516e1ab83b98878170e047012df2b7b8375a41575c1258eea0c2dc",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "sources/busybox-1.36.1/busybox-1.36.1.tar.bz2!busybox-1.36.1",
+      "tree": "23cec2160ba50ef104ec6212dfd5a62f8147d7cb",
+      "version": "1.36.1",
+      "package": "20af481cd121ea7ccb9bb90942e18a7314b58398",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-libbb-sockaddr2str-ensure-only-printable-characters-.patch",
+        "0004-nslookup-sanitize-all-printed-strings-with-printable.patch",
+        "0005-seedrng-fix-for-glibc-2.24-not-providing-getrandom.patch",
+        "0006-avm-telnetd.patch",
+        "0006-seedrng-fix-for-glibc-2.24-not-providing-random-head.patch",
+        "0007-seedrng-fix-getrandom-detection-for-non-glibc-libc.patch",
+        "0007-sysctl-ignore-EIO-of-stable_secret-below-proc-sys-ne.patch",
+        "0008-shell-fix-SIGWINCH-and-SIGCHLD-in-hush-interrupting-.patch"
+      ],
+      "commit": "a33838d7ad1c75d11c24cba38c0be0b2840da4f8",
+      "package_commit": "fd3adbd123370da4c6bd05ecbade05bb71ae728a"
+    },
+    {
+      "project": "iproute2",
+      "path": "sources/iproute2",
+      "tree": "6ac51741400c2ef91c2df377779d72fb63cf8d1b",
+      "commit": "5cc3c90c9654db8ee8fb7a3d08395ab9b53b212f",
+      "nss_header": {
+        "commit": "3fd6ee90094b2d343dab6d7cd44f26f29d3f8b09",
+        "path": "include/uapi/linux/pkt_sched.h",
+        "blob": "aeafc4626e0feee4376cc3818b06d093d3add362"
+      }
+    },
+    {
+      "project": "linux",
+      "path": "sources/kernel/linux",
+      "tree": "7e343229f1a348279c20697c2b2bc61215401bbc",
+      "version": "5.4.213",
+      "commit": "3fd6ee90094b2d343dab6d7cd44f26f29d3f8b09"
+    }
+  ],
+  "configs": {
+    "conf/buildroot/busybox.config.maple_lowmem": "44d6d793d8c6d6ded59935d90ef6240d6d4ce44ddb79ea8d24e29980ab826342",
+    "conf/kernel/linux.config": "9044f215386032bee7e9c81406069f04a831a46959d5d11bd54282609184f3b2"
+  },
+  "atlas_revision": "3840c4b3f20a820d1d04f88822ece526fd2cd677"
+}

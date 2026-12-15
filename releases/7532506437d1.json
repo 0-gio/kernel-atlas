@@ -1,0 +1,58 @@
+{
+  "model": "fritzbox-6850-4g",
+  "version": "08.25",
+  "bytes": "627007602",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-6850-4g/source-files-FRITZ.Box_6850_4G-cortexa9-08.25.tar.gz",
+  "sha256": "db4cbef315d53966a0767b8acde631ad4ad254b424135cd646e6c2894122b305",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "sources/busybox-1.36.1/busybox-1.36.1.tar.bz2!busybox-1.36.1",
+      "tree": "23cec2160ba50ef104ec6212dfd5a62f8147d7cb",
+      "version": "1.36.1",
+      "package": "20af481cd121ea7ccb9bb90942e18a7314b58398",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-libbb-sockaddr2str-ensure-only-printable-characters-.patch",
+        "0004-nslookup-sanitize-all-printed-strings-with-printable.patch",
+        "0005-seedrng-fix-for-glibc-2.24-not-providing-getrandom.patch",
+        "0006-avm-telnetd.patch",
+        "0006-seedrng-fix-for-glibc-2.24-not-providing-random-head.patch",
+        "0007-seedrng-fix-getrandom-detection-for-non-glibc-libc.patch",
+        "0007-sysctl-ignore-EIO-of-stable_secret-below-proc-sys-ne.patch",
+        "0008-shell-fix-SIGWINCH-and-SIGCHLD-in-hush-interrupting-.patch"
+      ],
+      "commit": "3e1cf1e78601d766f13860ff65f754fa557ff715",
+      "package_commit": "47ebfc4328568ea4174e944bd20d38045626b1a5"
+    },
+    {
+      "project": "iproute2",
+      "path": "sources/iproute2",
+      "tree": "7996f2b2820bc973070b8608108f3807ece5c95b",
+      "commit": "1513b8ac49295fba3b1d8f7a664052da41f36e5a",
+      "nss_header": {
+        "commit": "06e331ad7ab5be4900d44e2ab3bc60faae828e9a",
+        "path": "include/uapi/linux/pkt_sched.h",
+        "blob": "94d2f0f47a4b0cd48ef13c2acde9a4228c52ce62"
+      },
+      "cake_header": {
+        "commit": "06e331ad7ab5be4900d44e2ab3bc60faae828e9a",
+        "path": "net/avm_pa/include/uapi/avm/avm_pa/pkt_sched_cake.h",
+        "blob": "133a63e706f2a8501c75762da694225319a9f5b8"
+      }
+    },
+    {
+      "project": "linux",
+      "path": "sources/kernel/linux",
+      "tree": "e7d55ae193575f3a34adfbfb78fd147195cc73db",
+      "version": "4.4.271",
+      "commit": "06e331ad7ab5be4900d44e2ab3bc60faae828e9a"
+    }
+  ],
+  "configs": {
+    "conf/buildroot/busybox.config.cortexa9": "44d6d793d8c6d6ded59935d90ef6240d6d4ce44ddb79ea8d24e29980ab826342",
+    "conf/kernel/linux.config": "82b9888016f9d9e3091ac9451aaf7042a2ca2f6999eb18285cddf2d8de303b91"
+  },
+  "atlas_revision": "3840c4b3f20a820d1d04f88822ece526fd2cd677"
+}

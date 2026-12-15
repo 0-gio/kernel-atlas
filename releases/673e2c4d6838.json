@@ -1,0 +1,58 @@
+{
+  "model": "fritzrepeater-600",
+  "version": "08.25",
+  "bytes": "615709477",
+  "url": "https://osp.avm.de/fritzwlan/fritzrepeater-600/source-files-FRITZ.Repeater_600-08.25.tar.gz",
+  "sha256": "ebac8921f98a815749a59f523562ffc326109aed9b0c86bb169a09da4e32c311",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "sources/busybox-1.36.1/busybox-1.36.1.tar.bz2!busybox-1.36.1",
+      "tree": "23cec2160ba50ef104ec6212dfd5a62f8147d7cb",
+      "version": "1.36.1",
+      "package": "20af481cd121ea7ccb9bb90942e18a7314b58398",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-libbb-sockaddr2str-ensure-only-printable-characters-.patch",
+        "0004-nslookup-sanitize-all-printed-strings-with-printable.patch",
+        "0005-seedrng-fix-for-glibc-2.24-not-providing-getrandom.patch",
+        "0006-avm-telnetd.patch",
+        "0006-seedrng-fix-for-glibc-2.24-not-providing-random-head.patch",
+        "0007-seedrng-fix-getrandom-detection-for-non-glibc-libc.patch",
+        "0007-sysctl-ignore-EIO-of-stable_secret-below-proc-sys-ne.patch",
+        "0008-shell-fix-SIGWINCH-and-SIGCHLD-in-hush-interrupting-.patch"
+      ],
+      "commit": "ccfe78352e4a96b3d8f7b3e8c46e6e26823f0fef",
+      "package_commit": "a29a69647a7eeb39a192b798d6e940a6c88a5538"
+    },
+    {
+      "project": "iproute2",
+      "path": "sources/iproute2",
+      "tree": "7996f2b2820bc973070b8608108f3807ece5c95b",
+      "commit": "a28d8bb1c6caff72e057ac08577a99b16e0ea3fd",
+      "nss_header": {
+        "commit": "daf3758ea34f81277ec2a661e63df9a691ebd76e",
+        "path": "include/uapi/linux/pkt_sched.h",
+        "blob": "94d2f0f47a4b0cd48ef13c2acde9a4228c52ce62"
+      },
+      "cake_header": {
+        "commit": "daf3758ea34f81277ec2a661e63df9a691ebd76e",
+        "path": "net/avm_pa/include/uapi/avm/avm_pa/pkt_sched_cake.h",
+        "blob": "133a63e706f2a8501c75762da694225319a9f5b8"
+      }
+    },
+    {
+      "project": "linux",
+      "path": "sources/kernel/linux",
+      "tree": "6568159711e9becb212b743f41601afe4394e439",
+      "version": "4.4.271",
+      "commit": "daf3758ea34f81277ec2a661e63df9a691ebd76e"
+    }
+  ],
+  "configs": {
+    "conf/buildroot/busybox.config.drgfly": "df6eff68b698a293b6a02dfdbdb1dbb479b1b4b6a0587da225ad27c9054e5e03",
+    "conf/kernel/linux.config": "4175e4e101c079f0e084d6c00e11fb4a37549686df2880e8a07114e4a81c7029"
+  },
+  "atlas_revision": "3840c4b3f20a820d1d04f88822ece526fd2cd677"
+}
