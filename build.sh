@@ -72,9 +72,17 @@ linux)
     tar xf "$tool"
     export PATH="$work/gcc-$gcc-nolibc/$target/bin:$PATH"
     cd src
+    # GNU make 3.82+ rejects recipes combining pattern and explicit targets.
+    sed -i -e 's/^config %config:/%config:/' -e 's|^/ %/:|%/:|' Makefile
+    if [[ $(jq -r .url "$record") == *-iks34.tar* ]]; then export KERNEL_LAYOUT=iks34; fi
     kmake() { make -s ARCH="$arch" CC="$target-gcc" CROSS_COMPILE="$target-" HOSTCFLAGS="-O2 -fcommon" "$@"; }
     case "$(get version)" in
-        2.4.*) kmake oldconfig < <(yes ''); kmake dep ;;
+        2.4.*)
+            kmake oldconfig < <(yes '')
+            # The separately built event module is missing on early releases.
+            if [[ ! -d drivers/char/avm_event ]] && grep -qx CONFIG_AVM_EVENT=m .config; then
+                kmake dep CONFIG_AVM_EVENT=
+            else kmake dep; fi ;;
         2.6.*) kmake oldconfig < <(yes '');;
         *) kmake olddefconfig ;;
     esac
@@ -82,8 +90,12 @@ linux)
     file=vmlinux
     ;;
 busybox)
+    export CROSS= CROSS_COMPILE=
+    if [[ -f loginutils/passwd.c ]] && grep -q RLIMIT_FSIZE loginutils/passwd.c; then
+        sed -i '1i#include <sys/resource.h>' loginutils/passwd.c
+    fi
     if config 'busybox.config' || [[ -s .config ]]; then
-        sed -i 's/^CONFIG_CROSS_COMPILER_PREFIX=.*/CONFIG_CROSS_COMPILER_PREFIX=""/' .config
+        sed -i -E 's/^((CONFIG_)?CROSS_COMPILER_PREFIX)=.*/\1=""/' .config
         make oldconfig < <(yes '')
     else
         echo 'No unique external configuration. Using host defconfig.'
