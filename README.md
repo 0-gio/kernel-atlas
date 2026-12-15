@@ -101,3 +101,8 @@ component trees. The imported source may be an unpatched package inside
 an SDK. A component profile names the supplied architecture config used
 for a compilation check or `shipped` for an included .config. Reference
 board builds and host utility builds do not verify device firmware.
+
+For the Google Wifi record, fetch commit
+`b4b93b1ca3f929d787ca181406be4464ba588eb0` from the ChromiumOS kernel
+repository and run `git archive --prefix=linux-3.18/ --format=tar FETCH_HEAD`
+into the archive file. This pins the Gale kernel independently of branch movement.

@@ -13,6 +13,8 @@ def inventory():
             if url.startswith('https://github.com/'):
                 org, repo, _, rev = url.split('/')[3:7]
                 download = f'https://codeload.github.com/{org}/{repo}/tar.gz/{rev}'
+            if r['Manufacturer']=='Google':
+                download='git+https://chromium.googlesource.com/chromiumos/third_party/kernel@b4b93b1ca3f929d787ca181406be4464ba588eb0'
             entry = rows.setdefault(k, dict(vendor=r['Manufacturer'], url=url,
                 download=download, version=r['Release or file'] or url.split('/')[-1],
                 bytes=r['Bytes'], models=[], chips=[]))

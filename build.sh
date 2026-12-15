@@ -50,21 +50,39 @@ install_compiler() {
     export PATH="$work/gcc-$gcc-nolibc/$target/bin:$PATH"
     cd src
 }
+legacy_mpfr() {
+    curl -fsSL --retry 4 --retry-all-errors --connect-timeout 20 https://archive.debian.org/debian/pool/main/m/mpfr4/libmpfr4_3.1.5-1_amd64.deb -o ../mpfr.deb
+    echo "95730a4709b898ffaf677f9b3ab6f6ebef5a96866589a8cf5f775448b3413a98  ../mpfr.deb" | sha256sum -c -
+    dpkg-deb -x ../mpfr.deb ../tools
+    export LD_LIBRARY_PATH="$work/tools/usr/lib/x86_64-linux-gnu"
+}
 jobs=$(nproc)
 case "$project" in
 u-boot)
-    # The archive contains a toolchain download, with no AVM board selection.
-    echo 'U-Boot toolchain source check using the supplied QEMU MIPS board'
-    target=mips-linux
+    board=$(get profile)
+    case "$board" in
+        null|qemu_mips_config) board=qemu_mips_config; target=mips-linux ;;
+        ipq40xx_cdp_config) target=arm-linux-gnueabi ;;
+        ap135_hnat_config|ap136_config|ap135_config) target=mips-linux ;;
+        *) echo "Unsupported U-Boot profile $board"; exit 1 ;;
+    esac
+    echo "U-Boot configuration: $board"
     gcc=8.5.0
+    if [[ $(get profile) != null ]]; then gcc=4.9.4; fi
+    if [[ $gcc == 4.9.4 ]]; then legacy_mpfr; fi
     install_compiler
     echo 'CFLAGS += -std=gnu89 -fcommon' >> config.mk
-    make CROSS_COMPILE=mips-linux- qemu_mips_config
-    make -j"$jobs" CROSS_COMPILE=mips-linux- HOSTCFLAGS="-O2 -fcommon" u-boot
+    make CROSS_COMPILE="$target-" "$board"
+    make -j"$jobs" CROSS_COMPILE="$target-" HOSTCFLAGS="-O2 -fcommon" u-boot
     file=u-boot
     ;;
 linux)
     sed -i -e 's/^config %config:/%config:/' -e 's|^/ %/:|%/:|' Makefile
+    if [[ "$id" == 6c8b9ae8f9e6 && $(get profile) == mips/malta_defconfig ]]; then
+        # The non-IFX Malta check does not select the missing IFX platform.
+        git grep -l -E '(source|include).*([KM][a-z]+(file)?[.]ifx|Kconfig[.]ifx)' -- '*Kconfig*' '*Makefile*' |
+            while read -r menu; do sed -i -E '/^[[:space:]]*(source|include).*([Kk]config|Makefile)[.]ifx/d' "$menu"; done
+    fi
     vars=.kernelvariables.avm
     if [[ ! -s "$vars" ]]; then vars=.kernelvariables; fi
     if [[ $(get profile) != null ]]; then
@@ -115,10 +133,7 @@ linux)
     case "$(get version)-$arch" in
         2.*|3.*|4.4.60-arm)
             gcc=4.9.4
-            curl -fsSL --retry 4 --retry-all-errors --connect-timeout 20 https://archive.debian.org/debian/pool/main/m/mpfr4/libmpfr4_3.1.5-1_amd64.deb -o ../mpfr.deb
-            echo "95730a4709b898ffaf677f9b3ab6f6ebef5a96866589a8cf5f775448b3413a98  ../mpfr.deb" | sha256sum -c -
-            dpkg-deb -x ../mpfr.deb ../tools
-            export LD_LIBRARY_PATH="$work/tools/usr/lib/x86_64-linux-gnu"
+            legacy_mpfr
             ;;
     esac
     install_compiler
@@ -179,6 +194,9 @@ HEADER
     fi
     if [[ -f include/asm-mips/uaccess.h ]] && grep -Eq '^CONFIG_(32BIT|MIPS32)=y' .config; then
         sed -i -E 's/__typeof(_{2})?\(\*\(ptr\)\) __gu_val = 0;/unsigned long __gu_val = 0;/' include/asm-mips/uaccess.h
+    fi
+    if [[ "$id" == 284448fa5a92 ]]; then
+        sed -i -E 's/__typeof\(\*\(ptr\)\) __gu_val =  .* 0;/unsigned long __gu_val = 0;/' include/asm-mips/uaccess.h
     fi
     if grep -qx CONFIG_MIPS_MT=y .config && [[ -f arch/mips/kernel/yield_context.c ]]; then
         export KCFLAGS="${KCFLAGS:-} -Wa,-mmt" KAFLAGS="${KAFLAGS:-} -Wa,-mmt"
@@ -546,6 +564,10 @@ iproute2)
     # Host headers no longer export the kernel-private net_device_stats.
     if [[ -f misc/ifstat.c ]] && grep -q 'struct net_device_stats' misc/ifstat.c; then
         sed -i -E '/^SUBDIRS=.* ip tc /s/ misc / /' Makefile
+    fi
+    if [[ "$id" == 6c8b9ae8f9e6 || "$id" == 284448fa5a92 ]]; then
+        # Use the installed UAPI headers before these pre-UAPI kernel copies.
+        sed -i -e 's|-I../include|-idirafter ../include|g' -e 's/^all: check-kernel/all:/' -e 's/^SUBDIRS=.*/SUBDIRS=lib ip/' Makefile
     fi
     make -j"$jobs" KERNEL_INCLUDE=/usr/include EXTRA_INCLUDE_FLAGS="-fcommon -I$work/compat" CC="gcc -fcommon -I$work/compat"
     if [[ -s ip/ip ]]; then file=ip/ip

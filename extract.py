@@ -134,6 +134,16 @@ def extract(row,archive,output):
         h=hashlib.sha256(data).hexdigest()
         result['configs'][path]=h
         (output/h).write_bytes(data)
+    if 'vendor' in row:
+        # Some SDKs put the source tree beneath another linux/ directory.
+        for (project,path),files in list(groups.items()):
+            if project!='linux' or 'init/main.c' in files: continue
+            for marker in list(files):
+                if not marker.endswith('/init/main.c'): continue
+                prefix=marker[:-len('init/main.c')]
+                if prefix+'Makefile' not in files: continue
+                groups[project,path+'/'+prefix[:-1]]={
+                    k[len(prefix):]:v for k,v in files.items() if k.startswith(prefix)}
     for (project,path),files in sorted(groups.items()):
         if 'Makefile' not in files: continue
         if project=='linux' and 'init/main.c' not in files: continue
