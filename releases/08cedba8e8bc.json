@@ -1,0 +1,36 @@
+{
+  "model": "fritzbox-7270-v3",
+  "version": "05.51",
+  "bytes": "371147656",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-7270-v3/fritzbox7270-source-files-05.51.tar.gz",
+  "sha256": "f6e686655a45f57371a43b7ef56924b06ecb9bfdcf903ea3ce76b84d2091c8d1",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL/GPL-gcc.tar.gz!dl/busybox-1.19.3.tar.bz2!busybox-1.19.3",
+      "tree": "6044a3e180389e63c55173f5018bf2ddaa195cd6",
+      "version": "1.19.3",
+      "commit": "2ea16292062d206ab4be5f1e851b2a23c09ba8c7"
+    },
+    {
+      "project": "linux",
+      "path": "GPL/GPL-release_kernel.tar.gz!linux-2.6.32",
+      "tree": "260a2450ecd2a954a3f09f14c39ee3fb14f4dff0",
+      "version": "2.6.32",
+      "commit": "88b6b2ab86dc7091833a0ac771525a46042d0e02"
+    }
+  ],
+  "configs": {
+    "GPL/GPL-gcc.tar.gz!busybox.config.ar10": "3a314c9c828f67510c8db31ed66eda7cd29e4da75000484a3071bc45b9bdd461",
+    "GPL/GPL-gcc.tar.gz!busybox.config.ar9": "3a314c9c828f67510c8db31ed66eda7cd29e4da75000484a3071bc45b9bdd461",
+    "GPL/GPL-gcc.tar.gz!busybox.config.arm1176": "97bcd186b93b705e2886c981ae267d1e0040769eea25bcf406689217c0ba366f",
+    "GPL/GPL-gcc.tar.gz!busybox.config.iks": "30a5a0dabc870a83833f36250d48fe91493454c6b1abe09e79cdc65b22cd36bc",
+    "GPL/GPL-gcc.tar.gz!busybox.config.iks34": "30a5a0dabc870a83833f36250d48fe91493454c6b1abe09e79cdc65b22cd36bc",
+    "GPL/GPL-gcc.tar.gz!busybox.config.ur8": "3a314c9c828f67510c8db31ed66eda7cd29e4da75000484a3071bc45b9bdd461",
+    "GPL/GPL-gcc.tar.gz!busybox.config.virian": "3a314c9c828f67510c8db31ed66eda7cd29e4da75000484a3071bc45b9bdd461",
+    "GPL/GPL-gcc.tar.gz!busybox.config.vr9": "30a5a0dabc870a83833f36250d48fe91493454c6b1abe09e79cdc65b22cd36bc",
+    "GPL/GPL-gcc.tar.gz!busybox.config.wasp": "3a314c9c828f67510c8db31ed66eda7cd29e4da75000484a3071bc45b9bdd461",
+    "GPL/GPL-gcc.tar.gz!busybox.config.x86": "73b469e9f96e29fed29719316d8e8d310f9514ca55335855d786afe64f703583"
+  },
+  "atlas_revision": "ceef7e56900805fea45427dd46aecb47df5d2ccb"
+}
