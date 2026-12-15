@@ -1,0 +1,57 @@
+{
+  "model": "fritzbox-4060",
+  "version": "08.02",
+  "bytes": "762082209",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-4060/source-files-FRITZ.Box_4060-08.02.tar.gz",
+  "sha256": "875b2c4a61334c1e9358d47665d4530e455dca994ed21c8dd844cabee66c577e",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "sources/busybox-1.36.1/busybox-1.36.1.tar.bz2!busybox-1.36.1",
+      "tree": "23cec2160ba50ef104ec6212dfd5a62f8147d7cb",
+      "version": "1.36.1",
+      "package": "20af481cd121ea7ccb9bb90942e18a7314b58398",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-libbb-sockaddr2str-ensure-only-printable-characters-.patch",
+        "0004-nslookup-sanitize-all-printed-strings-with-printable.patch",
+        "0005-seedrng-fix-for-glibc-2.24-not-providing-getrandom.patch",
+        "0006-avm-telnetd.patch",
+        "0006-seedrng-fix-for-glibc-2.24-not-providing-random-head.patch",
+        "0007-seedrng-fix-getrandom-detection-for-non-glibc-libc.patch",
+        "0007-sysctl-ignore-EIO-of-stable_secret-below-proc-sys-ne.patch",
+        "0008-shell-fix-SIGWINCH-and-SIGCHLD-in-hush-interrupting-.patch"
+      ],
+      "commit": "ed0623c612b14cfc3026cddc8556f724ffa4a3ae",
+      "package_commit": "cb560cf3e627fc07c23c230cba66cec31e56c1d0"
+    },
+    {
+      "project": "iproute2",
+      "path": "sources/iproute2",
+      "tree": "24767a56e9db8c5d6399d7cb9bc2a55b70b673c3",
+      "commit": "7fae448331e3c87e8fb6b58eae19b27c5c5642d6",
+      "nss_header": {
+        "commit": "39d919776e1066932c28fef3d1b5a547ddfbdf44",
+        "path": "include/uapi/linux/pkt_sched.h",
+        "blob": "94d2f0f47a4b0cd48ef13c2acde9a4228c52ce62"
+      },
+      "cake_header": {
+        "commit": "39d919776e1066932c28fef3d1b5a547ddfbdf44",
+        "path": "net/avm_pa/include/uapi/avm/avm_pa/pkt_sched_cake.h",
+        "blob": "026a9147ef6d2931af79c71b023b021553bfa62a"
+      }
+    },
+    {
+      "project": "linux",
+      "path": "sources/kernel/linux",
+      "tree": "c64b36451a9bb6523c0e1ced64dbc9da666be3db",
+      "version": "4.4.271",
+      "commit": "39d919776e1066932c28fef3d1b5a547ddfbdf44"
+    }
+  ],
+  "configs": {
+    "conf/buildroot/busybox.config.qcaarmv8": "8ce4837b9a3d6e675eee07ef880dec216da8f29662ebf06abc05ae673cf2870c"
+  },
+  "atlas_revision": "7e3a4d55a9cf5a5f74384dd2e5ad69e3e25dd1ac"
+}
