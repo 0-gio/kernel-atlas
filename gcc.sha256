@@ -1,0 +1,10 @@
+a676b32874ee649f5d39bed5a31c9d88b29d70833b99d6d00879b086420909c6  x86_64-gcc-8.5.0-nolibc-aarch64-linux.tar.xz
+123dfbd924ed58421206cc64f8e7874401f0e3e7f7d9fdc5c2e049fb956b787a  x86_64-gcc-8.5.0-nolibc-arm-linux-gnueabi.tar.xz
+64967f55a9cc33b8876fa33ebd99b4672a7da0126a22d8a0706851ff33511c45  x86_64-gcc-8.5.0-nolibc-i386-linux.tar.xz
+9dc9dcda623cefda5aeb30b556544434ad31dc35f94c2bb3bc039eea47f124f8  x86_64-gcc-8.5.0-nolibc-mips-linux.tar.xz
+dfb71acd280878ff38613bf82d8dd7d56362fa0af36e2a5cd76eb648d4b54043  x86_64-gcc-8.5.0-nolibc-x86_64-linux.tar.xz
+d9037bedbc526ffd2fc03f7a4641f3d9f68dc4a48252192bc088a0e8d997dbcd  x86_64-gcc-4.9.4-nolibc-aarch64-linux.tar.xz
+df4bbafb808f6d55dbcb983904193a54a90825153a355e74717fff9a30161630  x86_64-gcc-4.9.4-nolibc-arm-linux-gnueabi.tar.xz
+fa2251a0c3019bb28398a9a5704c33b962bbc4fa046f31cab9a61565cc039619  x86_64-gcc-4.9.4-nolibc-i386-linux.tar.xz
+47c085b44945eee76aa4e9967bf2f69c57a0b9de03896121b88f8e57afd9cfe9  x86_64-gcc-4.9.4-nolibc-mips-linux.tar.xz
+a6f88855a0dce615262c6de528bf07de409012f1fdd4b24abe0ce13fd25ef781  x86_64-gcc-4.9.4-nolibc-x86_64-linux.tar.xz

@@ -1,0 +1,43 @@
+name: AVM source builds
+on:
+  push:
+    paths: [queue.json]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      tasks: ${{ steps.plan.outputs.tasks }}
+      parallel: ${{ steps.plan.outputs.parallel }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: plan
+        run: |
+          echo "tasks=$(jq -c .tasks queue.json)" >> "$GITHUB_OUTPUT"
+          echo "parallel=$(jq .parallel queue.json)" >> "$GITHUB_OUTPUT"
+  compile:
+    needs: plan
+    name: ${{ matrix.task }}
+    strategy:
+      fail-fast: false
+      max-parallel: ${{ fromJSON(needs.plan.outputs.parallel) }}
+      matrix:
+        task: ${{ fromJSON(needs.plan.outputs.tasks) }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Dependencies
+        run: |
+          sudo apt-get -qq update
+          sudo apt-get -qq install bc gawk flex bison libelf-dev libssl-dev libmpc3 libmnl-dev libdb-dev rsync
+      - name: Compile and inspect ELF
+        env:
+          TASK: ${{ matrix.task }}
+        run: bash build.sh "$TASK"
