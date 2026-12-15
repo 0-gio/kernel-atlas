@@ -226,8 +226,20 @@ HEADER
         # The SDK uses BRCM_CHIP to select its pinmux table and BCM_KF to link board drivers.
         export BRCM_CHIP=63178 BCM_KF=y
     fi
+    # Some 2.6.13 releases omit lzma_decode.a. Build the later AVM decoder
+    # only against the exact header shipped with that implementation.
+    if [[ $(get version) == 2.6.13 && ! -e fs/squashfs/lzma_decode.a ]] &&
+            grep -qx 'squashfs-objs := inode.o lzma_decode.a' fs/squashfs/Makefile; then
+        donor=b5baa7743875f4f11ec175455b514b0dafc265a8
+        decoder=fs/squashfs/LzmaDecode.c
+        echo "Supplemental SquashFS decoder from 0-gio/linux@$donor"
+        test "$(git hash-object include/linux/LzmaDecode.h)" = 35e37ed0dfe1e8394874b98995744be3afadae52
+        curl -fsSL --retry 4 "https://raw.githubusercontent.com/0-gio/linux/$donor/$decoder" -o "$decoder"
+        test "$(git hash-object "$decoder")" = 842963227583a6053500dcdaaf989d1fe8fd4582
+        sed -i 's/lzma_decode[.]a/LzmaDecode.o/' fs/squashfs/Makefile
+    fi
     # Early AVM wrapper directories store Linux-facing headers alongside drivers.
-    for h in drivers/char/avm_{new,power}/linux_avm_*.h drivers/net/avm_cpmac/linux_*.h drivers/char/ubik2/linux_*.h drivers/char/avm_new/linux_ar7wdt.h drivers/isdn/capi_oslib/linux_*.h drivers/char/avm_net_trace/avm_net_trace*.h; do
+    for h in drivers/char/avm_{new,power}/linux_avm_*.h drivers/net/avm_cpmac/linux_*.h drivers/char/ubik2/linux_*.h drivers/char/avm_new/linux_{ar7wdt,simple_proc,irq_on}.h drivers/isdn/capi_oslib/linux_*.h drivers/char/avm_net_trace/avm_net_trace*.h; do
         dest=include/linux/$(basename "$h" | sed 's/^linux_//')
         if [[ -f "$h" && ! -e "$dest" ]]; then cp --remove-destination "$h" "$dest"; fi
     done
