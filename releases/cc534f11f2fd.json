@@ -1,0 +1,45 @@
+{
+  "model": "fritzbox-6660-cable",
+  "version": "07.29",
+  "bytes": "529352395",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-6660-cable/source-files-FRITZ.Box_6660_Cable-07.29.tar.gz",
+  "sha256": "730e666b9b5610c9e53fa7daf4e031b52a876a81b80ac71a5fd498963a477485",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "sources/busybox-1.29.3/busybox-1.29.3.tar.bz2!busybox-1.29.3",
+      "tree": "d5e6553813860efc2a32b3faceb608c14e15d183",
+      "version": "1.29.3",
+      "package": "4924c9d9574d3c1c96004420e302525f3547ddad",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-install.sh-don-t-clobber-dangling-symlinks.patch",
+        "0004-udhcpc-check-that-4-byte-options-are-indeed-4-byte-closes-11506.patch",
+        "0005-udhcpc-when-decoding-DHCP_SUBNET-ensure-it-is-4-bytes-long.patch",
+        "0006-avm-telnetd.patch",
+        "0007-avm-relro.patch",
+        "0008-TFTP-support-for-Docsis-specification.patch"
+      ],
+      "commit": "4689a56afba464e44a25e962d3848ee185ea6330",
+      "package_commit": "93d5a330a514d33b015659e45085573324c64957"
+    },
+    {
+      "project": "iproute2",
+      "path": "sources/iproute2",
+      "tree": "ba05a3189a075208ae7d6098dcfab8f21e73eb81",
+      "commit": "d9ac7cae7015dfb7e6d3eec1a740504140da27a4"
+    },
+    {
+      "project": "linux",
+      "path": "sources/kernel/linux",
+      "tree": "c834b79da169c4dbd4d787d5fdf69016b3674b3c",
+      "version": "4.9.250",
+      "commit": "672d4959878adb87226e29240c7db02f9f3f4a44"
+    }
+  ],
+  "configs": {
+    "conf/busybox.config.armp7": "43360e9cf9eb77311b929720afeafbfe8edb324de3020e141e24b2dcdc04006f"
+  },
+  "atlas_revision": "e58b4d76df3ae8bb46fb0362e44f274d4cd838a0"
+}

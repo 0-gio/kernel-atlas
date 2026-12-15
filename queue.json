@@ -1,18 +1,23 @@
 {
   "parallel": 20,
   "tasks": [
-    "062c44026b1f-2-linux",
-    "1b9146163952-2-linux",
-    "1d5e9ae5717a-2-linux",
-    "20684f86cadf-0-busybox",
-    "20684f86cadf-1-linux",
-    "2a1d86eab6fd-2-linux",
-    "35849b702d68-2-linux",
-    "38f145788ae6-2-linux",
-    "477e55e8f97a-2-linux",
-    "54c5c78ac3e1-2-linux",
-    "56f475a18cd0-2-linux",
-    "5b8d766702e2-2-linux",
-    "79b69001fa97-2-linux"
+    "0e62a305aa29-0-busybox",
+    "0e62a305aa29-2-linux",
+    "1615a39b0792-0-busybox",
+    "1615a39b0792-2-linux",
+    "36b562ced4b2-0-busybox",
+    "36b562ced4b2-2-linux",
+    "3bd2a45082e2-0-busybox",
+    "3bd2a45082e2-2-linux",
+    "662dd7495bb8-0-linux",
+    "77101b5eb359-0-busybox",
+    "77101b5eb359-2-linux",
+    "8b18b5cb56d0-2-linux",
+    "91e85a68df7f-0-busybox",
+    "91e85a68df7f-2-linux",
+    "a572185d2594-0-busybox",
+    "a572185d2594-2-linux",
+    "f5ab53987653-0-busybox",
+    "f5ab53987653-2-linux"
   ]
 }

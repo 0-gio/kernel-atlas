@@ -1,0 +1,18 @@
+{
+  "model": "fritzwlan-repeater-1750e",
+  "version": "07.30",
+  "bytes": "527282637",
+  "url": "https://osp.avm.de/fritzwlan/fritzwlan-repeater-1750e/source-files-FRITZ.Box_WLAN_Repeater_1750E-07.30.tar.gz",
+  "sha256": "73b4a1745643f5779ff94a2580d73ecc9679be33d015fc658fd7a2822d510fb7",
+  "components": [
+    {
+      "project": "linux",
+      "path": "GPL/kernel.tar.gz!linux",
+      "tree": "2830bf36283562d33ea362cb59e8f1b05be2bdaf",
+      "version": "4.4.60",
+      "commit": "c2a4caddee85e745fdb8e9d5eaced099e761ebbb"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "e58b4d76df3ae8bb46fb0362e44f274d4cd838a0"
+}

@@ -1,0 +1,44 @@
+{
+  "model": "fritzbox-5530-fiber",
+  "version": "07.30",
+  "bytes": "526607516",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-5530-fiber/source-files-FRITZ.Box_5530-prxI-07.30.tar.gz",
+  "sha256": "29dbd190e1912b489cbf9eb876428ab6b72c1e4099a210f0ff9f652726833a34",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "sources/busybox-1.29.3/busybox-1.29.3.tar.bz2!busybox-1.29.3",
+      "tree": "d5e6553813860efc2a32b3faceb608c14e15d183",
+      "version": "1.29.3",
+      "package": "d9f6e4fc2f102c93faaaf995375b24f482407dfe",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-install.sh-don-t-clobber-dangling-symlinks.patch",
+        "0004-udhcpc-check-that-4-byte-options-are-indeed-4-byte-closes-11506.patch",
+        "0005-udhcpc-when-decoding-DHCP_SUBNET-ensure-it-is-4-bytes-long.patch",
+        "0006-avm-telnetd.patch",
+        "0007-avm-relro.patch"
+      ],
+      "commit": "495b82060c88f4df5f4520d3b0967efd014795da",
+      "package_commit": "34b0f838d7e1f0618f8403de8a11ea20080db3e1"
+    },
+    {
+      "project": "iproute2",
+      "path": "sources/iproute2",
+      "tree": "ba05a3189a075208ae7d6098dcfab8f21e73eb81",
+      "commit": "8f10a59123accb5cf74682020a9dcce38fa6c44e"
+    },
+    {
+      "project": "linux",
+      "path": "sources/kernel/linux",
+      "tree": "dba3182c3864aa7ee24990e4a1ddfbfd3d0f9fd2",
+      "version": "4.9.231",
+      "commit": "66abdc7f5a6651912c01ae551c446f06057e5d7a"
+    }
+  ],
+  "configs": {
+    "conf/busybox.config.prxI": "15d514de4121f4d384b06c9876ba625ca6fd83f6768f7aa32656ffb78df1ae83"
+  },
+  "atlas_revision": "e58b4d76df3ae8bb46fb0362e44f274d4cd838a0"
+}
