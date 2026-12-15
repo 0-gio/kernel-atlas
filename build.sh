@@ -346,6 +346,7 @@ HEADER
     kmake() { make -s ARCH="$arch" CC="$target_cc" CROSS_COMPILE="$target-" HOSTCFLAGS="-O2 -fcommon" "$@"; }
     case "$(get version)" in
         2.4.*)
+            sed -i 's/extern void save_fp(void\*);/extern void save_fp(struct task_struct *);/' arch/mips/kernel/process.c
             # GCC no longer accepts casts as assignment targets in get_user.
             sed -i -E '/__get_user_(no)?check\(\(__typeof__/s/\(__typeof__\(\*\(ptr\)\)\)\(x\)/(x)/' include/asm-mips/uaccess.h
             sed -i -E 's/__typeof(_{2})?\(\*\(ptr\)\) __gu_val;/__typeof__(__builtin_choose_expr(sizeof(*(ptr)) == 8, 0ULL, 0UL)) __gu_val;/' include/asm-mips/uaccess.h
@@ -392,7 +393,7 @@ HEADER
             sed -i '/^fusiv_src-y[[:space:]]*:= fusiv_src\/$/d' Makefile
         fi
     fi
-    kmake -j"$jobs" vmlinux
+    kmake -k -j"$jobs" vmlinux
     file=vmlinux
     ;;
 busybox)
