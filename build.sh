@@ -23,8 +23,8 @@ if [[ $(get package) != null ]]; then
     while read -r patchfile flags || [[ -n "$patchfile" ]]; do
         [[ -z "$patchfile" || "$patchfile" == \#* ]] && continue
         [[ "$patchfile" != */* && -z "$flags" ]] || exit 1
-        if [[ "$patchfile" == 0006-avm-telnetd.patch ]]; then
-            # One trailing context comment changed in BusyBox 1.36.
+        if [[ "$patchfile" == 0006-avm-telnetd.patch || "$patchfile" == 0005-udhcpc-when-*.patch ]]; then
+            # One line of surrounding comments differs in these backports.
             patch -d src -p1 --batch --forward --fuzz=1 < "package/$patchfile"
         else
             git -C src apply --whitespace=nowarn "../package/$patchfile"
@@ -75,6 +75,19 @@ linux)
     # GNU make 3.82+ rejects recipes combining pattern and explicit targets.
     sed -i -e 's/^config %config:/%config:/' -e 's|^/ %/:|%/:|' Makefile
     if [[ $(jq -r .url "$record") == *-iks34.tar* ]]; then export KERNEL_LAYOUT=iks34; fi
+    if [[ "$arch" == mips && "$gcc" == 4.9.4 ]]; then
+        # Permit explicit save/restore instructions while retaining the soft-float ABI.
+        cat > ../legacy-fpu.h <<'HEADER'
+#ifndef LINKER_SCRIPT
+#ifdef __ASSEMBLY__
+.set hardfloat
+#else
+__asm__(".set hardfloat");
+#endif
+#endif
+HEADER
+        export KAFLAGS="-include $work/legacy-fpu.h" KCFLAGS="-include $work/legacy-fpu.h"
+    fi
     kmake() { make -s ARCH="$arch" CC="$target-gcc" CROSS_COMPILE="$target-" HOSTCFLAGS="-O2 -fcommon" "$@"; }
     case "$(get version)" in
         2.4.*)
@@ -94,12 +107,23 @@ busybox)
     if [[ -f loginutils/passwd.c ]] && grep -q RLIMIT_FSIZE loginutils/passwd.c; then
         sed -i '1i#include <sys/resource.h>' loginutils/passwd.c
     fi
+    if [[ -f miscutils/time.c ]]; then sed -i '1i#include <sys/resource.h>' miscutils/time.c; fi
+    if [[ $(jq -r .url "$record") == *-iks34.tar* ]]; then config 'busybox.config.iks34$'; fi
     if config 'busybox.config' || [[ -s .config ]]; then
+        sed -i 's/^CONFIG_EXTRA_CFLAGS=.*/CONFIG_EXTRA_CFLAGS=""/' .config
+        if [[ -f Rules.mak ]]; then
+            # This early insmod implementation does not support x86-64.
+            sed -i 's/^CONFIG_INSMOD=y/# CONFIG_INSMOD is not set/' .config
+        fi
         sed -i -E 's/^((CONFIG_)?CROSS_COMPILER_PREFIX)=.*/\1=""/' .config
         make oldconfig < <(yes '')
     else
         echo 'No unique external configuration. Using host defconfig.'
         make defconfig
+    fi
+    if grep -qx CONFIG_FEATURE_INETD_RPC=y .config && [[ -f Makefile.flags ]]; then
+        echo 'CFLAGS += -I/usr/include/tirpc' >> Makefile.flags
+        echo 'LDLIBS += tirpc' >> Makefile.flags
     fi
     make -s -j"$jobs" EXTRA_CFLAGS=-fcommon
     file=busybox

@@ -36,7 +36,7 @@ jobs:
       - name: Dependencies
         run: |
           sudo apt-get -qq update
-          sudo apt-get -qq install bc gawk flex bison libelf-dev libssl-dev libmpc3 libmnl-dev libdb-dev rsync
+          sudo apt-get -qq install bc gawk flex bison libelf-dev libssl-dev libmpc3 libmnl-dev libdb-dev libtirpc-dev rsync
       - name: Compile and inspect ELF
         env:
           TASK: ${{ matrix.task }}
