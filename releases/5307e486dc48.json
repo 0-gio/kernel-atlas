@@ -1,0 +1,25 @@
+{
+  "model": "fritzbox",
+  "version": "04.76",
+  "bytes": "151588639",
+  "url": "https://osp.avm.de/fritzbox/fritzbox/fritzbox-source-files-04.76.tar.gz",
+  "sha256": "c2e52087ae10dd8d8450c28f23bcf133f3c9e6d2b42ecc409df7a4296c77ae26",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL/GPL-busybox.tar.gz!busybox-1.8.2.tar.bz2!busybox-1.8.2",
+      "tree": "07c0fa542020ae7f25e8b00ef109d046743ca7d9",
+      "version": "1.8.2",
+      "commit": "b4ff2b7e483dd011ad4bb62142c27ac161e3d654"
+    },
+    {
+      "project": "linux",
+      "path": "GPL/GPL-release_kernel.tar.gz!linux-2.6.19.2",
+      "tree": "8f19ab58c0dc30f94f7fb661d7fb6957e91dd7a3",
+      "version": "2.6.19",
+      "commit": "b989cfe5fce6ab586c23109f5dc8d32ab704aec0"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "d77122d88ac0cdd342ce5b1f48947086f6918f5e"
+}

@@ -1,0 +1,18 @@
+{
+  "model": "fritzbox-7141",
+  "version": "04.30",
+  "bytes": "41303083",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-7141/fritzbox7141-source-files-04.30.tar.bz2",
+  "sha256": "5e9ff01b7e0e51215f3b3b201fdf834b12c7bb32b23b2e3ce88f678f2b80c4d8",
+  "components": [
+    {
+      "project": "linux",
+      "path": "GPL/kernel_8mb_26_build/kernel/linux-2.6.13.1",
+      "tree": "12480cf6df78fc8470ab883fd7d01f2f338b384a",
+      "version": "2.6.13",
+      "commit": "435b632c2b2873079d44fea1a24d1cee53013cc3"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "d77122d88ac0cdd342ce5b1f48947086f6918f5e"
+}

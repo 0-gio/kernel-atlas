@@ -1,0 +1,38 @@
+{
+  "model": "fritzbox-6360",
+  "version": "05.29",
+  "bytes": "331527449",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-6360/fritzbox6360-source-files-05.29.tar.gz",
+  "sha256": "1a12813c774e7ee8e3a9d138d9b8048932f2cfbd812ea71efbee4b562e4ad06e",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL/GPL-gcc.tar.gz!dl/busybox-1.16.0.tar.bz2!busybox-1.16.0",
+      "tree": "e44b68c54915a3438038056d836b98bb40428cfa",
+      "version": "1.16.0",
+      "commit": "dd675a23eb3b6f4080273a13615f52d4fb08a167"
+    },
+    {
+      "project": "linux",
+      "path": "GPL/GPL-gcc.tar.gz!dl/linux-2.6.32.9.tar.bz2!linux-2.6.32.9",
+      "tree": "6efe6a7d82dc44272b9a2e565a2ce18fd1355985",
+      "version": "2.6.32",
+      "commit": "7ee7e8138835ccbe429a16ed88373ce01ef80854"
+    },
+    {
+      "project": "linux",
+      "path": "GPL/GPL-release_kernel.tar.gz!linux-2.6.28",
+      "tree": "85e4b9ff35b25e9379b252123834617ba912dba7",
+      "version": "2.6.28",
+      "commit": "faaeb4a1fc86c9465b3f96d645eafa2220fcbcca"
+    }
+  ],
+  "configs": {
+    "GPL/GPL-gcc.tar.gz!busybox.config.ar9": "b2ff692df1523fb9348f6d0affaeec132294de3398da0ba30e08150474b3ff76",
+    "GPL/GPL-gcc.tar.gz!busybox.config.arm1176": "fa36ddb2c64ebdd43093ba3a7467579070cf6e7e34613969e6e54bfcf57173bb",
+    "GPL/GPL-gcc.tar.gz!busybox.config.ur8": "6e3a046eda30b7910ca6f28854f42ec64de576d5d3dd87016a7ce2c140b9baf1",
+    "GPL/GPL-gcc.tar.gz!busybox.config.virian": "ee38223e62fb952ed5d2303cb334fb4515fde96eb0b7946e2bf4a1e295174046",
+    "GPL/GPL-gcc.tar.gz!busybox.config.vr9": "b2ff692df1523fb9348f6d0affaeec132294de3398da0ba30e08150474b3ff76"
+  },
+  "atlas_revision": "d77122d88ac0cdd342ce5b1f48947086f6918f5e"
+}

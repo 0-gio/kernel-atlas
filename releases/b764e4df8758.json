@@ -1,0 +1,46 @@
+{
+  "model": "fritzbox-5690",
+  "version": "08.51",
+  "bytes": "846023288",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-5690/source-files-FRITZ.Box_5690-rtl9601-08.51.tar.gz",
+  "sha256": "7a2379db1f2664f101dcd5ddd12454f0356fb043064cf702a00d339b937f932a",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "sources/busybox-1.37.0/busybox-1.37.0.tar.bz2!busybox-1.37.0",
+      "tree": "bf94d345d3169327eee9f3c974b6c191ebbd0eb2",
+      "version": "1.37.0",
+      "package": "4b4ff902bf0cded241ad04400bf9eafd66996921",
+      "series": [
+        "0001-networking-libiproute-use-linux-if_packet.h-instead-.patch",
+        "0002-Makefile.flags-strip-non-l-arguments-returned-by-pkg.patch",
+        "0003-libbb-sockaddr2str-ensure-only-printable-characters-.patch",
+        "0004-nslookup-sanitize-all-printed-strings-with-printable.patch",
+        "0005-seedrng-fix-getrandom-detection-for-non-glibc-libc.patch",
+        "0006-menuconfig-GCC-failing-saying-ncurses-is-not-found.patch",
+        "0007-tc-Fix-compilation-with-Linux-v6.8-rc1.patch",
+        "0008-awk.c-fix-CVE-2023-42366-bug-15874.patch",
+        "0009-hwclock-Check-for-SYS_settimeofday-before-calling-sy.patch",
+        "0010-libbb-sha-add-missing-sha-NI-guard.patch",
+        "0011-syslogd-fix-wrong-OPT_locallog-flag-detection.patch",
+        "0012-archival-libarchive-sanitize-filenames-on-output.patch",
+        "0013-testsuite-tar-tests-fix-test-after-cve-2025-46394.patch",
+        "0014-wget-dont-allow-control-characters-or-spaces-in-the-URL.patch"
+      ],
+      "commit": "0b6f08f00d3e22367c09953bc8084f668de1227a",
+      "package_commit": "b3d4097057cfd2017f60a9eefc96021c7b10e4f6"
+    },
+    {
+      "project": "linux",
+      "path": "sources/kernel/linux",
+      "tree": "743ecd2698989f27dd7a3d651fbaaca824a3487e",
+      "version": "5.10.264",
+      "commit": "6aa6f8b19ecc9481d3875b3a34f8e50b4b643daa"
+    }
+  ],
+  "configs": {
+    "conf/buildroot/busybox.config.rtl9601": "e4972cc679c2a0ed66477c980b759ff29e39406535bf6adf4845379f6e8d44be",
+    "conf/kernel/linux.config": "0cbd0af7d83b59db5be68a38fafec0db26c7b1c43dcd23ab4289d79297791c62"
+  },
+  "atlas_revision": "d77122d88ac0cdd342ce5b1f48947086f6918f5e"
+}

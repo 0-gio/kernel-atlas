@@ -1,0 +1,25 @@
+{
+  "model": "fritzwlan-repeater-ng",
+  "version": "04.87",
+  "bytes": "147967562",
+  "url": "https://osp.avm.de/fritzwlan/fritzwlan-repeater-ng/fritz_wlan_repeater_ng-source-files-04.87.tar.gz",
+  "sha256": "579634357dc8e755625ad6c0416e2084c3e5cc2e564575e528bcb1903139a9ca",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL/GPL-busybox.tar.gz!busybox-1.8.2.tar.bz2!busybox-1.8.2",
+      "tree": "07c0fa542020ae7f25e8b00ef109d046743ca7d9",
+      "version": "1.8.2",
+      "commit": "042db048b91a604053c79a41492372a3278ddd83"
+    },
+    {
+      "project": "linux",
+      "path": "GPL/GPL-release_kernel.tar.gz!linux-2.6.19.2",
+      "tree": "75eae190afd289438bbcb6907cd321586d8ed42f",
+      "version": "2.6.19",
+      "commit": "ac2d9134d7f2c01b7bbe9bb0912d9e3f52901548"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "d77122d88ac0cdd342ce5b1f48947086f6918f5e"
+}
