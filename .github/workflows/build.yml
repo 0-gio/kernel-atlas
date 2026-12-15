@@ -34,6 +34,8 @@ jobs:
         with:
           persist-credentials: false
       - name: Dependencies
+        # Buffalo iproute2 2.2.4 needs only the runner's compiler and libc.
+        if: matrix.task != '6c8b9ae8f9e6-1-iproute2'
         timeout-minutes: 5
         run: |
           test -s /etc/apt/sources.list.d/ubuntu.sources

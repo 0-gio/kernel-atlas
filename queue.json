@@ -1,8 +1,6 @@
 {
-  "parallel": 3,
+  "parallel": 1,
   "tasks": [
-    "bc6341ab66ad-0-linux",
-    "6c8b9ae8f9e6-1-iproute2",
-    "2c2cd71e921f-1-iproute2"
+    "6c8b9ae8f9e6-1-iproute2"
   ]
 }
