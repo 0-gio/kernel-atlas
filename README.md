@@ -5,25 +5,35 @@ Each [release record](releases) links the archive to commits in the component re
 An inventory entry alone says only that AVM listed the file. Versions are filename hints.
 A missing component means the extractor did not identify a full source tree.
 
-## Repeating an import
+## Verify a publication
 
-Use Python 3.11 or later, Git, curl, jq and libarchive. Run the following in
-kernel-atlas, substituting a release filename stem for ID. Use a fresh directory
-to keep the verification independent of the published trees.
+Use Git, curl, jq, libarchive and Python 3.11 or later. Start in this repository
+and supply a release filename stem. The temporary checkout lives beside four
+empty component repositories so verification starts without the published
+Git objects. Allow enough space for the archive and extracted components.
 
-    id=ID
+    id=a14ded3987e2
     record=releases/$id.json
     work=$(mktemp -d)
     curl -fLSs "$(jq -r .url "$record")" -o "$work/vendor.tar"
-    echo "$(jq -r .sha256 "$record")  $work/vendor.tar" | sha256sum -c -
-    git worktree add --detach "$work/recipe" "$(jq -r .atlas_revision "$record")"
+    git worktree add --detach "$work/recipe" HEAD
     for project in linux busybox iproute2 u-boot; do git init "$work/$project"; done
     python3 -m venv "$work/env"
     "$work/env/bin/pip" install -r "$work/recipe/requirements.txt"
-    mkdir "$work/data"
-    "$work/env/bin/python" "$work/recipe/extract.py" "$id" "$work/vendor.tar" "$work/data" > "$work/data/$id.json"
-    jq -S '[.components[]|[.project,.path,.tree,.package]]' "$record" > "$work/expected"
-    jq -S '[.components[]|[.project,.path,.tree,.package]]' "$work/data/$id.json" | diff -u "$work/expected" -
+    "$work/env/bin/python" "$work/recipe/verify.py" "$id" "$work/vendor.tar"
+
+The verifier checks the archive SHA-256, source and package trees, and recorded
+configurations. For the historical procedure, use the record's atlas_revision
+for extract.py. Run supplement.py with the record, archive and configuration
+output directory at supplement_revision when present. The config_revision
+field identifies a later configuration lookup. A component's publication_revision
+identifies a separate publication step. The signed commit trailers point back
+to the corresponding tools and inventory.
+
+If a generated GNU Global database exceeds the GitHub file limit, the publication
+step omits the GTAGS, GRTAGS and GSYMS set. The record retains the complete
+source_tree, each omitted blob's ID, mode and byte count, and the published
+tree. Repeating the extraction recovers the complete original tree.
 
 An exclamation mark in a path denotes an inner archive. Git retains file contents,
 executable bits and symlinks. Archive ordering, owner, timestamps and empty
@@ -47,7 +57,10 @@ component index and a project. Run `bash build.sh TASK` in a disposable Ubuntu
 24.04 environment with the dependencies in the workflow. Vendor makefiles execute
 code. Use an isolated environment without credentials.
 
-Linux targets vmlinux with the published configuration. BusyBox and iproute2 are
+Linux targets vmlinux with the published configuration when available. Secondary
+SDK and toolchain trees can use a supplied generic defconfig. The U-Boot source
+bundled with a toolchain gets a QEMU MIPS build. Its presence does not establish
+which bootloader the device runs. BusyBox and iproute2 are
 native host compilation checks. The build script documents configuration selection
 and compatibility adjustments. A linked ELF establishes compilation for those
 inputs only. Firmware assembly, boot and device tests are separate questions.
@@ -57,3 +70,11 @@ with a concurrency limit of four. [builds.json](builds.json) maps every componen
 to its CI task. Identical source trees, vendor packages and relevant configuration
 sets share one build. The map tracks assignments. Consult the corresponding
 workflow run for the result. A new queue triggers a build on push.
+
+For the host builds, some legacy applets require obsolete libc or Linux headers.
+The adjustments in build.sh apply only to temporary checkouts. They may change
+available applets, omit separate userspace helpers and modules, or adapt build
+rules to the compiler. See each job's revision for the exact changes.
+
+Run `python3 report.py` with the GitHub CLI to refresh the results. This reads
+Actions jobs and writes the index locally. It does not launch builds.
