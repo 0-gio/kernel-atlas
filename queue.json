@@ -1,9 +1,15 @@
 {
-  "parallel": 4,
+  "parallel": 10,
   "tasks": [
-    "db408082781d-7-linux",
+    "bc6341ab66ad-0-linux",
+    "43b4b0990ce2-3-linux",
+    "13b522ca62fc-0-linux",
+    "ee692e87b278-2-linux",
+    "15d7d67d9897-2-linux",
+    "2c2cd71e921f-0-busybox",
+    "ee744a34c250-0-busybox",
+    "8e36d3d6a084-0-busybox",
     "27400f5cc9a6-0-busybox",
-    "0fb1b858bcdd-0-busybox",
-    "32d2109f11c0-0-busybox"
+    "0fb1b858bcdd-0-busybox"
   ]
 }

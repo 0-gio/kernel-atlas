@@ -233,7 +233,10 @@ linux)
         sed -i '/mt_wifi_7915_v7400\/mt_wifi\/embedded\/Kconfig/d' drivers/net/wireless/mediatek/Kconfig
     fi
     case "$(get tree)" in
-        a6a5ff7*) sed -i 's|asm/mach-ralink|asm/rt2880|g' arch/mips/ralink/Platform ;;
+        a6a5ff7*) ln -s rt2880 arch/mips/include/asm/mach-ralink ;;
+        582a113*)
+            # This vendor config points into the publisher's local firmware build.
+            sed -i 's|^CONFIG_INITRAMFS_SOURCE=.*|CONFIG_INITRAMFS_SOURCE=""|' .config ;;
         f60b537*)
             # This vendor thread flag exists only on ARM. Keep mmput on MIPS.
             sed -i '/^\s*if (mm_released)$/i#ifdef TIF_MM_RELEASED
@@ -259,7 +262,8 @@ linux)
             mkdir -p arch/mips/include
             ln -s ../../../include/asm arch/mips/include/asm ;&
         0499c80*)
-            echo CONFIG_MTD_COMPLEX_MAPPINGS=y >> .config
+            # flash_chardev unconditionally references the SPI NOR device.
+            printf 'CONFIG_MTD_COMPLEX_MAPPINGS=y\nCONFIG_SPI=y\nCONFIG_SPI_MASTER=y\nCONFIG_MTD_M25P80=y\n' >> .config
             # The Malta build has no flattened device tree.
             sed -i '/^static int __init fdt_early/i#ifdef CONFIG_OF_FLATTREE
                 /^early_param("fdt", fdt_early);/a#endif' arch/mips/kernel/setup.c ;;
@@ -268,7 +272,9 @@ linux)
             # The backported flow table requires nf_hookfn.
             sed -i 's/^# CONFIG_NETFILTER is not set$/CONFIG_NETFILTER=y/' .config
             sed -i '/^#include <linux\/in.h>/a#include <linux/netfilter.h>' include/net/netfilter/nf_flow_table.h ;;
-        24b0cc4*) sed -i 's|linux/autoconf.h|generated/autoconf.h|' arch/mips/ralink/nvram.{c,h} ;;
+        24b0cc4*)
+            ln -s mach-ralink arch/mips/include/asm/rt2880
+            sed -i 's|linux/autoconf.h|generated/autoconf.h|' arch/mips/ralink/nvram.{c,h} ;;
     esac
     gcc=8.5.0
     case "$(get version)-$arch" in
@@ -684,8 +690,10 @@ busybox)
     fi
     if grep -qs 'now = uptime();//time' sysklogd/syslogd.c; then
         # Get system uptime from libc without the omitted vendor helper.
-        sed -i '1i#include <sys/sysinfo.h>
-            s/now = uptime();/struct sysinfo si; now = sysinfo(\&si) ? 0 : si.uptime;/' sysklogd/syslogd.c
+        if ! grep -q '^struct sysinfo {' include/libbb.h; then
+            sed -i '1i#include <sys/sysinfo.h>' sysklogd/syslogd.c
+        fi
+        sed -i 's/now = uptime();/struct sysinfo si; now = sysinfo(\&si) ? 0 : si.uptime;/' sysklogd/syslogd.c
     fi
     if [[ -f scripts/mkdep.c && -f Rules.mak ]]; then rm -f scripts/mkdep; fi
     if [[ -f Makefile.flags && -f networking/nslookup_lede.c ]]; then echo 'LDLIBS += resolv' >> Makefile.flags; fi
