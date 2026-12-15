@@ -1,0 +1,18 @@
+{
+  "model": "fritzbox-6660-cable",
+  "version": "07.26",
+  "bytes": "584075790",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-6660-cable/source-files-FRITZ.Box_6660_Cable.atom-07.26.gz",
+  "sha256": "9d306954cdd22f66a1e760922f75a711ddcc3504f4f0aca37657b01f58fd289a",
+  "components": [
+    {
+      "project": "linux",
+      "path": "GPL/GPL-kernel.tar.gz!linux",
+      "tree": "48b6d16ba8036cec31e566d6e77bb5770e57b3fb",
+      "version": "4.9.250",
+      "commit": "440bb2c5ade6f32a0c572bd88f115c7c128e24a5"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "86b4a38b3d6978adcc33b4949a3b8e6afa2f0502"
+}

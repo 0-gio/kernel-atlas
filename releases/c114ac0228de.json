@@ -1,0 +1,18 @@
+{
+  "model": "fritzbox-5491",
+  "version": "07.27",
+  "bytes": "482594504",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-5491/source-files-FRITZ.Box_5491-scrpn-07.27.tar.gz",
+  "sha256": "d17d90b57efef1591903fd853c047dd252dc232b88d02937b3ce3d383d2a89d0",
+  "components": [
+    {
+      "project": "linux",
+      "path": "GPL/GPL-kernel.tar.gz!linux",
+      "tree": "bc1711a3c3ef80bd06c6f2c2076aa052441d100d",
+      "version": "4.4.60",
+      "commit": "c6bdce5eb1d6636d53816a22fad371ed30c0d382"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "86b4a38b3d6978adcc33b4949a3b8e6afa2f0502"
+}

@@ -1,0 +1,18 @@
+{
+  "model": "fritzbox-7430",
+  "version": "07.27",
+  "bytes": "463727486",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-7430/source-files-FRITZ.Box_7430-07.27.tar.gz",
+  "sha256": "a4e85c3b80f5b6ad87b6461475af2245969dfb37060fd59e6db8d821af98cb14",
+  "components": [
+    {
+      "project": "linux",
+      "path": "GPL/GPL-kernel.tar.gz!linux",
+      "tree": "9e3ebf45371c4159c8df6e9d4cb53d1cfe8bda50",
+      "version": "3.10.107",
+      "commit": "060e6bd3264fb42c6f10255aa948076ad68a864b"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "86b4a38b3d6978adcc33b4949a3b8e6afa2f0502"
+}

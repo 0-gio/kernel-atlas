@@ -1,0 +1,18 @@
+{
+  "model": "fritzbox-3490",
+  "version": "07.28",
+  "bytes": "459615432",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-3490/source-files-FRITZ.Box_3490-vr9-07.28.tar.gz",
+  "sha256": "580de627426c79d7a856f21078e9719239cc2c5cdd2071a14271b6654ef98934",
+  "components": [
+    {
+      "project": "linux",
+      "path": "GPL/GPL-kernel.tar.gz!linux",
+      "tree": "79672f06906a03eb087090bbcd6bf648ec7e5a2f",
+      "version": "3.10.107",
+      "commit": "d3ac4577ba546f1193fe1c616e8d92fe7be38570"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "86b4a38b3d6978adcc33b4949a3b8e6afa2f0502"
+}
