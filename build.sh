@@ -133,15 +133,34 @@ HEADER
         # The missing VINAX module is outside vmlinux.
         sed -i '\|^source "drivers/vinax/Kconfig"|d' drivers/net/Kconfig
     fi
-    if [[ -f include/asm-mips/uaccess.h ]] && grep -qx CONFIG_32BIT=y .config; then
+    if [[ -f include/asm-mips/uaccess.h ]] && grep -Eq '^CONFIG_(32BIT|MIPS32)=y' .config; then
         sed -i -E 's/__typeof(_{2})?\(\*\(ptr\)\) __gu_val = 0;/unsigned long __gu_val = 0;/' include/asm-mips/uaccess.h
     fi
     if grep -qx CONFIG_MIPS_MT=y .config && [[ -f arch/mips/kernel/yield_context.c ]]; then
         export KCFLAGS="${KCFLAGS:-} -Wa,-mmt" KAFLAGS="${KAFLAGS:-} -Wa,-mmt"
     fi
+    if [[ -f include/linux/irq_cpustat.h ]]; then
+        # The comma operator no longer produces an lvalue.
+        sed -i 's/((void)(cpu), irq_stat\[0\].member)/(*( (void)(cpu), \&irq_stat[0].member ))/' include/linux/irq_cpustat.h
+    fi
+    if grep -qx CONFIG_CPU_MIPS_24K=y .config; then
+        export KCFLAGS="${KCFLAGS:-} -march=24kc" KAFLAGS="${KAFLAGS:-} -march=24kc"
+    fi
+    if [[ $arch == mips ]] && grep -qx CONFIG_CPU_LITTLE_ENDIAN=y .config; then
+        target_cc="$target-gcc -EL"
+    else target_cc="$target-gcc"; fi
+    if [[ -f drivers/video/Kconfig && ! -f drivers/video/davinci/Kconfig ]] && ! grep -Eq '^CONFIG_.*DAVINCI.*=y' .config; then
+        sed -i '\|^source "drivers/video/davinci/Kconfig"|d' drivers/video/Kconfig
+    fi
+    if [[ -f drivers/net/Kconfig && ! -f drivers/net/nlaudio/Kconfig ]] && ! grep -Eq '^CONFIG_.*NLAUDIO.*=y' .config; then
+        sed -i '\|^source "drivers/net/nlaudio/Kconfig"|d' drivers/net/Kconfig
+    fi
+    if [[ -f arch/mips/Makefile ]]; then
+        sed -i -E 's/(^|[[:space:]])-Werror([[:space:]]|$)/\1\2/g; s/-Werror-implicit-function-declaration/-Wimplicit-function-declaration/g' Makefile arch/mips/Makefile
+    fi
     # Vendor -Werror defaults predate diagnostics added by newer GCC.
     export KCFLAGS="${KCFLAGS:-} -Wno-error"
-    kmake() { make -s ARCH="$arch" CC="$target-gcc" CROSS_COMPILE="$target-" HOSTCFLAGS="-O2 -fcommon" "$@"; }
+    kmake() { make -s ARCH="$arch" CC="$target_cc" CROSS_COMPILE="$target-" HOSTCFLAGS="-O2 -fcommon" "$@"; }
     case "$(get version)" in
         2.4.*)
             if [[ ! -e include/linux/nsp.h ]]; then sed -i '/scripts\/split-include include\/linux\/nsp.h/d' Makefile; fi
@@ -162,6 +181,8 @@ HEADER
 busybox)
     export CROSS= CROSS_COMPILE=
     sed -i -e 's/^config %config:/%config:/' -e 's|^/ %/:|%/:|' Makefile
+    if [[ -f shell/ash.c ]]; then sed -i '1i#include <sys/resource.h>' shell/ash.c; fi
+    if [[ -f include/libbb.h ]]; then sed -i '1i#include <sys/sysmacros.h>' include/libbb.h; fi
     if [[ -f docs/autodocifier.pl ]]; then chmod +x docs/autodocifier.pl; fi
     if [[ -f runit/chpst.c ]]; then sed -i '1i#include <sys/resource.h>' runit/chpst.c; fi
     if [[ -f networking/ntpd.c ]]; then sed -i '1i#include <sys/resource.h>' networking/ntpd.c; fi
@@ -210,6 +231,10 @@ busybox)
         sed -i 's/^CONFIG_TC=y/# CONFIG_TC is not set/' .config
         make oldconfig < <(yes '')
     fi
+    if grep -qx CONFIG_MKFS_EXT2=y .config && [[ ! -f /usr/include/linux/ext2_fs.h ]] && grep -q linux/ext2_fs.h util-linux/mkfs_ext2.c; then
+        sed -i 's/^CONFIG_MKFS_EXT2=y/# CONFIG_MKFS_EXT2 is not set/' .config
+        make oldconfig < <(yes '')
+    fi
     make -s -j"$jobs" EXTRA_CFLAGS="-fcommon -U_FORTIFY_SOURCE"
     file=busybox
     ;;
@@ -239,7 +264,7 @@ iproute2)
         sed -i 's|-I../include|-idirafter ../include|g' Makefile.iproute
         bash configure
     fi
-    make -j"$jobs" KERNEL_INCLUDE=/usr/include CC="gcc -fcommon -I$work/compat"
+    make -j"$jobs" KERNEL_INCLUDE=/usr/include EXTRA_INCLUDE_FLAGS="-fcommon -I$work/compat" CC="gcc -fcommon -I$work/compat"
     file=ip/ip
     ;;
 *) echo "Unknown build profile $project"; exit 1 ;;
