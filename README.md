@@ -78,6 +78,6 @@ available applets, omit separate userspace helpers and modules, or adapt build
 rules to the compiler. See each job's revision for the exact changes.
 
 Run `python3 report.py` with the GitHub CLI to refresh the results. This reads
-Actions jobs and writes the index locally. It does not launch builds.
+Actions jobs and saves the index and new build diagnostics locally. It does not launch builds.
 With full Git history, run `python3 check_inputs.py` to check the inventory,
 configuration digests and shared build inputs against the recorded CI revisions.
