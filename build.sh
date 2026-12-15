@@ -356,6 +356,10 @@ HEADER
             if [[ -f fs/squashfs/inode.c ]]; then
                 sed -i 's/(unsigned short \*) \*block_p = block_listp;/*block_p = (char *)block_listp;/;s/(struct squashfs_fragment_cache \*) msBlk->fragment_index = NULL;/NULL; msBlk->fragment_index = NULL;/;s/(void \*) s->u.squashfs_sb.uid =/NULL; s->u.squashfs_sb.uid = NULL;/' fs/squashfs/inode.c
             fi
+            sed -i 's/(u32)tot_len += len;/tot_len += len;/' fs/read_write.c
+            sed -i '/^#include <net\/sock.h>/a#include <net/snmp.h>' include/net/icmp.h
+            sed -i -E 's/\*\(\((__u[0-9]+)\*\)buf\)\+\+, adr\+z\);/*(const \1*)buf, adr+z); buf += sizeof(\1);/' drivers/mtd/chips/cfi_cmdset_0001.c
+            perl -0777 -i -pe 's/(printk\(\w+\s+)__FUNCTION__(\s*(?:"[^"]*"\s*)+)(?=[,)])/$1"%s"$2, __func__/g' net/8021q/vlan{,proc}.c
             # The original build assumes a little-endian linker by default.
             if grep -qx CONFIG_CPU_LITTLE_ENDIAN=y .config; then
                 sed -i -E '/^(LD|AS)[[:space:]]*=[[:space:]]*\$\(CROSS_COMPILE\)(ld|as)$/s/$/ -EL/' Makefile
