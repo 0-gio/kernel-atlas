@@ -1,0 +1,30 @@
+{
+  "model": "fritzbox-7141",
+  "version": "04.15",
+  "bytes": "45157538",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-7141/fritzbox7141-source-files-04.15.tar.bz2",
+  "sha256": "31f937c9c60ffc1645be6d88abadc2ac18cf34755a7982c71c323c5909b9a58e",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL/base_8mb_26_build/busybox-1.01",
+      "tree": "cb0cc98a25bae18e4ee657ab6393c2dba8d955fa",
+      "commit": "58f0a90d577f444a17d42496c0d9cc2a3fa32de9"
+    },
+    {
+      "project": "busybox",
+      "path": "GPL/base_8mb_26_build/busybox-1.1.0",
+      "tree": "b41a368b314b85aca8e45779fe8660ccfaa66def",
+      "commit": "a1f6f7dff8d6c0f96b4e73a3c711e3301428bfca"
+    },
+    {
+      "project": "linux",
+      "path": "GPL/kernel_8mb_26_build/kernel/linux-2.6.13.1",
+      "tree": "8086da152b716f52b3dea6c5f5949fd1259eb82e",
+      "version": "2.6.13",
+      "commit": "0e1891c5260b0c3dd8df8ab397d88e63f3b4f066"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "1bbf2fc3209a70d377c056ca7c20ad6fbc362a21"
+}

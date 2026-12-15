@@ -1,0 +1,44 @@
+{
+  "model": "fritzbox-7320",
+  "version": "04.86",
+  "bytes": "309747831",
+  "url": "https://osp.avm.de/fritzbox/fritzbox-7320/source-files-FRITZ.Box_Fon_WLAN_7320.04.86.tar.gz",
+  "sha256": "5643ab02a5432c30776e1fa9183f3fdeb7993adf8ece9c97bbdc5c27298799d0",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "opensrc/GPL-gcc.tar.gz!dl/busybox-1.13.4.tar.bz2!busybox-1.13.4",
+      "tree": "9bf309fce9eff03da8980e84d3de5741627bf96d",
+      "version": "1.13.4",
+      "commit": "bdb8ef6162b52f1e22c1cdaa2ba9eb43f94cb951"
+    },
+    {
+      "project": "linux",
+      "path": "opensrc/GPL-gcc.tar.gz!dl/linux-2.6.28.10.tar.bz2!linux-2.6.28.10",
+      "tree": "604dbe4e58fbf516c7c04c683fd22f2c434142c3",
+      "version": "2.6.28",
+      "commit": "873a631f8c16da6679b1bddc6a384ecb9458d786"
+    },
+    {
+      "project": "linux",
+      "path": "opensrc/GPL-release_kernel.tar.gz!linux-2.6.28",
+      "tree": "b048c96172f954cb50c6ddce0820fa57d1d5a219",
+      "version": "2.6.28",
+      "commit": "b1ed7e675b78666c748e8ef1442756ebfa68f0bd"
+    },
+    {
+      "project": "u-boot",
+      "path": "opensrc/GPL-gcc.tar.gz!dl/u-boot-2009.06.tar.bz2!u-boot-2009.06",
+      "tree": "e8382f81e54322c37700d22f77c00c12545b4e0e",
+      "version": "2009.06",
+      "commit": "fa4f282f5ec9d335508671e0a6df8a905045f862"
+    }
+  ],
+  "configs": {
+    "opensrc/GPL-gcc.tar.gz!busybox.config.ar9": "1040fb89ad6a793e050e1173ac8094acd3ab12604bd3c749c5ae06f389042246",
+    "opensrc/GPL-gcc.tar.gz!busybox.config.arm1176": "b1d8e56b61895c102672bf8e2d10491ae6bd3b0d137c9b6110675a180c000695",
+    "opensrc/GPL-gcc.tar.gz!busybox.config.virian": "ee38223e62fb952ed5d2303cb334fb4515fde96eb0b7946e2bf4a1e295174046",
+    "opensrc/GPL-gcc.tar.gz!busybox.config.vr9": "1040fb89ad6a793e050e1173ac8094acd3ab12604bd3c749c5ae06f389042246"
+  },
+  "atlas_revision": "1bbf2fc3209a70d377c056ca7c20ad6fbc362a21"
+}

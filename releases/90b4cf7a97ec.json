@@ -1,0 +1,28 @@
+{
+  "model": "fritzbox",
+  "version": "04.01",
+  "bytes": "34146540",
+  "url": "https://osp.avm.de/fritzbox/fritzbox/fritzbox-source-files-04.01.tar.gz",
+  "sha256": "3dedb8d86a47f62af7e77958e2a762ba504aa87388d16a524137a53046714903",
+  "components": [
+    {
+      "project": "busybox",
+      "path": "GPL/base-src-55.tar.gz!base_ohio-8mb_build/busybox-1.00-pre3",
+      "tree": "d7a7c6ca30d3d74cff8acd23080500245a8aaf93",
+      "commit": "7a363f5f8623ce8c958bd6eff494db27f61bd0b2"
+    },
+    {
+      "project": "linux",
+      "path": "GPL/kernel-src-920.tar.gz!kernel_ohio-8mb_build/kernel/linux-2.4.17_mvl21",
+      "tree": "2a991b34dfe3f019db162b12fd4b01c37913c77d",
+      "version": "2.4.17",
+      "commit": "5df2cdaeaa8cbbeae6361882c77386ff7eb74e05"
+    }
+  ],
+  "configs": {
+    "GPL/base-src-55.tar.gz!base_ohio-8mb_build/2mb.busybox.config": "c668a21ee5950b6f3cf88b002109cca64db80f95ff2d14530192ee3a57f51b90",
+    "GPL/base-src-55.tar.gz!base_ohio-8mb_build/4mb.busybox.config": "87a1bf45f5e09dd1824240ce4e9901015b766549eb376a875861f85fd225bdf3",
+    "GPL/base-src-55.tar.gz!base_ohio-8mb_build/8mb.busybox.config": "fdc38c85acec8698cee17528d9d2f4a60c90468e7a1a45f5ee0d1b8309448865"
+  },
+  "atlas_revision": "1bbf2fc3209a70d377c056ca7c20ad6fbc362a21"
+}

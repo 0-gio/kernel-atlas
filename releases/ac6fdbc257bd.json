@@ -1,0 +1,18 @@
+{
+  "model": "fritzbox",
+  "version": "04.40",
+  "bytes": "48519851",
+  "url": "https://osp.avm.de/fritzbox/fritzbox/fritzbox-source-files.04.40.tar.bz2",
+  "sha256": "d7d6666ed70aad7e0102d24de632cb7afabe0f83381f028276da876721d70b9e",
+  "components": [
+    {
+      "project": "linux",
+      "path": "GPL/base/kernel_8mb_26_build/kernel/linux-2.6.13.1",
+      "tree": "b126ec25bba482fcf56ae80184173d3fec0c2cd5",
+      "version": "2.6.13",
+      "commit": "60d526048b4103706fad9f0a36295d8369b76810"
+    }
+  ],
+  "configs": {},
+  "atlas_revision": "1bbf2fc3209a70d377c056ca7c20ad6fbc362a21"
+}
