@@ -1,0 +1,11 @@
+{
+  "catalogue": "b7a0babfa605e52360d2d1fc092a91691419202f",
+  "tips": {
+    "linux/main": "95fce6b0291f6259229e9f719a508f2eda85972a",
+    "linux/packages": "58631b56faef33c9d8ad4227fe1ef3088c348fbb",
+    "busybox/main": "06ed6a46a20a0d1307ca46718e93aca1caf9fa3d",
+    "busybox/packages": "ac6198ef2296dd6350b13e0ccf68e798966051f7",
+    "iproute2/main": "6afab8a89c43d5779a9117ef6a72871a3303f5bf",
+    "u-boot/main": "39e66d42323ca3f3bb033c73974143428cd98982"
+  }
+}

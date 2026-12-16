@@ -1,0 +1,7 @@
+{
+  "base": "bc5db895461ed6880bd480eecb4bc20514033ab9",
+  "generic files": "d5cfddb2b64ca93eaa92e89a6de19675dbb56e6a",
+  "ramips files": "132abbbc5fb0e0a15ab2971f2276c93d072a1b8f",
+  "generic patches": "46b9eef5be965ba50c8162707af63b5ffeaf3f2c",
+  "ramips patches": "d4da8dd53985fd03ca329d73e49c487d1b52e852"
+}

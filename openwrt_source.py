@@ -13,7 +13,7 @@ targets={'4825d20bf021':'4.14.241'}
 def digest(file):
     with file.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
 
-def build(row,archive,work):
+def build(row,archive,work,checkpoint=None):
     version=targets[ex.key(row)]
     suffix='4.14' if version.startswith('4.') else version
     base=work/f'linux-{version}.tar.xz'
@@ -25,6 +25,7 @@ def build(row,archive,work):
     with tempfile.TemporaryDirectory() as d:
         dest=Path(d)/'kernel'
         subprocess.run(['cp','-a',root,dest],check=True)
+        if checkpoint: checkpoint(dest,'base')
         inputs={}
         with libarchive.file_reader(str(archive)) as entries:
             for e in entries:
@@ -46,6 +47,7 @@ def build(row,archive,work):
                     if not p.resolve().is_relative_to(dest) or p.is_symlink():raise ValueError(p)
                     p.parent.mkdir(parents=True,exist_ok=True)
                     p.write_bytes(data);p.chmod(mode)
+            if checkpoint: checkpoint(dest,platform+' files')
         patches=[]
         for platform in ['generic','ramips']:
             for name in ['backport','pending','hack','patches']:
@@ -54,6 +56,7 @@ def build(row,archive,work):
                     if not k.startswith(prefix) or not k.endswith('.patch'):continue
                     subprocess.run(['patch','-s','-p1','-f','--no-backup-if-mismatch'],cwd=dest,input=inputs[k][0],check=True)
                     patches.append(k)
+            if checkpoint: checkpoint_tree=checkpoint(dest,platform+' patches')
         if not patches:raise ValueError('no patches')
         for layer in ['generic','ramips','ramips/mt7621']:
             for name in ['config-'+suffix,'config-default']:
@@ -74,7 +77,7 @@ def build(row,archive,work):
             rel=p.relative_to(dest).as_posix()
             if p.is_symlink():files[rel]=('120000',os.fsencode(os.readlink(p)))
             elif p.is_file():files[rel]=('100755' if p.stat().st_mode&0o100 else '100644',p.read_bytes())
-        c=dict(project='linux',tree=ex.store_tree('linux',files),version=version,
+        c=dict(project='linux',tree=checkpoint_tree if checkpoint else ex.store_tree('linux',files),version=version,
                path='target/linux/ramips + generic',profile='mt7621',config=h)
         return dict(row,bytes=str(archive.stat().st_size),sha256=digest(archive),components=[c],
                     configs={'mt7621/linux.config':h},layers=layers,patches=patches,
