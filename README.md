@@ -9,6 +9,11 @@ A missing component means the extractor did not identify a full source tree.
 
 ## Source histories
 
+Browse the component indexes for [Linux](https://github.com/0-gio/linux/tree/atlas),
+[BusyBox](https://github.com/0-gio/busybox/tree/atlas),
+[iproute2](https://github.com/0-gio/iproute2/tree/atlas) and
+[U-Boot](https://github.com/0-gio/u-boot/tree/atlas).
+
 Browse the [old and new commits](history/mapping.csv), [evidence](history/README.md)
 and [archive manifest](history/archive.csv). Join the two tables by association.
 Release tags identify exact source inputs, including unpatched inner tarballs.

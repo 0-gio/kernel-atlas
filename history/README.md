@@ -33,3 +33,32 @@ Use a clean input directory containing the two verified archives. Run `python3 r
 The active records use exact source and package commits. The old and new IDs are joined by [association](mapping.csv). An empty applied column means no additional BusyBox series was reconstructed for that entry. Build scripts continue to verify the fetched Git trees and any cross-project header blobs. The historical results remain tied to their original build revisions.
 
 Before switching defaults, run audit_history.py in a full checkout with the component repositories alongside it, then check_inputs.py. Compare published refs with the staged refs and exercise the build queue on a review branch. Keep each component's main and packages branches frozen. For rollback, select main as the component default again and revert the catalogue transition on a branch. The tag archive/ingestion/catalogue pins the original records and recipes. Preserve the new tags so links to both versions remain valid.
+
+## Verification results
+
+Fresh clones can be checked without downloading every kernel blob. Run
+`git clone --bare --filter=tree:0` for each GitHub component, naming the
+destination after the component without the .git suffix. From the sibling
+catalogue checkout run `python3 verify_refs.py`. The check resolves the
+archived commits, annotated release tags, package refs and commit tree IDs.
+For the full local audit use complete clones and run `python3 audit_history.py`
+and `python3 check_inputs.py`.
+
+The migration covers 2,107 associations. Of these, 279 match upstream trees
+and one follows the verified OpenWrt replay. The remaining 1,827 have
+unresolved parents. The separate BusyBox branches replay ten distinct
+source and package combinations. Historical CI evidence stays in results.csv.
+
+| CI run | Migrated inputs | Outcome |
+| --- | --- | --- |
+| [91](https://github.com/0-gio/kernel-atlas/actions/runs/49793237716) | ASUS BusyBox and U-Boot, Buffalo iproute2 | Both ASUS checks passed. Buffalo reproduced its original IPv6 header redefinition failure. |
+| [92](https://github.com/0-gio/kernel-atlas/actions/runs/49793695886) | ASUS iproute2 and AVM BusyBox with its patch series | Both passed. |
+| [93](https://github.com/0-gio/kernel-atlas/actions/runs/49794046347) | GL-MT1300 and ASUS 4G-AX56 Linux | Both linked vmlinux. |
+
+GitHub rejected the original iproute2 tag ss-060110 because its tagger line
+lacks a date. The [unaltered tag payload](ss-060110.tag) has Git tag object ID
+`ef96d319e9f32a2915c956218db45f4b2a5ce3af`. Verify with
+`git hash-object -t tag --literally history/ss-060110.tag`. The
+[source commit](https://github.com/0-gio/iproute2/commit/97aa798a1c8f3b2e60aa27320e9630940f0b8579)
+is available through the publication tags. The malformed upstream tag was
+left out of the component's tag namespace.
