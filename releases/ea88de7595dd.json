@@ -18,19 +18,19 @@
       "path": "E7350_v1.0.00.024_GPL/dl/busybox-1.25.1.tar.bz2!busybox-1.25.1",
       "tree": "a21af52c6c5ca600de2033858fa7a399e6af92c1",
       "version": "1.25.1",
-      "commit": "2c7338ec345e93fe852080012bcbbdd1ec51557d"
+      "commit": "b209183246bb477ef6f35ec6680359452458ebf9"
     },
     {
       "project": "iproute2",
       "path": "E7350_v1.0.00.024_GPL/dl/iproute2-4.16.0.tar.xz!iproute2-4.16.0",
       "tree": "e876264a4377e2aca66200c2f6650b8bf00e1ef4",
-      "commit": "4cf1bb3938ddd0bc2bdcf93aca7fc98aad966bed"
+      "commit": "4b6c4177ee66421770f0bbcc765c29135e44d921"
     },
     {
       "project": "iproute2",
       "path": "E7350_v1.0.00.024_GPL/dl/iproute2-4.4.0.tar.xz!iproute2-4.4.0",
       "tree": "ca28a772650d43815b78b7cee6ac5bf6e71bb614",
-      "commit": "95eb55350923b812e65878546a347fa1ffc90316"
+      "commit": "92a0236a3cdf3438000834121b7ea8a09f1f52b1"
     },
     {
       "project": "linux",
@@ -38,7 +38,7 @@
       "tree": "e2e3a5232c8364feec75238a5313970890893f94",
       "version": "4.4.177",
       "profile": "mips/mt7621_defconfig",
-      "commit": "9a8ec496cd9e2777d8c5ad213eda9bc1092c3bbc"
+      "commit": "5aedded2dbfd608e3ccc5e02b0edb4a37efced26"
     },
     {
       "project": "u-boot",
@@ -46,7 +46,7 @@
       "tree": "49b2bb6b2d5cdf409d5c457a0ab39c7bd3dc9dcf",
       "version": "2014.10",
       "profile": "qemu_mips_defconfig",
-      "commit": "05315fbffff2c7e45e5b70f1ab7c04b5f889c21e"
+      "commit": "9782d4b0a2b98cb560584d590e886a17d65e1dfb"
     }
   ],
   "configs": {},

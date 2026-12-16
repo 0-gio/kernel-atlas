@@ -18,13 +18,13 @@
       "path": "GPL_RT-ACRH26_3.0.0.4.382.51199-gaac18b1.tgz!asuswrt/release/src/router/busybox-1.17.4",
       "tree": "169d505c7b28700a3092084815b7fc7f5bbe5718",
       "version": "1.17.4",
-      "commit": "d7f56ae6c99686b21905573ad253a06b5ba00da7"
+      "commit": "87c03ee59d2044112b014ab92489f2c784662274"
     },
     {
       "project": "iproute2",
       "path": "GPL_RT-ACRH26_3.0.0.4.382.51199-gaac18b1.tgz!asuswrt/release/src/router/iproute2-3.x",
       "tree": "1a5a710353e32ccb188d0ec0d57cd43762934b6f",
-      "commit": "7019668db13899223d1433d4656dc49f33c187fc"
+      "commit": "20c4f95bb9e95c90555c310a6deb3bfba10d3e9f"
     },
     {
       "project": "linux",
@@ -32,14 +32,14 @@
       "tree": "a73a2e398968c70af6c613643c510ebf321552ea",
       "version": "3.10.14",
       "profile": "config_base",
-      "commit": "3d1791403610eede6f631d541ac8e00082ce2380"
+      "commit": "3ad167821a8a69492507c0f950c36c35fdfbb2f8"
     },
     {
       "project": "u-boot",
       "path": "GPL_RT-ACRH26_3.0.0.4.382.51199-gaac18b1.tgz!asuswrt/release/src-ra-5010/Uboot",
       "tree": "1a8ff39cee46903e4c2f18c4f6314f95f6f53770",
       "profile": "config_acrh26",
-      "commit": "58aaa540427ca4f771da831d6138296f97cd148e"
+      "commit": "cf750ef82a39eafada3a1a9f39df1994e92517a3"
     }
   ],
   "configs": {},

@@ -18,13 +18,13 @@
       "path": "C60V3_GPL_code/openwrt/dl/busybox-1.19.4.tar.bz2!busybox-1.19.4",
       "tree": "11793447075d012f20bcd4bb1a8291d86f94520a",
       "version": "1.19.4",
-      "commit": "06ed6a46a20a0d1307ca46718e93aca1caf9fa3d"
+      "commit": "f99811908419608e3ab81393d0177cc456101e4b"
     },
     {
       "project": "iproute2",
       "path": "C60V3_GPL_code/openwrt/dl/iproute2-3.3.0.tar.bz2!iproute2-3.3.0",
       "tree": "9ab8e8cc2533e6bbdf256541509f74439976f450",
-      "commit": "6afab8a89c43d5779a9117ef6a72871a3303f5bf"
+      "commit": "4bb00cd2b7525ad7d6cf6bbea945ad6e546873f4"
     },
     {
       "project": "linux",
@@ -32,7 +32,7 @@
       "tree": "49e547dd4551f1df74bdd9c210962fda4f1751a8",
       "version": "3.3.8",
       "profile": "mips/malta_defconfig",
-      "commit": "d8bd5b830363358203433c8d4b60bbc1b16580bb"
+      "commit": "54743f7d63908defac2a6c7f4575e99d190c5145"
     },
     {
       "project": "linux",
@@ -40,7 +40,7 @@
       "tree": "4f948de07286b8131ea619b9b73412d5eacf1b62",
       "version": "3.3.8",
       "profile": "mips/malta_defconfig",
-      "commit": "75a5255d6ab85d6711f60717e312d9b5367fd6dd"
+      "commit": "45b921eb194f9122ee372546b90dcf6e90593f74"
     },
     {
       "project": "u-boot",
@@ -48,7 +48,7 @@
       "tree": "fa36514284976b6135560f9c6375e5a3dffb4584",
       "version": "2010.03",
       "profile": "qemu_mips_config",
-      "commit": "3b325c8e1d2bc137c8595fff5b123ed45d862722"
+      "commit": "ca6e1c136ddb720c3bb2cc043b99f7f06bc46c55"
     },
     {
       "project": "u-boot",
@@ -56,7 +56,7 @@
       "tree": "86b5bd6c2da366dc95f9f513d54d27b115f3681f",
       "version": "2012.04.01",
       "profile": "qemu_mips_config",
-      "commit": "ebb96fc156e4b7653ff67a3f634106155d7051bd"
+      "commit": "7797e4a693a2baafe27b95851c4e4e68aad16ebd"
     },
     {
       "project": "u-boot",
@@ -64,7 +64,7 @@
       "tree": "12149cd39fbb49153603122d5ed5c99c22f43ac0",
       "version": "2012.07",
       "profile": "qemu_mips_config",
-      "commit": "39e66d42323ca3f3bb033c73974143428cd98982"
+      "commit": "615c9e0b77fc88daa84b54706d3d0acc2d038549"
     }
   ],
   "configs": {},

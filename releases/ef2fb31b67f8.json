@@ -18,13 +18,13 @@
       "path": "GPL_RT-AC58U_3.0.0.4.382.52243-g06ac406.tgz!asuswrt/release/src/router/busybox-1.17.4",
       "tree": "7885e6c387b7394745fac1db2a4ee5b0bc845fb7",
       "version": "1.17.4",
-      "commit": "6cb1ef19ec38878467dd1a3ddcb4251eb8b23055"
+      "commit": "58960d3a4a3d622e44d79325300683a2cbb0a9a3"
     },
     {
       "project": "iproute2",
       "path": "GPL_RT-AC58U_3.0.0.4.382.52243-g06ac406.tgz!asuswrt/release/src/router/iproute2-3.x",
       "tree": "1a5a710353e32ccb188d0ec0d57cd43762934b6f",
-      "commit": "a7ab4860b402fb326844d614ff53dd7305afe210"
+      "commit": "20c4f95bb9e95c90555c310a6deb3bfba10d3e9f"
     },
     {
       "project": "linux",
@@ -32,7 +32,7 @@
       "tree": "8d7258f1f07e5189312db64028f2c65f31abb645",
       "version": "3.14.77",
       "profile": "config_base",
-      "commit": "eed39de877c1f5b2d60920486bf1a39e78c1fe00"
+      "commit": "96f57a6996c743b0bfc45c98079f7c4e8ca2fe80"
     },
     {
       "project": "u-boot",
@@ -40,7 +40,7 @@
       "tree": "53de19b987272633e71bf97ca941c8c7dbbc4bd7",
       "version": "2013.07",
       "profile": "qemu_mips_config",
-      "commit": "ff30b69823da9134a83871ac5f2d4b2cc5dc1b6b"
+      "commit": "23406dee9948999f447d701e7c4d7e9a05f6d811"
     },
     {
       "project": "u-boot",
@@ -48,7 +48,7 @@
       "tree": "eb35b281959f43d69f6f4c1079e0bf2623de1a6b",
       "version": "2012.07",
       "profile": "ipq40xx_cdp_config",
-      "commit": "bfdc05d4f46550943d1111ba72d04782340aa325"
+      "commit": "a6de0704c84ab6fc2825be8ca56abbaf35aabd1c"
     }
   ],
   "configs": {},

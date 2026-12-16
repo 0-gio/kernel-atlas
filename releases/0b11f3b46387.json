@@ -18,13 +18,13 @@
       "path": "GPL_RT-AC85U_3.0.0.4.382.52064-g5f50936.tgz!asuswrt/release/src/router/busybox-1.17.4",
       "tree": "1557aa2674f1d36523a853012f1d48cccaa576df",
       "version": "1.17.4",
-      "commit": "e7c9595e1145f93ec48786ca96c2e33eb8348ade"
+      "commit": "65596c37dd159a9a3b7adccc689b73131e7f18a1"
     },
     {
       "project": "iproute2",
       "path": "GPL_RT-AC85U_3.0.0.4.382.52064-g5f50936.tgz!asuswrt/release/src/router/iproute2-3.x",
       "tree": "1a5a710353e32ccb188d0ec0d57cd43762934b6f",
-      "commit": "10e30ff0144fe5cafb06f44ab442eda8869ac807"
+      "commit": "20c4f95bb9e95c90555c310a6deb3bfba10d3e9f"
     },
     {
       "project": "linux",
@@ -32,14 +32,14 @@
       "tree": "4666e9fbdf6705ea81047e10a36d0e74cf01434f",
       "version": "3.10.14",
       "profile": "config_base",
-      "commit": "0e8dff6f9022e12301fd2260c71f5fe38f70680a"
+      "commit": "d2d98c28ab58b7b5e7972f973ea3aeb601886669"
     },
     {
       "project": "u-boot",
       "path": "GPL_RT-AC85U_3.0.0.4.382.52064-g5f50936.tgz!asuswrt/release/src-ra-5010/Uboot",
       "tree": "36608e0890a6ccfcb4d9c38d71ca7d65f1cf10c0",
       "profile": "config_ac85u",
-      "commit": "bddb9e411f6b10173eec7a268c3c37e591d6c877"
+      "commit": "48416a3bf53684657e364bf540c391faca4362ca"
     }
   ],
   "configs": {},

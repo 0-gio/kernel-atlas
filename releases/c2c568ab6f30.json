@@ -19,21 +19,21 @@
         "0005-nslookup-sanitize-all-printed-strings-with-printable.patch",
         "0006-avm-telnetd.patch"
       ],
-      "commit": "ba5d53bd8eb54991385167f16fd1d7ac2b2732b2",
-      "package_commit": "a951f97e89edd72f41e0612dc6d3445a0cb8a2d8"
+      "commit": "c61df09cc1dde1c64106a9ee818612b46d07186b",
+      "package_commit": "46c759459f80b071ad4817b674219e337eed9334"
     },
     {
       "project": "iproute2",
       "path": "sources/iproute2",
       "tree": "4561ff1c276fae50352bc356280785d100185e05",
-      "commit": "adb711833809dbcfcd98b6e3dc58e5aa24666d70"
+      "commit": "999b3fe9220305c474d728cf247df53e5130a2c6"
     },
     {
       "project": "linux",
       "path": "sources/kernel/linux",
       "tree": "c5f346b81c33293a113ed5fdb2ff0a67e8291536",
       "version": "5.15.111",
-      "commit": "0bf5d358ff706dc8989de9ddee9553ea6aa30354"
+      "commit": "a722ff50a73005af6a1fcf933741c502508dd159"
     }
   ],
   "configs": {

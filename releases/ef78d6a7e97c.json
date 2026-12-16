@@ -10,7 +10,7 @@
       "path": "GPL/GPL-kernel.tar.gz!linux",
       "tree": "bc07358ad0ce54ac1ea5541f1a7a4e56c84ee0dc",
       "version": "4.9.199",
-      "commit": "5ba2821ed134118a2cda679b4ead4fc0e49225df"
+      "commit": "bfd30e937898b8b273427cf7df12bc38c92f4b86"
     },
     {
       "project": "busybox",
@@ -28,14 +28,14 @@
         "0007-avm-relro.patch",
         "0008-TFTP-support-for-Docsis-specification.patch"
       ],
-      "commit": "97171c3d0345a8988d620bd3aaf852947d7bef33",
-      "package_commit": "1638359e0f0a130f5b646783a26bd72eef1154b2"
+      "commit": "2c3b368c045e88233f2dbf4f9cb166a0525d7c90",
+      "package_commit": "9bf366ded4363efa34009be96e0ec1370d2ab02e"
     },
     {
       "project": "iproute2",
       "path": "GPL/GPL-iproute2.tar.gz!.",
       "tree": "ba05a3189a075208ae7d6098dcfab8f21e73eb81",
-      "commit": "93f290f6e5bc8ec5e99d6969251038fb399d4d3e"
+      "commit": "575beee49a8968297e4743f4f022a5e366496c70"
     }
   ],
   "configs": {

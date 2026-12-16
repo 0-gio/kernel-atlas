@@ -18,13 +18,13 @@
       "path": "GPL_RT-AC82U_3.0.0.4.382.52517-gb4d36a6.tgz!asuswrt/release/src/router/busybox-1.17.4",
       "tree": "0fd3c7675543e5796c1cf574c94883d22ab3d5cd",
       "version": "1.17.4",
-      "commit": "59992e1e36b4a33b7c392897a00576334fd0cb4a"
+      "commit": "f05a2c1b934da12b48dcf6aa6cde7d55f56bc067"
     },
     {
       "project": "iproute2",
       "path": "GPL_RT-AC82U_3.0.0.4.382.52517-gb4d36a6.tgz!asuswrt/release/src/router/iproute2-3.x",
       "tree": "1a5a710353e32ccb188d0ec0d57cd43762934b6f",
-      "commit": "38558f546240f789a5233f35ac3a197ac5467498"
+      "commit": "20c4f95bb9e95c90555c310a6deb3bfba10d3e9f"
     },
     {
       "project": "linux",
@@ -32,7 +32,7 @@
       "tree": "8d7258f1f07e5189312db64028f2c65f31abb645",
       "version": "3.14.77",
       "profile": "config_base",
-      "commit": "5b90b5f2e29ec4ddce98cb92c4233eab2994ebeb"
+      "commit": "96f57a6996c743b0bfc45c98079f7c4e8ca2fe80"
     },
     {
       "project": "u-boot",
@@ -40,7 +40,7 @@
       "tree": "53de19b987272633e71bf97ca941c8c7dbbc4bd7",
       "version": "2013.07",
       "profile": "qemu_mips_config",
-      "commit": "25531043b490e912ee01d014f897a932dc51a9f1"
+      "commit": "23406dee9948999f447d701e7c4d7e9a05f6d811"
     },
     {
       "project": "u-boot",
@@ -48,7 +48,7 @@
       "tree": "eb35b281959f43d69f6f4c1079e0bf2623de1a6b",
       "version": "2012.07",
       "profile": "ipq40xx_cdp_config",
-      "commit": "48dc7a3932e9b226da1a004aa8677a1e033d5989"
+      "commit": "a6de0704c84ab6fc2825be8ca56abbaf35aabd1c"
     }
   ],
   "configs": {},

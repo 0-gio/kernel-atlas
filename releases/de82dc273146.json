@@ -18,13 +18,13 @@
       "path": "publication/src/busybox/busybox-1.19.4.tar.bz2!busybox-1.19.4",
       "tree": "11793447075d012f20bcd4bb1a8291d86f94520a",
       "version": "1.19.4",
-      "commit": "5004140e213553c8157ad1e448d47f5d13b77661"
+      "commit": "f99811908419608e3ab81393d0177cc456101e4b"
     },
     {
       "project": "iproute2",
       "path": "publication/src/iproute2/iproute2-3.11.0.tar.xz!iproute2-3.11.0",
       "tree": "8db23011f3a244c75d97f75cc291b7fbd82ad0c1",
-      "commit": "64cb943edf6c7fee8fcab70a2b8ba673271c9b99"
+      "commit": "d3c77c46cdaf25f34a5f31df333c69de7f157f73"
     },
     {
       "project": "linux",
@@ -32,7 +32,7 @@
       "tree": "7bcc961b93150e1bc87545f760399f0781867017",
       "version": "4.4.60",
       "profile": "arm64/defconfig",
-      "commit": "b6347b12c472c039955d056784e2af45b336123e"
+      "commit": "2b81de3346ff01d5d1ecaaf68a408951ea64a4c6"
     },
     {
       "project": "u-boot",
@@ -40,7 +40,7 @@
       "tree": "ed2b3e6d1dee83e66b7d87db013630c70a24f873",
       "version": "2013.10",
       "profile": "qemu_mips_config",
-      "commit": "e1fc90b59a84333ea41af123b82ca510931e3cfc"
+      "commit": "c7fc6dd7436ddaccae236697b2cd50bc060ba678"
     }
   ],
   "configs": {},

@@ -18,13 +18,13 @@
       "path": "ZyXEL_EMG2926-Q10A-31bef257086384301a71060cab65cd64824f17f1/TT-7C0/Release_AAVK/dl/busybox-1.19.4.tar.bz2!busybox-1.19.4",
       "tree": "11793447075d012f20bcd4bb1a8291d86f94520a",
       "version": "1.19.4",
-      "commit": "8e3bb97c2e78d0b84f06bf7328d14204e9e7889a"
+      "commit": "f99811908419608e3ab81393d0177cc456101e4b"
     },
     {
       "project": "iproute2",
       "path": "ZyXEL_EMG2926-Q10A-31bef257086384301a71060cab65cd64824f17f1/TT-7C0/Release_AAVK/dl/iproute2-3.3.0.tar.bz2!iproute2-3.3.0",
       "tree": "9ab8e8cc2533e6bbdf256541509f74439976f450",
-      "commit": "0f45376736f51aa5cde358cd575500aa116f7504"
+      "commit": "4bb00cd2b7525ad7d6cf6bbea945ad6e546873f4"
     },
     {
       "project": "linux",
@@ -32,7 +32,7 @@
       "tree": "49e547dd4551f1df74bdd9c210962fda4f1751a8",
       "version": "3.3.8",
       "profile": "mips/malta_defconfig",
-      "commit": "c3dd349e19977baf63640936b60adfd4c0126747"
+      "commit": "54743f7d63908defac2a6c7f4575e99d190c5145"
     },
     {
       "project": "u-boot",
@@ -40,7 +40,7 @@
       "tree": "6054bd3b3a70c5f40cd6354e879837a62e8ad5ff",
       "version": "2009.11",
       "profile": "qemu_mips_config",
-      "commit": "01144439edd124e1df0c123f262b4a9d2ca43f84"
+      "commit": "a200a7c04d89853d2a1395b96d8ca5e3dd754551"
     },
     {
       "project": "u-boot",
@@ -48,7 +48,7 @@
       "tree": "86b5bd6c2da366dc95f9f513d54d27b115f3681f",
       "version": "2012.04.01",
       "profile": "qemu_mips_config",
-      "commit": "8d5bc935ed9fbc2c29cac8e32452ab2f305c5596"
+      "commit": "7797e4a693a2baafe27b95851c4e4e68aad16ebd"
     }
   ],
   "configs": {},

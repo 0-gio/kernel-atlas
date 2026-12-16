@@ -31,7 +31,7 @@
       "version": "5.6.3",
       "profile": "mips/ath79_defconfig",
       "platform": "AR7242 / QCA9556 / QCA9558",
-      "commit": "111102fcdbebcc83d1f58ad5f186ea3421a23e90"
+      "commit": "37cb83263cf898e4ca3c5e7a9ef1206a7be44b44"
     },
     {
       "project": "linux",
@@ -40,7 +40,7 @@
       "version": "5.6.3",
       "profile": "arm/qcom_defconfig",
       "platform": "IPQ4018 / IPQ4019",
-      "commit": "111102fcdbebcc83d1f58ad5f186ea3421a23e90"
+      "commit": "37cb83263cf898e4ca3c5e7a9ef1206a7be44b44"
     }
   ],
   "configs": {},

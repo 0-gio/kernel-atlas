@@ -9,14 +9,14 @@
       "project": "busybox",
       "path": "fritzbox_opensrc/base_ohio-8mb_build/busybox-1.00-pre3",
       "tree": "1350e4c535b34d4fabcf94a31c303bd342ea9e06",
-      "commit": "086c23b9642b2b728d69ae54f94cd887208b69ef"
+      "commit": "491559428ad6d613f7f2fa2af4ec4b8874e03c5d"
     },
     {
       "project": "linux",
       "path": "fritzbox_opensrc/kernel_ohio-8mb_build/kernel/linux-2.4.17_mvl21",
       "tree": "a4b4c88b682193ea4bb58ff178277a528673f23b",
       "version": "2.4.17",
-      "commit": "90f0fa51909c7a508b140d27f60c391baf9dcc33"
+      "commit": "35ea738995a8904d3ac102e5e47fb11a9c21c421"
     }
   ],
   "configs": {

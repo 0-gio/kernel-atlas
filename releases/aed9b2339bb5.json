@@ -21,21 +21,21 @@
         "0007-avm-relro.patch",
         "0008-TFTP-support-for-Docsis-specification.patch"
       ],
-      "commit": "e472322dc03198f65106fef1edfae630a434ddba",
-      "package_commit": "252bf7e8690c6f0f0dc4d87ee6c5d3c664cca403"
+      "commit": "2c3b368c045e88233f2dbf4f9cb166a0525d7c90",
+      "package_commit": "9bf366ded4363efa34009be96e0ec1370d2ab02e"
     },
     {
       "project": "iproute2",
       "path": "sources/iproute2",
       "tree": "ba05a3189a075208ae7d6098dcfab8f21e73eb81",
-      "commit": "a200c69d3289d7b2a701bc6181888bd1ff218883"
+      "commit": "575beee49a8968297e4743f4f022a5e366496c70"
     },
     {
       "project": "linux",
       "path": "sources/kernel/linux",
       "tree": "c834b79da169c4dbd4d787d5fdf69016b3674b3c",
       "version": "4.9.250",
-      "commit": "ecd711e363c6c530ecd58cde82bdf966a714b9ff"
+      "commit": "d8fff18dc9943757da3876acdcd1c566142a2b1c"
     }
   ],
   "configs": {

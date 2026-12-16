@@ -19,14 +19,14 @@
       "tree": "80c3d6d8541b762b7fde587c5702cca639c55c3b",
       "version": "3.10.108",
       "profile": "mips/malta_defconfig",
-      "commit": "65bac018b59e285fc9ee1f46d6baa549797a1daf"
+      "commit": "d7708773d073668b3652115193a9538623228f0b"
     },
     {
       "project": "u-boot",
       "path": "Archer_AX23v1_GPL/mtk_ApSoC_5050/Uboot",
       "tree": "276125e02e083664b61b42167f7b0c58b6777ff3",
       "profile": "mt7621_mp",
-      "commit": "a27b8052ce7b08c18124f0fe78cca5da8f36ed21"
+      "commit": "32060fd1ee064990f4d6b641ab491826b17d5010"
     }
   ],
   "configs": {},

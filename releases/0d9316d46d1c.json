@@ -27,16 +27,16 @@
         "0013-testsuite-tar-tests-fix-test-after-cve-2025-46394.patch",
         "0014-wget-dont-allow-control-characters-or-spaces-in-the-URL.patch"
       ],
-      "commit": "c41cefe769ef5c922bfeae5871ee3472975c5478",
-      "package_commit": "1706aeba5d5bce388e8f8094549924a21b14fb04"
+      "commit": "31c111cdb168a7513d81be19d3552d40b5caebd0",
+      "package_commit": "f2fabdc4fdc0a26189b7ff831d589f04e4222149"
     },
     {
       "project": "iproute2",
       "path": "sources/iproute2",
       "tree": "62c181f8d65cc8b0ba2f34f214b1b0ebd8789fdd",
-      "commit": "4e87ef166aaff8b05a6a6b2065b21aec7251c1ab",
+      "commit": "5701e281f17fe9491e2b52dc185531a7e64a7776",
       "nss_header": {
-        "commit": "6cf4b3233865cbf1f81be7172875642fb499c974",
+        "commit": "a9e17f465f1902b650304a1b761dadfc99cab0fc",
         "path": "include/uapi/linux/pkt_sched.h",
         "blob": "aeafc4626e0feee4376cc3818b06d093d3add362"
       }
@@ -46,7 +46,7 @@
       "path": "sources/kernel/linux",
       "tree": "ac249172943052c0bcd18379ec23abd4a7469998",
       "version": "5.4.213",
-      "commit": "6cf4b3233865cbf1f81be7172875642fb499c974"
+      "commit": "a9e17f465f1902b650304a1b761dadfc99cab0fc"
     }
   ],
   "configs": {

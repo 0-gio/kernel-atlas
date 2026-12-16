@@ -18,13 +18,13 @@
       "path": "GPL_4G-AX56_3.0.0.4.382.45718-g1b94c55.tgz!asuswrt/release/src/router/busybox",
       "tree": "87159d465a3cfc12ed60f4a0e38a47e4f684c088",
       "version": "1.25.1",
-      "commit": "4bd7706a5a4ba007cda3697f57ec60772c078a23"
+      "commit": "72d6b4fca63028fe569969a4524735aa87117c62"
     },
     {
       "project": "iproute2",
       "path": "GPL_4G-AX56_3.0.0.4.382.45718-g1b94c55.tgz!asuswrt/release/src/router/iproute2-3.x",
       "tree": "86299c4a360b5e3d1491c5089b90757c97b2fc91",
-      "commit": "77ed681f08db1e79e9c40c473c2b410d46aee052"
+      "commit": "5d104d5d39c015152ae1f6304f061485a1c83288"
     },
     {
       "project": "linux",
@@ -32,7 +32,7 @@
       "tree": "f338bf85955660c89411d15efd4747e0abc42554",
       "version": "4.4.198",
       "profile": "mips/mt7621_defconfig",
-      "commit": "e41f430a6b7da22983c7ea9e75224c22b162451c"
+      "commit": "bd62a7c4cf345e24cd98b235a398dea2a6610131"
     },
     {
       "project": "u-boot",
@@ -40,7 +40,7 @@
       "tree": "a92b1879a84f8f786fe47eebd0c054030adbf800",
       "version": "2014.10",
       "profile": "qemu_mips_defconfig",
-      "commit": "3eb7273905c7205d16f725047b39aac045afca42"
+      "commit": "6a4b209bcb9ad1f9a24fcdeeb25b41e1ce544328"
     }
   ],
   "configs": {},

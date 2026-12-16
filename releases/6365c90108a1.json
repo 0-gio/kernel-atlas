@@ -19,16 +19,16 @@
         "0005-udhcpc-when-decoding-DHCP_SUBNET-ensure-it-is-4-bytes-long.patch",
         "0006-avm-telnetd.patch"
       ],
-      "commit": "1b5bf9073fafbdb55a626de4effe2ddf480d5373",
-      "package_commit": "a6b85c1e1f1826676c01ef14ce36fce17a034e71"
+      "commit": "2c3b368c045e88233f2dbf4f9cb166a0525d7c90",
+      "package_commit": "61802289793fe8b35094a3cb37a8617fa3d2473d"
     },
     {
       "project": "iproute2",
       "path": "sources/iproute2",
       "tree": "ca55893a7abb7554e6d142b896d6a41f9c1baba5",
-      "commit": "19636b402ff771fe3e496fae24283ac81a549f1b",
+      "commit": "db8193a68987eb786e4df1481fc3d8e3bc8a096c",
       "cake_header": {
-        "commit": "71038d1cd31a1a0eaa6eb230188f0cb1eaa02a38",
+        "commit": "3f5e4d95d4fb26d6d44689f07e188283dd5163db",
         "path": "net/avm_pa/include/uapi/avm/avm_pa/pkt_sched_cake.h",
         "blob": "823b8c997e0679ed4c639de3888611fd509022e4"
       }
@@ -38,7 +38,7 @@
       "path": "sources/kernel/linux",
       "tree": "bc0592299039cd4a3ea6b4375329e55c9bdb62b9",
       "version": "4.9.325",
-      "commit": "71038d1cd31a1a0eaa6eb230188f0cb1eaa02a38"
+      "commit": "3f5e4d95d4fb26d6d44689f07e188283dd5163db"
     }
   ],
   "configs": {

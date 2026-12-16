@@ -17,7 +17,7 @@
       "project": "busybox",
       "path": "branch_ap136/apps/busybox-1.01",
       "tree": "014b1f4a2a86c766a50ccd7812a24b34eaff84d6",
-      "commit": "1c1740abf782b9976e8f5af72e0be857d066cef1"
+      "commit": "f6296839d690008052fdedee9c231834c7743a92"
     },
     {
       "project": "linux",
@@ -25,7 +25,7 @@
       "tree": "f97a99b0cfc8c48f0f19b4c23121dee95b1ade51",
       "version": "2.6.31",
       "profile": "mips/ap135_hnat_1043_defconfig",
-      "commit": "f14ccec937cdc74a8737e2cf6a44d4d94da12e33"
+      "commit": "dafc8cea816d9c16402efc68f0c09736e9f6b35d"
     },
     {
       "project": "u-boot",
@@ -33,7 +33,7 @@
       "tree": "1abd959755e5a586252d521688a2bc912f8b031c",
       "version": "1.1.4",
       "profile": "ap135_hnat_config",
-      "commit": "9ce2ae0ce5bd6ba54506a8994405be0868644bc6"
+      "commit": "3734cb64bb9f5fb9154247ce43bf7fcdf1d9adb1"
     }
   ],
   "configs": {},

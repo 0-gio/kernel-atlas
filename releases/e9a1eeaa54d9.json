@@ -19,7 +19,7 @@
       "tree": "e2e5c019b1ee4306f6dcf021c3b9d8f148f8a498",
       "version": "4.4.60",
       "profile": "shipped",
-      "commit": "5c985d7d2674e431f06f805cdda35fb578b28bec"
+      "commit": "3434aa2a98be70e62b1e9613931c36ca45ec30b8"
     },
     {
       "project": "u-boot",
@@ -27,7 +27,7 @@
       "tree": "47feeda193a1df4ca723c82b83e38d4f55297c33",
       "version": "2016.01",
       "profile": "ipq807x_defconfig",
-      "commit": "f4d665c43d99c41a01bac8ff18da6617017fce0b"
+      "commit": "f42c7ac76aa92be76d56b9721f1d510936e4eb5a"
     }
   ],
   "configs": {},

@@ -18,26 +18,26 @@
       "path": "GPL_DSL_AC88U_v11006_build591/DSL-AC88U_FW_V1_10_06_Build591_GPL_official.tar.bz2!DSL-AC88U_FW_V1_10_06_Build591_GPL_official/extern/broadcom-bsp-4.16L05/userspace/gpl/apps/busybox",
       "tree": "a7779f67df605bb6c62811b300c26d8e518d3f9c",
       "version": "1.17.2",
-      "commit": "1935dea05bb4e6f2039be20238e3937f95eb58b3"
+      "commit": "cf69a250bca4ae4c2f7dd00435d3f750d5f3c86f"
     },
     {
       "project": "busybox",
       "path": "GPL_DSL_AC88U_v11006_build591/DSL-AC88U_FW_V1_10_06_Build591_GPL_official.tar.bz2!DSL-AC88U_FW_V1_10_06_Build591_GPL_official/extern/broadcom-bsp-4.16L05/userspace/gpl/apps/busybox.tar.bz2!busybox",
       "tree": "4446690d48e1fa2ad98be38e8d6e66e4d299b5f4",
       "version": "1.17.2",
-      "commit": "eb9bf201b1ce5771c2d472279f1fef52ffa12ac3"
+      "commit": "0a26d575a267e9d8b9a5f885df9f9806706c0acc"
     },
     {
       "project": "iproute2",
       "path": "GPL_DSL_AC88U_v11006_build591/DSL-AC88U_FW_V1_10_06_Build591_GPL_official.tar.bz2!DSL-AC88U_FW_V1_10_06_Build591_GPL_official/extern/broadcom-bsp-4.16L05/userspace/gpl/apps/iproute2",
       "tree": "6bed2b7d8903c30b43b7c7de82cf722b5751a821",
-      "commit": "abeb9a6240c76cc125a6c686f387d23d22d8f138"
+      "commit": "3633629629cbef3eb65bcd053b350e6fc13c67b6"
     },
     {
       "project": "iproute2",
       "path": "GPL_DSL_AC88U_v11006_build591/DSL-AC88U_FW_V1_10_06_Build591_GPL_official.tar.bz2!DSL-AC88U_FW_V1_10_06_Build591_GPL_official/extern/broadcom-bsp-4.16L05/userspace/gpl/apps/iproute2.tar.bz2!iproute2",
       "tree": "bc421c447ac2312076203b4ec32092b8bbd0c1b2",
-      "commit": "0a042159c191572eaf0130eb6d2aa7d8faaa4c4e"
+      "commit": "7cd96eee69865e8e973a9364e0110c286108a283"
     },
     {
       "project": "linux",
@@ -45,7 +45,7 @@
       "tree": "fb4b7112696ce6b498cb1a11ee629440cdc3c667",
       "version": "3.4.11",
       "profile": "shipped",
-      "commit": "714daaa279163e2bc035ae3bf4bfc801c0f42829"
+      "commit": "63c7bbb45d718d944f0d6f7ae1c3d1725f94001e"
     }
   ],
   "configs": {},

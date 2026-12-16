@@ -17,19 +17,19 @@
       "project": "busybox",
       "path": "gpl_wxr-6000-series_v3.54/app/busybox-1.00.tar.bz2!busybox-1.00",
       "tree": "3765a877a93c792964ae23a4fe9c1d27f976803d",
-      "commit": "e4f0f64a0e83323ad2994fffd74674a0220a4c9c"
+      "commit": "0349eaa482ec5da8c538b0827fe4e4677b683df2"
     },
     {
       "project": "iproute2",
       "path": "gpl_wxr-6000-series_v3.54/app/iproute2-3.9.0.zip!iproute2-3.9.0",
       "tree": "24bb9a640d0b899d820de9171870bcdd86251c05",
-      "commit": "5ec5bf2dd796d3344b720340f8daa3016fd2e1eb"
+      "commit": "74c2f602f68c91fb73eed4ac4c68cdba640f1205"
     },
     {
       "project": "iproute2",
       "path": "gpl_wxr-6000-series_v3.54/qca_networking2020spf11.2.tar.xz!qca_networking2020spf11.2/qsdk/dl/iproute2-4.0.0.tar.xz!iproute2-4.0.0",
       "tree": "562542c41257cd84972b44be075618c2a0a4debe",
-      "commit": "a0c6e518630ff758f806c1b7d8e66ab453e2fa8c"
+      "commit": "aed6d85d1594bcd1c08c43e8d09c300abaa72a11"
     },
     {
       "project": "linux",
@@ -37,7 +37,7 @@
       "tree": "f427904bc49b0015a457ffbc714a8dd87d9c649f",
       "version": "4.4.60",
       "profile": "arm64/defconfig",
-      "commit": "246364952735b9e3301653bbc62365845fa004d1"
+      "commit": "ff9322f6b316f7be4223c2d841d3a66d6e35f40d"
     },
     {
       "project": "u-boot",
@@ -45,7 +45,7 @@
       "tree": "49b2bb6b2d5cdf409d5c457a0ab39c7bd3dc9dcf",
       "version": "2014.10",
       "profile": "qemu_mips_defconfig",
-      "commit": "a1b6c94577ed1c5f68c3a51b1130944d62e62b1f"
+      "commit": "9782d4b0a2b98cb560584d590e886a17d65e1dfb"
     },
     {
       "project": "u-boot",
@@ -53,7 +53,7 @@
       "tree": "ac842462d7f21103c4ac429022f9d842b784d70c",
       "version": "2016.01",
       "profile": "ipq807x_defconfig",
-      "commit": "de7e949f579176707d5d2fc4eb5ae734acb268df"
+      "commit": "071d90e9d569e0ef9d6d300c4b253396cf57890d"
     }
   ],
   "configs": {},

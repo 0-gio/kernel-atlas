@@ -10,14 +10,14 @@
       "path": "GPL/GPL-gcc.tar.gz!dl/busybox-1.20.2.tar.bz2!busybox-1.20.2",
       "tree": "2638387178471d00ef96af990f7d34a395909598",
       "version": "1.20.2",
-      "commit": "ef68701d1a633aa6eb97c2da61c20166f364703f"
+      "commit": "83785f0ebcad58157bb7d866037664ab95563f48"
     },
     {
       "project": "linux",
       "path": "GPL/GPL-release_kernel.tar.gz!linux-2.6.32",
       "tree": "e47721eefcf918be651df427de549934f7e6cfe1",
       "version": "2.6.32",
-      "commit": "d7946aecde68a1c7258f4abd2f00cb11326ea26a"
+      "commit": "3d707bfd79ebb4c4c54d454932b5a1095f501a2d"
     }
   ],
   "configs": {

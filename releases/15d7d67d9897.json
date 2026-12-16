@@ -18,13 +18,13 @@
       "path": "gpl_WSR-1166DHP/apps/busybox-1.18.5.tar.gz!busybox-1.18.5",
       "tree": "68538ca517af9e644fedb0bca725e23fb8d0bc48",
       "version": "1.18.5",
-      "commit": "f1ff31936e39b44ae83f7bd6d58badd4d5522a69"
+      "commit": "a05b67237de2b371789035bbfd2a461aa149d3ac"
     },
     {
       "project": "iproute2",
       "path": "gpl_WSR-1166DHP/apps/iproute2-2.6.35.tar.gz!iproute2-2.6.35",
       "tree": "f04e74733dd04aa1c58d5e2f5f293cd34f28b802",
-      "commit": "4e6316f2d837b13e56c142224c6474f6e82c14aa"
+      "commit": "99025c4615ba48beb14a74ac8ce4f186852229f9"
     },
     {
       "project": "linux",
@@ -32,7 +32,7 @@
       "tree": "24b0cc4813cf24abfc9b97de453db5c2b651cb82",
       "version": "2.6.36",
       "profile": "shipped",
-      "commit": "228174b72b22628a3950b5b4c508e9d2fe078969"
+      "commit": "1d98139787b1d94ae5217707da5429828f8b7822"
     }
   ],
   "configs": {},

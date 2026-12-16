@@ -18,13 +18,13 @@
       "path": "GPL_RT-AX57M_3.0.0.4.388.33965-g895dddb.tgz!asuswrt/release/src/router/busybox",
       "tree": "0168316c9f52019efb7e05fa379cd08ff4f224ed",
       "version": "1.25.1",
-      "commit": "ed46d23a287b87fb9b5fc1a8fdc34c1f63cae8c6"
+      "commit": "73a35340b7a31ea6ba12f488d1bfd304dc3f05ce"
     },
     {
       "project": "iproute2",
       "path": "GPL_RT-AX57M_3.0.0.4.388.33965-g895dddb.tgz!asuswrt/release/src/router/iproute2-5.18.0",
       "tree": "2fa852ed40e8e121cb807ddaa48d952f6cd211ed",
-      "commit": "2987de4eb6ff62c3f4522522f01ca262aec4c290"
+      "commit": "fef68a2ebaa3ac4bd0b88e5ec99f1931e19b65bf"
     },
     {
       "project": "linux",
@@ -32,7 +32,7 @@
       "tree": "7f260c84fab5dc1a74c46bdab6a5de403dc00d6b",
       "version": "5.4.246",
       "profile": "config_base_7981",
-      "commit": "0f389cbc62e3eb39d023104fc9a393d4eefff78c"
+      "commit": "31218b2b5c140d0b1d7612cca9c32a710f27772f"
     }
   ],
   "configs": {},

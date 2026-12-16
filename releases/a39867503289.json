@@ -10,20 +10,20 @@
       "path": "GPL/GPL-gcc.tar.gz!dl/busybox-1.22.1.tar.bz2!busybox-1.22.1",
       "tree": "7af6bb6ec050f00d078f65fc9263381f65fb9bd3",
       "version": "1.22.1",
-      "commit": "cba70f198f3e6e1be1aa19d4b56cece0da57ae74"
+      "commit": "9a08c2844c63ea2d20fb42ba36d1f538c23431ec"
     },
     {
       "project": "busybox",
       "path": "GPL/GPL-wlan.tar.gz!sub_project5/busybox-1.01",
       "tree": "b6fcae9df4611a45d7b46f5e110a9ad9a36f66f7",
-      "commit": "d56fb0c0af1675a7db10015cc9247b0344d1da49"
+      "commit": "9407d7bd1c055f746bfd17eb798d51ec0137c47f"
     },
     {
       "project": "linux",
       "path": "GPL/GPL-gcc.tar.gz!dl/linux-3.10.53.tar.xz!linux-3.10.53",
       "tree": "b7810ecf5c11172c04f3c84f9b22e18b20506a81",
       "version": "3.10.53",
-      "commit": "7ff5ed829d22c0e1476a6a3195533069e99bb990",
+      "commit": "7f363d2d04aa06a58619ffb5f22a84ae4f362c17",
       "publication_revision": "ffef69593bbad96b5642b3c5d019398e05084b43"
     },
     {
@@ -31,7 +31,7 @@
       "path": "GPL/GPL-release_kernel.tar.gz!linux-3.10",
       "tree": "e8556bc6af782dc8543acfd63980edc4c45cf516",
       "version": "3.10.73",
-      "commit": "a11fc5a764ac0fa185c2a4129967debb8e0a6f48",
+      "commit": "cb674a1b474f06b233216bdb0813595a416fd21e",
       "publication_revision": "ffef69593bbad96b5642b3c5d019398e05084b43"
     },
     {
@@ -39,7 +39,7 @@
       "path": "GPL/GPL-wlan.tar.gz!sub_project5/buildroot-2009.08/dl/linux-2.6.30.5.tar.bz2!linux-2.6.30.5",
       "tree": "7ec81a3b326f1dc63139fcab27f0c5eeeffde38b",
       "version": "2.6.30",
-      "commit": "36f7eea9763f2b26effb71bbe066b407e4401d67",
+      "commit": "e69da0798a164eb0c4893e584b24f46be7f46fd2",
       "publication_revision": "ffef69593bbad96b5642b3c5d019398e05084b43"
     },
     {
@@ -47,14 +47,14 @@
       "path": "GPL/GPL-wlan.tar.gz!sub_project5/buildroot-2009.08/dl/linux-2.6.31.tar.bz2!linux-2.6.31",
       "tree": "5caecfdd9edab50789483eb96009e9faf5f1b241",
       "version": "2.6.31",
-      "commit": "07bdf5f3d9ea81b17d483501743d43f531e3ba15",
+      "commit": "74fca6a42863ffacaf7ba6f1936a9f228950f657",
       "publication_revision": "ffef69593bbad96b5642b3c5d019398e05084b43"
     },
     {
       "project": "iproute2",
       "path": "GPL/GPL-iproute2.tar.gz!.",
       "tree": "81ac2c084f2e9a153aab0599ecce3074a60ea83c",
-      "commit": "841a830bf890dc2b130c43c2794096c038fcae7a"
+      "commit": "34349e20c229d7bed8aeb187a0363019b6216546"
     }
   ],
   "configs": {

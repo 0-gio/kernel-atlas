@@ -10,7 +10,7 @@
       "path": "GPL/kernel_8mb_26_build/kernel/linux-2.6.13.1",
       "tree": "a489170356e4b327cb4fb867f493511e142d39ec",
       "version": "2.6.13",
-      "commit": "be9c9af751f4de16b586691b23e92f827de67f8a"
+      "commit": "8ec1f809f196732b0da686ab28b83172c0271968"
     }
   ],
   "configs": {

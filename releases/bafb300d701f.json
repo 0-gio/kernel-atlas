@@ -18,13 +18,13 @@
       "path": "publication/src/busybox/busybox-1.15.2.tar.bz2!busybox-1.15.2",
       "tree": "6a9b4066dcfb1ff876c729dee00e81e1173f7905",
       "version": "1.15.2",
-      "commit": "14baa69f03dbaae617fb434b35ee1c6c8d23a903"
+      "commit": "8cbc300d083001bccac4f33bf61b9dc97f29cb04"
     },
     {
       "project": "iproute2",
       "path": "publication/src/iproute2/iproute2-3.1.0.tar.bz2!iproute2-3.1.0",
       "tree": "fe077fc9ca62ddbb0e3ee4cf6b6be72e0200b627",
-      "commit": "4fae7dcadde12d039424258dfb31d50e9651eea5"
+      "commit": "9cbe6bc337a35b91882f92599eefeb161f3e776e"
     },
     {
       "project": "linux",
@@ -32,7 +32,7 @@
       "tree": "d9f05e47f8204e8a4ea294cb26336d0cc6277b6a",
       "version": "3.10.108",
       "profile": "shipped",
-      "commit": "dc582e228f22908bf0c0165529f3d3c4ff3d50e1"
+      "commit": "3bd583a6fa51a5993afe69a8b6bbc4c1ccd5ec95"
     },
     {
       "project": "linux",
@@ -40,7 +40,7 @@
       "tree": "a56d0696476412f882a32ff2a0fbd8bc0666addf",
       "version": "3.10.108",
       "profile": "mips/malta_defconfig",
-      "commit": "a05c52683ba4ef7fac81d989d5632e3a3c8831f3"
+      "commit": "e7a59c7f266809d17dcde20fd2055e23e7eb6895"
     },
     {
       "project": "linux",
@@ -48,7 +48,7 @@
       "tree": "579865877539ddc598d6b5916cb509e85a972268",
       "version": "2.6.36",
       "profile": "mips/malta_defconfig",
-      "commit": "4257c86b2fc4a5dbff9a90194bf06bac3337c77e"
+      "commit": "f6f94e2ab1b33f0082ac22d71f66385a60d8157f"
     },
     {
       "project": "linux",
@@ -56,7 +56,7 @@
       "tree": "579865877539ddc598d6b5916cb509e85a972268",
       "version": "2.6.36",
       "profile": "mips/malta_defconfig",
-      "commit": "0c69e6b72548fffe825d2bb367e7ac32950e6aea"
+      "commit": "f6f94e2ab1b33f0082ac22d71f66385a60d8157f"
     }
   ],
   "configs": {},

@@ -19,7 +19,7 @@
       "tree": "387b9a8f170337749f9350aebf6a04f404cbe0bf",
       "version": "3.14.77",
       "profile": "shipped",
-      "commit": "315341bf6b475feb9e0c743159fcb593c736f580"
+      "commit": "878537a224e2cc17218147ec2306a48bef3a8a7c"
     },
     {
       "project": "u-boot",
@@ -27,7 +27,7 @@
       "tree": "21ecd71215f250673b0fcee9f0acee19db1d277b",
       "version": "2012.07",
       "profile": "ipq40xx_cdp_config",
-      "commit": "01bcdddd84d95f19314493cd1bc7c174067bcd49"
+      "commit": "fb45f48de6539a85199c55b18e28774e3284ce34"
     }
   ],
   "configs": {},

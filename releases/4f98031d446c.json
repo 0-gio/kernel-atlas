@@ -18,19 +18,19 @@
       "path": "GPL_TD-W9980/apps/public/busybox-1.19.2",
       "tree": "a700356f84035ef8e49b4cb12f03da3c9a59df92",
       "version": "1.19.2",
-      "commit": "c8b6d701b1d31e68a35496940ac1f7baf57d9839"
+      "commit": "0d41a91edeb7638fdb843720b3619543832397da"
     },
     {
       "project": "iproute2",
       "path": "GPL_TD-W9980/apps/public/iproute2-2.6.24-rc7",
       "tree": "9f6417390268715d9d17ca29d1d7e7138c5d6b17",
-      "commit": "8b4f6290a1ed1f969397f720911f4e89d83758cb"
+      "commit": "5f5d64f6bf7a649aa118dffeb6e5b7fd8bc77ba4"
     },
     {
       "project": "iproute2",
       "path": "GPL_TD-W9980/apps/public/iproute2-2.6.39",
       "tree": "2bbc62fb5f51426df7bbc74f70a16d385e47eb0b",
-      "commit": "e09398358e6fdf6a051862c8181cceb1c1891555"
+      "commit": "591779cb82932ffd68b529dc6e48272074eb2c2e"
     },
     {
       "project": "linux",
@@ -38,7 +38,7 @@
       "tree": "cd39d53395faf0b6781b63df12c953676d6533fe",
       "version": "2.6.32",
       "profile": "shipped",
-      "commit": "869478ee435160736ed7077b5f9b90a251c4cb24"
+      "commit": "b235f2ff7f3649d46bd1aefafa9b30e335e98ffa"
     },
     {
       "project": "linux",
@@ -46,7 +46,7 @@
       "tree": "93ac7c7bac5833f8c55364f71b1cba7cc7174cab",
       "version": "2.6.32",
       "profile": "mips/malta_defconfig",
-      "commit": "8a8a48434244565cc7561913491a0e2eb42186ce"
+      "commit": "885b879128a709ec9b3e783ae68fa61757c3a07b"
     },
     {
       "project": "u-boot",
@@ -54,7 +54,7 @@
       "tree": "d8518b3de1a1417410273f1be4613ed48baa1200",
       "version": "2010.06",
       "profile": "qemu_mips_config",
-      "commit": "75b7b2f8d42b11dbde8b61fbdf625dc2566e775b"
+      "commit": "d708098bb2f18698e182eb754bd84542df481b83"
     },
     {
       "project": "u-boot",
@@ -62,7 +62,7 @@
       "tree": "6054bd3b3a70c5f40cd6354e879837a62e8ad5ff",
       "version": "2009.11",
       "profile": "qemu_mips_config",
-      "commit": "644b2bda31740938b6d052ba054b3b5507108406"
+      "commit": "a200a7c04d89853d2a1395b96d8ca5e3dd754551"
     }
   ],
   "configs": {},

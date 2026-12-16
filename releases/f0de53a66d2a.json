@@ -10,7 +10,7 @@
       "path": "GPL/GPL-kernel.tar.gz!linux",
       "tree": "f81b9813e0b9410fb9c2da553c7dc34b91c6c2d4",
       "version": "2.6.39",
-      "commit": "269b376ec74a95d3e97b78026e7b5ce116b47e1f"
+      "commit": "7b31ff911f1af6a17d17ad407e94ef1b9405d5d6"
     },
     {
       "project": "busybox",
@@ -27,14 +27,14 @@
         "0006-avm-telnetd.patch",
         "0007-avm-relro.patch"
       ],
-      "commit": "15e73c13f6cb9f257ee54419718c3f8d025b8e03",
-      "package_commit": "4e87f4b37ff3230eeb844d86c69c4739c62fc3a0"
+      "commit": "2c3b368c045e88233f2dbf4f9cb166a0525d7c90",
+      "package_commit": "67192a376fa7d8d1dfa275c4b66c25f82aec19f5"
     },
     {
       "project": "iproute2",
       "path": "GPL/GPL-iproute2.tar.gz!.",
       "tree": "b72b729ea27b043aebd350a25bfc2c2ce1396121",
-      "commit": "17fcaa064e276ce7fec52c81a10ff0f71a335df2"
+      "commit": "508bbc8ceca7a42d6de6966b1b07c3d74e925cb8"
     }
   ],
   "configs": {

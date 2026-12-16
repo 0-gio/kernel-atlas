@@ -23,16 +23,16 @@
         "0007-sysctl-ignore-EIO-of-stable_secret-below-proc-sys-ne.patch",
         "0008-shell-fix-SIGWINCH-and-SIGCHLD-in-hush-interrupting-.patch"
       ],
-      "commit": "5dcf74a00779971e8f44dbf65140f786b2c9986b",
-      "package_commit": "820d75edebafba368b1982316d6cd83c9168c63c"
+      "commit": "a5c45282e86be710e8a108ae3f9da9bcf7acf0f9",
+      "package_commit": "bd798469ac467ebcf27c905d7dcf294b1b89393a"
     },
     {
       "project": "iproute2",
       "path": "sources/iproute2",
       "tree": "05b45e4ecdfaad740e982595ab0d8ad7fb097fd6",
-      "commit": "7e512ac2d47c2131de7321c92744ca0d376e7c47",
+      "commit": "9087dac9dff5009d22ee0e710daa1235a11d383c",
       "cake_header": {
-        "commit": "d1b84c52a95c07a5a2d30dbdb304477cc1a5bdd9",
+        "commit": "80f74e1ca36dbd7f2326dc81811f42cc1910491f",
         "path": "net/avm_pa/include/uapi/avm/avm_pa/pkt_sched_cake.h",
         "blob": "133a63e706f2a8501c75762da694225319a9f5b8"
       }
@@ -42,7 +42,7 @@
       "path": "sources/kernel/linux",
       "tree": "749fcfe14539797a1fbbde53a2cd5e6ed803a2b1",
       "version": "4.9.337",
-      "commit": "d1b84c52a95c07a5a2d30dbdb304477cc1a5bdd9"
+      "commit": "80f74e1ca36dbd7f2326dc81811f42cc1910491f"
     }
   ],
   "configs": {

@@ -18,13 +18,13 @@
       "path": "Netgear-RBR40-1d059529bcdc6dda08c147bbb01d253c24e9268c/git_home/busybox.git",
       "tree": "dbe44171f39a81b2cfd965d2c3f2ded000e5b48d",
       "version": "1.24.1",
-      "commit": "8384565863dcffcd9452031ee8076765509ff084"
+      "commit": "73e55a8948d5d5249e0982e2e5ab0e662aad4e06"
     },
     {
       "project": "iproute2",
       "path": "Netgear-RBR40-1d059529bcdc6dda08c147bbb01d253c24e9268c/dl/iproute2-3.3.0.tar.bz2!iproute2-3.3.0",
       "tree": "9ab8e8cc2533e6bbdf256541509f74439976f450",
-      "commit": "f36e94f509792445e61e705ffff960afef4ca44a"
+      "commit": "4bb00cd2b7525ad7d6cf6bbea945ad6e546873f4"
     },
     {
       "project": "linux",
@@ -32,7 +32,7 @@
       "tree": "7fabf32323671a4574f89e9358caa4842add1395",
       "version": "3.14.43",
       "profile": "arm/qcom_defconfig",
-      "commit": "1ac91791c7906777bf8d84fee0ec4745766d44c6"
+      "commit": "08bcf964142bd7783e6c9ff2745478a8b1aee103"
     },
     {
       "project": "u-boot",
@@ -40,7 +40,7 @@
       "tree": "89605476f780ed6c915217af7232b4208835280a",
       "version": "2013.07",
       "profile": "qemu_mips_config",
-      "commit": "1c0daa27181d639232fcc2d5e3d893cc68d5f0dd"
+      "commit": "2c666b06b0081f743ca8361b34ad7af3c783cfc1"
     },
     {
       "project": "u-boot",
@@ -48,7 +48,7 @@
       "tree": "6b3a05e2f2d4ad7f79c4d689ebe0f624dba93997",
       "version": "2012.07",
       "profile": "ipq40xx_cdp_config",
-      "commit": "db07175ed0e15d70457fd8a6197dcd391c7ff7f1"
+      "commit": "13288bf1c7e23985db0bba98bdda82109d2676f8"
     }
   ],
   "configs": {},

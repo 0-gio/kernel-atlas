@@ -17,13 +17,13 @@
       "project": "busybox",
       "path": "TL_WR1043v3_GPL/soho5_qca_trunk_prep/apps/busybox-1.01",
       "tree": "ffccb79fb1c8c8b5fc70881a6e8b0105b86f3ac3",
-      "commit": "c680fb27cc1d3f3fedc621acdf4a789a56714bdf"
+      "commit": "365d7dc7c4dce000a96b4206b73456d5c7211e4d"
     },
     {
       "project": "iproute2",
       "path": "TL_WR1043v3_GPL/soho5_qca_trunk_prep/apps/ipv6_tools/iproute2-2.6.31",
       "tree": "5077267b3270c2f71c9017ac460db25f00701d80",
-      "commit": "c9c0859d41a40cda487858a69ecf09b1ba5f8768"
+      "commit": "7c297fa2c6a80d55a275a964de72129e5fefd03b"
     },
     {
       "project": "linux",
@@ -31,7 +31,7 @@
       "tree": "d60878987986071c1b2ff672e57e66df9f28763c",
       "version": "2.6.31",
       "profile": "mips/ap135_hnat_1043_defconfig",
-      "commit": "f3f32ee326b64baa0798a00cb510b7e419a53071"
+      "commit": "1dccefbc90de0b4b6c870b4dd01eac25d692f5d8"
     },
     {
       "project": "u-boot",
@@ -39,7 +39,7 @@
       "tree": "10a4994a236ed292b47845b8ce57eb730da8de1d",
       "version": "1.1.4",
       "profile": "ap135_hnat_config",
-      "commit": "2c5648587b5a8cfa93233544e92268f061a44b3d"
+      "commit": "90065520472aa4513336a3ce9066f7fa53e2ba0b"
     }
   ],
   "configs": {},

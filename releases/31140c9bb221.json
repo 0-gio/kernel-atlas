@@ -28,21 +28,21 @@
         "0014-wget-dont-allow-control-characters-or-spaces-in-the-URL.patch",
         "0008-TFTP-support-for-Docsis-specification.patch"
       ],
-      "commit": "c35a30be97b712dbb826662614b90f4d3cc32649",
-      "package_commit": "8b781fafae708da8a38d484b22ef3fd8c937d682"
+      "commit": "31c111cdb168a7513d81be19d3552d40b5caebd0",
+      "package_commit": "13ff39f34887ddc85f3421351ec82d8452040c8f"
     },
     {
       "project": "iproute2",
       "path": "sources/iproute2",
       "tree": "9b1ff26aed46f9c8cebc3581de507161985661b0",
-      "commit": "50fb9a2cd2a25cd2bf92fa058492b70b4a04bc40"
+      "commit": "df498d43dbdaab4141fae412d82f876a10e27b50"
     },
     {
       "project": "linux",
       "path": "sources/kernel/linux",
       "tree": "972e67d109e3702dea89788537d65962f888f4dd",
       "version": "5.15.215",
-      "commit": "0d20828e58bab8fb253866538f0f1975f84af0c6"
+      "commit": "dd6e135039f54aed86ebab46a450a1614c03b95e"
     }
   ],
   "configs": {

@@ -18,45 +18,45 @@
       "path": "GPL_RT-AX1800U_3.0.0.4.386.69086-g26e079b.tgz!asuswrt/release/src/router/busybox",
       "tree": "22c8cdc613be9175635d03d2f5bd067ad811935c",
       "version": "1.25.1",
-      "commit": "9440e1c6677b91630e84894151d02140af2e3f2e"
+      "commit": "fc2ae1a662bdcad577eeafe89bfdf2222c8dbf7b"
     },
     {
       "project": "busybox",
       "path": "GPL_RT-AX1800U_3.0.0.4.386.69086-g26e079b.tgz!asuswrt/release/src/router/busybox-1.17.4",
       "tree": "b8b8a4aa5c552cfdd781bc78d4589a40353dc9d0",
       "version": "1.17.4",
-      "commit": "003960963a19ccd2256d64838e959b68f4e18b94"
+      "commit": "a5a3d0f3cb762f461b62e906c86d5ae6d5a84214"
     },
     {
       "project": "busybox",
       "path": "GPL_RT-AX1800U_3.0.0.4.386.69086-g26e079b.tgz!asuswrt/release/src/router/busybox-1.27.2",
       "tree": "3fc5c9a809a719aa97352b2bedac24856e3c611b",
       "version": "1.27.2",
-      "commit": "f2a58293f706286257c64f5cdfe25424d09014fb"
+      "commit": "257df29aaa595540e5fc32a5f6b593a16cbfb38f"
     },
     {
       "project": "iproute2",
       "path": "GPL_RT-AX1800U_3.0.0.4.386.69086-g26e079b.tgz!asuswrt/release/src/router/iproute2",
       "tree": "eab0daa5fa212ad42aea43b2c2ed2998fe38ca17",
-      "commit": "80cc47949ef1f94ad8e794652cdde90ed1097380"
+      "commit": "8d72888603d42f8893aa0abf38999a69d7dcf22b"
     },
     {
       "project": "iproute2",
       "path": "GPL_RT-AX1800U_3.0.0.4.386.69086-g26e079b.tgz!asuswrt/release/src/router/iproute2-3.15.0",
       "tree": "863c6ac20faab831c5b77ac35432d02b7093b665",
-      "commit": "5f076ad9c1cecd92dc628cbfeebf115dc7f12123"
+      "commit": "8b6571cf886f9bb65b53f49120fb48567029dff5"
     },
     {
       "project": "iproute2",
       "path": "GPL_RT-AX1800U_3.0.0.4.386.69086-g26e079b.tgz!asuswrt/release/src/router/iproute2-3.x",
       "tree": "86299c4a360b5e3d1491c5089b90757c97b2fc91",
-      "commit": "f0135c2982fbb4da24bc2d92d3e6b30f8068e11e"
+      "commit": "5d104d5d39c015152ae1f6304f061485a1c83288"
     },
     {
       "project": "iproute2",
       "path": "GPL_RT-AX1800U_3.0.0.4.386.69086-g26e079b.tgz!asuswrt/release/src/router/iproute2-5.18.0",
       "tree": "2fa852ed40e8e121cb807ddaa48d952f6cd211ed",
-      "commit": "3a5b8a1d78a525084405f7c6cae60403b8b51660"
+      "commit": "fef68a2ebaa3ac4bd0b88e5ec99f1931e19b65bf"
     },
     {
       "project": "linux",
@@ -64,7 +64,7 @@
       "tree": "10b33609bf5b9f9d061e33e77feb1e5531295b1c",
       "version": "4.4.198",
       "profile": "mips/mt7621_defconfig",
-      "commit": "2cbfdc860db2593c585ec1dcb8aefb27806cf376"
+      "commit": "3ccb1d9cf8a9248766bdc595bafb40ec4c3e80ac"
     },
     {
       "project": "linux",
@@ -72,7 +72,7 @@
       "tree": "4986c4c56a7d16bfbd3b11d6d7f7ae46ba53cc94",
       "version": "4.4.198",
       "profile": "mips/mt7621_defconfig",
-      "commit": "aa10951effa26e25c2c0736b314a668cf0971221"
+      "commit": "380417f583013007b6d66c3d98b7ccbe8f748e26"
     },
     {
       "project": "u-boot",
@@ -80,7 +80,7 @@
       "tree": "a92b1879a84f8f786fe47eebd0c054030adbf800",
       "version": "2014.10",
       "profile": "qemu_mips_defconfig",
-      "commit": "8fbc9a08ce9585bf7547db24f2d9407bb690ff1c"
+      "commit": "6a4b209bcb9ad1f9a24fcdeeb25b41e1ce544328"
     },
     {
       "project": "u-boot",
@@ -88,7 +88,7 @@
       "tree": "a92b1879a84f8f786fe47eebd0c054030adbf800",
       "version": "2014.10",
       "profile": "qemu_mips_defconfig",
-      "commit": "2e3b4e4b75dccd62fb438a13b531b0eeb26b58d6"
+      "commit": "6a4b209bcb9ad1f9a24fcdeeb25b41e1ce544328"
     }
   ],
   "configs": {},

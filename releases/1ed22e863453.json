@@ -9,20 +9,20 @@
       "project": "busybox",
       "path": "GPL/base_8mb_26_build/busybox-1.01",
       "tree": "cb0cc98a25bae18e4ee657ab6393c2dba8d955fa",
-      "commit": "58f0a90d577f444a17d42496c0d9cc2a3fa32de9"
+      "commit": "74bb844d18954e50b9e49fbaa67716e749bf25c2"
     },
     {
       "project": "busybox",
       "path": "GPL/base_8mb_26_build/busybox-1.1.0",
       "tree": "b41a368b314b85aca8e45779fe8660ccfaa66def",
-      "commit": "a1f6f7dff8d6c0f96b4e73a3c711e3301428bfca"
+      "commit": "8c3b7d94ed4f5f3c7adbfb53ccdfa48269fc0b2f"
     },
     {
       "project": "linux",
       "path": "GPL/kernel_8mb_26_build/kernel/linux-2.6.13.1",
       "tree": "8086da152b716f52b3dea6c5f5949fd1259eb82e",
       "version": "2.6.13",
-      "commit": "0e1891c5260b0c3dd8df8ab397d88e63f3b4f066"
+      "commit": "ff24878f508715ffddf1ab3a1d75a343e017e99b"
     }
   ],
   "configs": {

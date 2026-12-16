@@ -19,7 +19,7 @@
       "tree": "a4240421ba27a2dee81771d8ae908c05a8800be7",
       "version": "3.18.0",
       "profile": "arm/ipq4019_gale_defconfig",
-      "commit": "2dcd3be92cd1e254fd6637a6eef9be379bd2cd82"
+      "commit": "b4b93b1ca3f929d787ca181406be4464ba588eb0"
     }
   ],
   "configs": {},

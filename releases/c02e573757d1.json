@@ -27,21 +27,21 @@
         "0013-testsuite-tar-tests-fix-test-after-cve-2025-46394.patch",
         "0014-wget-dont-allow-control-characters-or-spaces-in-the-URL.patch"
       ],
-      "commit": "ba7b26ab781dda1ee22bb9734fef9e789eb7e9de",
-      "package_commit": "7b0eef8be7531569d9c796dee4d672203352ac12"
+      "commit": "31c111cdb168a7513d81be19d3552d40b5caebd0",
+      "package_commit": "f2fabdc4fdc0a26189b7ff831d589f04e4222149"
     },
     {
       "project": "iproute2",
       "path": "sources/iproute2",
       "tree": "62c181f8d65cc8b0ba2f34f214b1b0ebd8789fdd",
-      "commit": "f4fa4e7a15ca5dc5f9d22c940b9b6e541ec39da4"
+      "commit": "5701e281f17fe9491e2b52dc185531a7e64a7776"
     },
     {
       "project": "linux",
       "path": "sources/kernel/linux",
       "tree": "274549894820801e1cd326cea4fd902c73406f45",
       "version": "5.4.302",
-      "commit": "8f22152363c34de5f844e33c2c19c74e4ecb099e"
+      "commit": "914b1ae73a23491db59156ce3ddf3d865c710f04"
     }
   ],
   "configs": {

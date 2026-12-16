@@ -52,7 +52,7 @@ replacement matches the binary shipped by AVM.
   match across those two releases, including Git modes.
 - **Shift helpers.** FRITZ!Box 03.87, 04.01 and 04.06 use the portable C
   implementations of `ashldi3`, `ashrdi3`, `lshrdi3` and their `gcclib.h`
-  header from [04.49](https://github.com/0-gio/linux/tree/cd8bece2b97aeba6083b1ca16e40483cf64687e6/arch/arm/lib).
+  header from [04.49](https://github.com/0-gio/linux/tree/acca5e88c929b2537900c3eb091bb7531594fc1c/arch/arm/lib).
   Linux 2.6.13 carries its own copies. CI selects the MIPS word order
   before compiling them for MIPS.
 

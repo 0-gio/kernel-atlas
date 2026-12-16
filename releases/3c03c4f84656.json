@@ -10,26 +10,26 @@
       "path": "GPL/GPL-gcc.tar.gz!dl/busybox-1.22.1.tar.bz2!busybox-1.22.1",
       "tree": "7af6bb6ec050f00d078f65fc9263381f65fb9bd3",
       "version": "1.22.1",
-      "commit": "036affe7e2aa21278ea11bf61547cce2a57f0fba"
+      "commit": "9a08c2844c63ea2d20fb42ba36d1f538c23431ec"
     },
     {
       "project": "iproute2",
       "path": "GPL/GPL-sdk_userspace.tar.gz!gpl/apps/iproute2",
       "tree": "b183991d4013709b6b8a81d0f5d6587dd60235ec",
-      "commit": "2def70ae166366ed2c9833ac968f00bb39f21ea5"
+      "commit": "0cac857fa02a61cff7673f5826bdd6c7a73933fb"
     },
     {
       "project": "iproute2",
       "path": "GPL/GPL-sdk_userspace.tar.gz!gpl/apps/iproute2.tar.bz2!iproute2",
       "tree": "bc421c447ac2312076203b4ec32092b8bbd0c1b2",
-      "commit": "160c18f28a2915e2a34a51b154ed24f5048a150d"
+      "commit": "7cd96eee69865e8e973a9364e0110c286108a283"
     },
     {
       "project": "linux",
       "path": "GPL/GPL-gcc.tar.gz!dl/linux-3.10.53.tar.xz!linux-3.10.53",
       "tree": "b7810ecf5c11172c04f3c84f9b22e18b20506a81",
       "version": "3.10.53",
-      "commit": "899e00335ebb46f6b2a8255579968d77a7cd4358",
+      "commit": "7f363d2d04aa06a58619ffb5f22a84ae4f362c17",
       "publication_revision": "ffef69593bbad96b5642b3c5d019398e05084b43"
     },
     {
@@ -37,7 +37,7 @@
       "path": "GPL/GPL-gcc.tar.gz!dl/linux-3.4.11.tar.xz!linux-3.4.11",
       "tree": "e34065c6fb9912d86cbe81c955b7125eb0f21598",
       "version": "3.4.11",
-      "commit": "7957e8ba84839628e404d27943348f3556e91d1c",
+      "commit": "376493d7e51978215171f3be1519c343bbb18b20",
       "publication_revision": "ffef69593bbad96b5642b3c5d019398e05084b43"
     },
     {
@@ -45,7 +45,7 @@
       "path": "GPL/GPL-gcc.tar.gz!dl/linux-3.4.tar.xz!linux-3.4.11",
       "tree": "e34065c6fb9912d86cbe81c955b7125eb0f21598",
       "version": "3.4.11",
-      "commit": "011792bfb6f53df6df787e0f9bee7ec676a90563",
+      "commit": "376493d7e51978215171f3be1519c343bbb18b20",
       "publication_revision": "ffef69593bbad96b5642b3c5d019398e05084b43"
     },
     {
@@ -53,7 +53,7 @@
       "path": "GPL/GPL-release_kernel.tar.gz!kernel/linux-3.4rt",
       "tree": "4caa556ddd85674928ed27731aa09b2e6a5d8f52",
       "version": "3.4.11",
-      "commit": "5fdbddd878522d56cd1e61e4cef3bb78b29e435e",
+      "commit": "4606842dbdcef6552272329a19aab2babd5eead5",
       "publication_revision": "ffef69593bbad96b5642b3c5d019398e05084b43"
     }
   ],

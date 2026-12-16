@@ -18,13 +18,13 @@
       "path": "publication/src/busybox/busybox-1.19.4.tar.bz2!busybox-1.19.4",
       "tree": "11793447075d012f20bcd4bb1a8291d86f94520a",
       "version": "1.19.4",
-      "commit": "91345ef43c5727b0182a358f3b96371e18cd05c5"
+      "commit": "f99811908419608e3ab81393d0177cc456101e4b"
     },
     {
       "project": "iproute2",
       "path": "publication/src/iproute2/iproute2-3.11.0.tar.xz!iproute2-3.11.0",
       "tree": "8db23011f3a244c75d97f75cc291b7fbd82ad0c1",
-      "commit": "a7ce7d18171748112cebec9df715f1732523aebf"
+      "commit": "d3c77c46cdaf25f34a5f31df333c69de7f157f73"
     },
     {
       "project": "linux",
@@ -32,7 +32,7 @@
       "tree": "a7b6d9cb276236c8851ffdf4be3dc6644b7aea4d",
       "version": "3.14.77",
       "profile": "arm/multi_v7_defconfig",
-      "commit": "91b07b8931fa1410a9d1cf5e96c058d4f06a20fa"
+      "commit": "4fedafbb4737bb56ad5bec38c99790c4f20ea06b"
     }
   ],
   "configs": {},

@@ -18,13 +18,13 @@
       "path": "qsdk-Netgear-Orbi-RBR50-RBS50-RBK53--erichiggins-c716e1336349acaa620f0581667892e54e5117f1/git_home/busybox.git",
       "tree": "e725111ff40e1a871e1fc62d31de3f4dd518d3f8",
       "version": "1.24.1",
-      "commit": "17c6d9eda159c8e1b45663eebf6c54de9649df88"
+      "commit": "1234be4b0e6e075c6b7af13cd69eb7957fb46619"
     },
     {
       "project": "iproute2",
       "path": "qsdk-Netgear-Orbi-RBR50-RBS50-RBK53--erichiggins-c716e1336349acaa620f0581667892e54e5117f1/dl/iproute2-4.0.0.tar.xz!iproute2-4.0.0",
       "tree": "562542c41257cd84972b44be075618c2a0a4debe",
-      "commit": "042acd80580fdce31b65f21bffc6af44c21a55e4"
+      "commit": "aed6d85d1594bcd1c08c43e8d09c300abaa72a11"
     },
     {
       "project": "linux",
@@ -32,7 +32,7 @@
       "tree": "a7b6d9cb276236c8851ffdf4be3dc6644b7aea4d",
       "version": "3.14.77",
       "profile": "arm/multi_v7_defconfig",
-      "commit": "7429adf44295c343b5edb97833e22c81a5ba91c7"
+      "commit": "4fedafbb4737bb56ad5bec38c99790c4f20ea06b"
     },
     {
       "project": "u-boot",
@@ -40,7 +40,7 @@
       "tree": "49b2bb6b2d5cdf409d5c457a0ab39c7bd3dc9dcf",
       "version": "2014.10",
       "profile": "qemu_mips_defconfig",
-      "commit": "d45f4a649d95fd9df9c8109f5bb21e056ae59bda"
+      "commit": "9782d4b0a2b98cb560584d590e886a17d65e1dfb"
     },
     {
       "project": "u-boot",
@@ -48,7 +48,7 @@
       "tree": "3b95fd27a7677c84ec756f279b4293bd6437d0d9",
       "version": "2012.07",
       "profile": "ipq40xx_cdp_config",
-      "commit": "1ff4d3114f11cc083691dc89d9102ab8844b6442"
+      "commit": "792737657c7fb1a9501c1bc1e8b6596e70a81c0c"
     }
   ],
   "configs": {},

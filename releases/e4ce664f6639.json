@@ -18,13 +18,13 @@
       "path": "GPL_MAP-AC2200_3.0.0.4.384.46249-g97d05bb.tgz!asuswrt/release/src/router/busybox-1.17.4",
       "tree": "d323abde561f61387eec232717548837d7c0d725",
       "version": "1.17.4",
-      "commit": "8d2f5da06395dd1cf5230be0bc55947cbd065a4b"
+      "commit": "c9f1495e612d8442cf4c4b2cbe2f939e29b83955"
     },
     {
       "project": "iproute2",
       "path": "GPL_MAP-AC2200_3.0.0.4.384.46249-g97d05bb.tgz!asuswrt/release/src/router/iproute2-3.x",
       "tree": "3217e9b0680b103b3a769de620b3ce30ccbb45fb",
-      "commit": "a0b9fb806fc7d7e31ef11c0b116123290a182445"
+      "commit": "b10b7f03f83cb2864784ecc20fa99279fcd40ffc"
     },
     {
       "project": "linux",
@@ -32,7 +32,7 @@
       "tree": "3c9ba96784257393a1dfdd441d7d925d0e549c4d",
       "version": "3.14.77",
       "profile": "config_base",
-      "commit": "3ff1e5aa16dfcf1c2a6d00588156cc4b744f9eb5"
+      "commit": "1878b9a133cbb851d7a8cad192b6df8aea347c77"
     },
     {
       "project": "u-boot",
@@ -40,7 +40,7 @@
       "tree": "53de19b987272633e71bf97ca941c8c7dbbc4bd7",
       "version": "2013.07",
       "profile": "qemu_mips_config",
-      "commit": "d8e6ded2e6f40965c8b7c86031999f6860e1a1d1"
+      "commit": "23406dee9948999f447d701e7c4d7e9a05f6d811"
     },
     {
       "project": "u-boot",
@@ -48,7 +48,7 @@
       "tree": "d298e8c1e65b230f8feae4c290966a0ff49ccd69",
       "version": "2012.07",
       "profile": "ipq40xx_cdp_config",
-      "commit": "ef89baf754e6d6a2d57e125f753a5c3db381f1ad"
+      "commit": "75e37fe623b65ca4eadf91e0e17d76ec66807953"
     }
   ],
   "configs": {},

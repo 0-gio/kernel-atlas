@@ -18,19 +18,19 @@
       "path": "newUI_vr200v/apps/public/busybox-1.19.2",
       "tree": "52db690b42cb2a581ed7d1be27d41b827c7790d4",
       "version": "1.19.2",
-      "commit": "0a62d8d5d3c0ea2f708dae9625e0e911107282f8"
+      "commit": "777ba80f2c1ef49d71de2fec6bd3e4869dc29b15"
     },
     {
       "project": "iproute2",
       "path": "newUI_vr200v/apps/public/iproute2-2.6.24-rc7",
       "tree": "9f6417390268715d9d17ca29d1d7e7138c5d6b17",
-      "commit": "fe77238e7d82714e71fa7b2c80d6534fa16852c0"
+      "commit": "5f5d64f6bf7a649aa118dffeb6e5b7fd8bc77ba4"
     },
     {
       "project": "iproute2",
       "path": "newUI_vr200v/apps/public/iproute2-2.6.39",
       "tree": "5ac8668867c32904eb4c2d35eca0f8de837670ea",
-      "commit": "4ac66d4cc6711bc45b09099f70d8c351c88ae5df"
+      "commit": "c2f472fafeb2277140f27c9b6f8471ada5ee7b4d"
     },
     {
       "project": "linux",
@@ -41,8 +41,8 @@
       "package_path": "newUI_vr200v/lantiq/target/linux/ltqcpe/files-2.6.32/",
       "linked_files": 670,
       "profile": "shipped",
-      "commit": "928057e966a3fd402dbf83f4650e336aefc89b08",
-      "package_commit": "58631b56faef33c9d8ad4227fe1ef3088c348fbb"
+      "commit": "24eaaa9d7c280f5e1cbc6fac6758efb362cb9e8b",
+      "package_commit": "5c6b8672d202f6308ecbf9aa0658f73058e13ccc"
     },
     {
       "project": "linux",
@@ -50,7 +50,7 @@
       "tree": "ea8afe4a14cc07ef454ca04aa2de306d891bf84d",
       "version": "2.6.32",
       "profile": "mips/malta_defconfig",
-      "commit": "ca4dfef0e23a2718881e23a085e6c6bcca45a6b6"
+      "commit": "10ca12c31845a3ed24dbcddf77fc5abd50c0f52d"
     },
     {
       "project": "u-boot",
@@ -58,7 +58,7 @@
       "tree": "3da9cbb7968e076be4e20698b76e9666728979f0",
       "version": "2010.06",
       "profile": "qemu_mips_config",
-      "commit": "f0d6d2adf90b19a3ddc6e94e2bff5ed04241aad3"
+      "commit": "8b8dba3aad954b08e1a46b1c0a7ba6a1c4565acd"
     },
     {
       "project": "u-boot",
@@ -66,7 +66,7 @@
       "tree": "d95879d513876d874e320b42c3dd32d6d3d02f35",
       "version": "2010.06",
       "profile": "qemu_mips_config",
-      "commit": "fedf1782ac8a49ef257f23bf5bc049856e43b4f3"
+      "commit": "a59e27997637a2395ae2cc7f809127f24119a167"
     }
   ],
   "configs": {},

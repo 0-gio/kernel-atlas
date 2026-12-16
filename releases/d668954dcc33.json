@@ -18,13 +18,13 @@
       "path": "GPL_RT-AX89X_3.0.0.4.388.33812-gab9863d.tgz!asuswrt/release/src/router/busybox",
       "tree": "0168316c9f52019efb7e05fa379cd08ff4f224ed",
       "version": "1.25.1",
-      "commit": "da13dadef00f5c613cafec282dbbd972b37ebedd"
+      "commit": "73a35340b7a31ea6ba12f488d1bfd304dc3f05ce"
     },
     {
       "project": "iproute2",
       "path": "GPL_RT-AX89X_3.0.0.4.388.33812-gab9863d.tgz!asuswrt/release/src/router/iproute2-5.18.0",
       "tree": "2fa852ed40e8e121cb807ddaa48d952f6cd211ed",
-      "commit": "3c563e19d718376cef73d3c61528d096459a5fd2"
+      "commit": "fef68a2ebaa3ac4bd0b88e5ec99f1931e19b65bf"
     },
     {
       "project": "linux",
@@ -32,7 +32,7 @@
       "tree": "56f4c9cb9639e4e5cb27551faf2216fb0379b03f",
       "version": "4.4.60",
       "profile": "config_base",
-      "commit": "4537241d377b737d26f32fb2bc4ab7b1cbb4a136"
+      "commit": "33807332a306e6dc07e0a789fac26c392738b62d"
     },
     {
       "project": "u-boot",
@@ -40,7 +40,7 @@
       "tree": "a7ed3346616ed0a0f2867d0d8847b3a72acb6d9c",
       "version": "2012.07",
       "profile": "qemu_mips_config",
-      "commit": "737c29a92663cb2708edccb67510d1c34444bd75"
+      "commit": "450f888c54a2c16ff4205fbf0544dd139f386976"
     },
     {
       "project": "u-boot",
@@ -48,7 +48,7 @@
       "tree": "0ade835f83adb85172edc130b24f575fb40210db",
       "version": "2016.01",
       "profile": "ipq807x_defconfig",
-      "commit": "aeaf94384905c8aeda9ac092a10aa2fed3c1487b"
+      "commit": "60dbf133837621d2f5e02d43d05aed3380bb0fa0"
     }
   ],
   "configs": {},

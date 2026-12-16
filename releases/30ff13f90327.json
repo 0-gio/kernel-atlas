@@ -17,13 +17,13 @@
       "project": "busybox",
       "path": "gpl_wtr-series_v2.92/apps/busybox-1.00.tar.bz2!busybox-1.00",
       "tree": "3765a877a93c792964ae23a4fe9c1d27f976803d",
-      "commit": "4a1379b4bd3475c810b0655e1a3bf63d58ede896"
+      "commit": "0349eaa482ec5da8c538b0827fe4e4677b683df2"
     },
     {
       "project": "iproute2",
       "path": "gpl_wtr-series_v2.92/apps/iproute2-2.6.15-060110.tar.gz!iproute2-2.6.15-060110",
       "tree": "152c6d16779db211cc51f561db4782e0568f89d0",
-      "commit": "bbafc74c271ccb067e22dadf7860142875370db6"
+      "commit": "97aa798a1c8f3b2e60aa27320e9630940f0b8579"
     },
     {
       "project": "linux",
@@ -31,7 +31,7 @@
       "tree": "f96f2d257f1bfa95dbf7bc676066586fa6f6e61a",
       "version": "3.14.77",
       "profile": "arm/qcom_defconfig",
-      "commit": "98d61dce47159df9aa0f7fe3286d5da71c75a1d8"
+      "commit": "9434c0421e8249d716ce6b9574eccdfdb944000e"
     },
     {
       "project": "u-boot",
@@ -39,7 +39,7 @@
       "tree": "49b2bb6b2d5cdf409d5c457a0ab39c7bd3dc9dcf",
       "version": "2014.10",
       "profile": "qemu_mips_defconfig",
-      "commit": "64722243d044d88d5e0d7f02dec665df66f03860"
+      "commit": "9782d4b0a2b98cb560584d590e886a17d65e1dfb"
     },
     {
       "project": "u-boot",
@@ -47,7 +47,7 @@
       "tree": "90a63fb1a15a57ede00295116404243f814d2099",
       "version": "2012.07",
       "profile": "qemu_mips_config",
-      "commit": "45ea0d90a7deb46013823a233700e6463a706563"
+      "commit": "1a7557db4924ad46294c81516ff6b0cc41252eb0"
     },
     {
       "project": "u-boot",
@@ -55,7 +55,7 @@
       "tree": "1a0e9fe15f83f32695735b56b9a3c9e7cc8ce963",
       "version": "2012.07",
       "profile": "ipq40xx_cdp_config",
-      "commit": "878812c5fee902d1ce05db8ade8ae7ce703233d3"
+      "commit": "8810ac4fee1986013c154264ad60e5d0f0fab530"
     }
   ],
   "configs": {},

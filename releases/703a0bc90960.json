@@ -18,19 +18,19 @@
       "path": "GPL_RT-AC57U_3.0.0.4.380.10923-g3f93b02.tgz!asuswrt/release/src/router/busybox",
       "tree": "a13fa97a1a26182d8fa1b50379f2322987aa64b2",
       "version": "1.17.4",
-      "commit": "4f1c6974cab480c09dc382f55d7f75bf89df5c67"
+      "commit": "16ed7a15db42c68c5399eae9cc6ae266415a288d"
     },
     {
       "project": "iproute2",
       "path": "GPL_RT-AC57U_3.0.0.4.380.10923-g3f93b02.tgz!asuswrt/release/src/router/iproute2",
       "tree": "eab0daa5fa212ad42aea43b2c2ed2998fe38ca17",
-      "commit": "c639f121e87cd2390b77532b4ed5aa515ac69036"
+      "commit": "8d72888603d42f8893aa0abf38999a69d7dcf22b"
     },
     {
       "project": "iproute2",
       "path": "GPL_RT-AC57U_3.0.0.4.380.10923-g3f93b02.tgz!asuswrt/release/src/router/iproute2-3.x",
       "tree": "1a5a710353e32ccb188d0ec0d57cd43762934b6f",
-      "commit": "3e15982408d9e4b010fcf4ef241c8410eff263e5"
+      "commit": "20c4f95bb9e95c90555c310a6deb3bfba10d3e9f"
     },
     {
       "project": "linux",
@@ -38,14 +38,14 @@
       "tree": "0c0aae2aa4b8fcf0d7ff2277ba93bce10c14b1d9",
       "version": "2.6.36",
       "profile": "config_base",
-      "commit": "1f062a3d9256a5e99c70e4e29b6877c1078af3aa"
+      "commit": "946285d8aa39afa8063c2f55942acdff48f0cfcc"
     },
     {
       "project": "u-boot",
       "path": "GPL_RT-AC57U_3.0.0.4.380.10923-g3f93b02.tgz!asuswrt/release/src-ra-4300/Uboot",
       "tree": "fcf89cea34c320abbcc288f2e01d496ee21e4a3f",
       "profile": "shipped",
-      "commit": "8b3b543fcea63298e95c6c555ac27101ceadb4d2"
+      "commit": "17b1f48c758eb24836a069414323702429c9274c"
     }
   ],
   "configs": {},

@@ -27,15 +27,15 @@
         "0013-testsuite-tar-tests-fix-test-after-cve-2025-46394.patch",
         "0014-wget-dont-allow-control-characters-or-spaces-in-the-URL.patch"
       ],
-      "commit": "b26731ca9033a2d02c6f25c14aad9490d641f08c",
-      "package_commit": "ca6a7e41870daf6d3df32ab8ca849140f486276a"
+      "commit": "31c111cdb168a7513d81be19d3552d40b5caebd0",
+      "package_commit": "f2fabdc4fdc0a26189b7ff831d589f04e4222149"
     },
     {
       "project": "linux",
       "path": "sources/kernel/linux",
       "tree": "743ecd2698989f27dd7a3d651fbaaca824a3487e",
       "version": "5.10.264",
-      "commit": "6a721222eb9b547cc8405dad4ec9418035bb04e0"
+      "commit": "642e35244e92f6a77ca74be818948b8c232805da"
     }
   ],
   "configs": {

@@ -23,28 +23,28 @@
         "0007-sysctl-ignore-EIO-of-stable_secret-below-proc-sys-ne.patch",
         "0008-shell-fix-SIGWINCH-and-SIGCHLD-in-hush-interrupting-.patch"
       ],
-      "commit": "bfe9c11d7f5dff2fcba4a2fdbeae08d4eb441194",
-      "package_commit": "2391caec507ff9e52f468380126703f9ee9df3f5"
+      "commit": "a5c45282e86be710e8a108ae3f9da9bcf7acf0f9",
+      "package_commit": "bd798469ac467ebcf27c905d7dcf294b1b89393a"
     },
     {
       "project": "busybox",
       "path": "sources/realtek_sdk/user/busybox-1.22.1",
       "tree": "678a16a0d30d3355685cc15a188adc9a97b14874",
       "version": "1.22.1",
-      "commit": "f87f3b641718da0ea4b123d9dceaef7371f15e5b"
+      "commit": "6c74c394fd8b3ab6839809056d549e322fe4878b"
     },
     {
       "project": "iproute2",
       "path": "sources/iproute2",
       "tree": "7996f2b2820bc973070b8608108f3807ece5c95b",
-      "commit": "2649598e2d4590a05a00a9f17a3907c2168d0402",
+      "commit": "6592f1c3ee0dfa0a59817bade1c2d8d53cfa288f",
       "nss_header": {
-        "commit": "54475287c2acd6415b353948adc0223e947b39a7",
+        "commit": "3212a3f0e04792fdfb0f7e0ea53ad3d38fe60372",
         "path": "include/uapi/linux/pkt_sched.h",
         "blob": "94d2f0f47a4b0cd48ef13c2acde9a4228c52ce62"
       },
       "cake_header": {
-        "commit": "54475287c2acd6415b353948adc0223e947b39a7",
+        "commit": "3212a3f0e04792fdfb0f7e0ea53ad3d38fe60372",
         "path": "net/avm_pa/include/uapi/avm/avm_pa/pkt_sched_cake.h",
         "blob": "133a63e706f2a8501c75762da694225319a9f5b8"
       }
@@ -54,14 +54,14 @@
       "path": "sources/kernel/linux",
       "tree": "e7d55ae193575f3a34adfbfb78fd147195cc73db",
       "version": "4.4.271",
-      "commit": "54475287c2acd6415b353948adc0223e947b39a7"
+      "commit": "3212a3f0e04792fdfb0f7e0ea53ad3d38fe60372"
     },
     {
       "project": "linux",
       "path": "sources/realtek_sdk/linux-3.18.x",
       "tree": "e154115d535292b57d5a186138716aef20b1b583",
       "version": "3.18.20",
-      "commit": "e74d2618da541bde211d1569b2e29c934f26ca6a"
+      "commit": "441baacc14813f6bec307a2c1e4046d59dd86abc"
     }
   ],
   "configs": {

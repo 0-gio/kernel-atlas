@@ -19,7 +19,7 @@
       "tree": "f60b5377fc2c46e6c512e8e3acece51c4187989a",
       "version": "3.4.0",
       "profile": "mips/malta_defconfig",
-      "commit": "6949f42032a1e07ceb783d54f0f28c8f09ddfcee"
+      "commit": "1cd54519900c6b3474d591a7e9ba2a70edbced76"
     }
   ],
   "configs": {},

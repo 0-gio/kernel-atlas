@@ -18,19 +18,19 @@
       "path": "GPL_TD-W8970/apps/public/busybox-1.19.2",
       "tree": "a700356f84035ef8e49b4cb12f03da3c9a59df92",
       "version": "1.19.2",
-      "commit": "8ba33bb13bff63c0734009e3ec0d4c6e2e1ecb4f"
+      "commit": "0d41a91edeb7638fdb843720b3619543832397da"
     },
     {
       "project": "iproute2",
       "path": "GPL_TD-W8970/apps/public/iproute2-2.6.24-rc7",
       "tree": "9f6417390268715d9d17ca29d1d7e7138c5d6b17",
-      "commit": "757e5ef7b58c71020a5ba98473317182583c04f1"
+      "commit": "5f5d64f6bf7a649aa118dffeb6e5b7fd8bc77ba4"
     },
     {
       "project": "iproute2",
       "path": "GPL_TD-W8970/apps/public/iproute2-2.6.39",
       "tree": "2bbc62fb5f51426df7bbc74f70a16d385e47eb0b",
-      "commit": "55f262ea0306bde872cbed2e245b47d3c713f497"
+      "commit": "591779cb82932ffd68b529dc6e48272074eb2c2e"
     },
     {
       "project": "linux",
@@ -38,11 +38,11 @@
       "tree": "df070a8a80068955afbe439d0783e12764987b29",
       "version": "2.6.32",
       "profile": "shipped",
-      "commit": "e37d1d6e9a753c34769f9da5a8c9854302f7b3dc",
+      "commit": "5f9c9aa8a97815328b553137dab67fce199aea6f",
       "package": "044ae85c68057f6ee9d66931e88bd6bab6ba803f",
       "package_path": "GPL_TD-W8970/lantiq/target/linux/ltqcpe/files/",
       "linked_files": 628,
-      "package_commit": "930ec29fae741873a8cb28f99bdfe763e4f5dd01",
+      "package_commit": "00e9affa39ee2dee7a526e78ac116e04891f8e02",
       "package_revision": "2a226eecf0dbf12765bf6c92318965e69a45c98d"
     },
     {
@@ -51,7 +51,7 @@
       "tree": "93ac7c7bac5833f8c55364f71b1cba7cc7174cab",
       "version": "2.6.32",
       "profile": "mips/malta_defconfig",
-      "commit": "eba3bc9fc1b228392fb2ab1d57ffc33d584cb15d"
+      "commit": "885b879128a709ec9b3e783ae68fa61757c3a07b"
     },
     {
       "project": "u-boot",
@@ -59,7 +59,7 @@
       "tree": "1182b1e4ca501fb0a0acfde2132c0e0ed61d9c64",
       "version": "2010.06",
       "profile": "qemu_mips_config",
-      "commit": "41907a3f5b52641603b459d29b87093d779a44b3"
+      "commit": "e5948c0dc368495ae9cebd5023e3b4cd64fa1619"
     },
     {
       "project": "u-boot",
@@ -67,7 +67,7 @@
       "tree": "6054bd3b3a70c5f40cd6354e879837a62e8ad5ff",
       "version": "2009.11",
       "profile": "qemu_mips_config",
-      "commit": "c7ec71cadf5438b79dba994124fb76699f438175"
+      "commit": "a200a7c04d89853d2a1395b96d8ca5e3dd754551"
     }
   ],
   "configs": {},

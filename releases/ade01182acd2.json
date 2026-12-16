@@ -10,14 +10,14 @@
       "path": "GPL/GPL-gcc.tar.gz!dl/busybox-1.19.3.tar.bz2!busybox-1.19.3",
       "tree": "6044a3e180389e63c55173f5018bf2ddaa195cd6",
       "version": "1.19.3",
-      "commit": "764c230d6d281016fc9884fa4e5e1d93b1463057"
+      "commit": "1e98f3741c5a844c1d3d7966f20cd09dded05d0d"
     },
     {
       "project": "linux",
       "path": "GPL/GPL-release_kernel.tar.gz!linux-2.6.28",
       "tree": "e4f861cc0226b3464cc48c7eb7e267f110bbbadf",
       "version": "2.6.28",
-      "commit": "b68922a667b7a88ffa80ad54be830cd0f8c78266"
+      "commit": "a56c70b9f0afa18e69fb407d75e9c22ede2b7764"
     }
   ],
   "configs": {

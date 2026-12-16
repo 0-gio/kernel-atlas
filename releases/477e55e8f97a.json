@@ -20,16 +20,16 @@
         "0006-avm-telnetd.patch",
         "0008-TFTP-support-for-Docsis-specification.patch"
       ],
-      "commit": "8437aac4166f85c9b0f0322fc521d1c645204c0c",
-      "package_commit": "7089587ad31eb0770be97583a84f202a5524c3c3"
+      "commit": "2c3b368c045e88233f2dbf4f9cb166a0525d7c90",
+      "package_commit": "6cbea8426d6294c7c27d6b5a2c07e67ab952bb75"
     },
     {
       "project": "iproute2",
       "path": "sources/iproute2",
       "tree": "ca55893a7abb7554e6d142b896d6a41f9c1baba5",
-      "commit": "bd7c86ef6e38da51ef753083249eccd6980e81a8",
+      "commit": "db8193a68987eb786e4df1481fc3d8e3bc8a096c",
       "cake_header": {
-        "commit": "d6211ba08537d273d7a14f2cdf62bb2631de7bdc",
+        "commit": "d5ebd5e68052948bce649c63f000ab8a699c6cf5",
         "path": "net/avm_pa/include/uapi/avm/avm_pa/pkt_sched_cake.h",
         "blob": "823b8c997e0679ed4c639de3888611fd509022e4"
       }
@@ -39,7 +39,7 @@
       "path": "sources/kernel/linux",
       "tree": "f9ea735f50365b899a909c3e11b2405aa5fbf205",
       "version": "4.9.279",
-      "commit": "d6211ba08537d273d7a14f2cdf62bb2631de7bdc"
+      "commit": "d5ebd5e68052948bce649c63f000ab8a699c6cf5"
     }
   ],
   "configs": {

@@ -19,21 +19,21 @@
         "0005-udhcpc-when-decoding-DHCP_SUBNET-ensure-it-is-4-bytes-long.patch",
         "0006-avm-telnetd.patch"
       ],
-      "commit": "f6567596745c1092bd638056f03fe3c91cdfd9dc",
-      "package_commit": "91c5dd348132bc5d495d724aa5531c91e0164743"
+      "commit": "2c3b368c045e88233f2dbf4f9cb166a0525d7c90",
+      "package_commit": "61802289793fe8b35094a3cb37a8617fa3d2473d"
     },
     {
       "project": "iproute2",
       "path": "sources/iproute2",
       "tree": "93a53dda8f4623c7600deb9c09b287306acd03b7",
-      "commit": "22f7a62b1dad1471b19d849860f6b10ab6b23184"
+      "commit": "f4f253bd1847af07d2a1c83e9005c2276aab0ab2"
     },
     {
       "project": "linux",
       "path": "sources/kernel/linux",
       "tree": "6619dd9e3a610afe5f9bfa3f1e8fd3b66fb61095",
       "version": "2.6.39",
-      "commit": "7712de518b4bcb9f934fae46170bcbe89d976609"
+      "commit": "999d6eccf26ad65c23cd7f9c0cad3ae09843f51b"
     }
   ],
   "configs": {

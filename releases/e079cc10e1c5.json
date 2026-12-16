@@ -10,28 +10,28 @@
       "path": "opensrc/GPL-gcc.tar.gz!dl/busybox-1.13.4.tar.bz2!busybox-1.13.4",
       "tree": "9bf309fce9eff03da8980e84d3de5741627bf96d",
       "version": "1.13.4",
-      "commit": "bdb8ef6162b52f1e22c1cdaa2ba9eb43f94cb951"
+      "commit": "8f0c89e05a7b52f8c5ae7b451de6fd50732aeb45"
     },
     {
       "project": "linux",
       "path": "opensrc/GPL-gcc.tar.gz!dl/linux-2.6.28.10.tar.bz2!linux-2.6.28.10",
       "tree": "604dbe4e58fbf516c7c04c683fd22f2c434142c3",
       "version": "2.6.28",
-      "commit": "873a631f8c16da6679b1bddc6a384ecb9458d786"
+      "commit": "e53db2a2047328c4bdc47656d28c1dd9a007ac4c"
     },
     {
       "project": "linux",
       "path": "opensrc/GPL-release_kernel.tar.gz!linux-2.6.28",
       "tree": "b048c96172f954cb50c6ddce0820fa57d1d5a219",
       "version": "2.6.28",
-      "commit": "b1ed7e675b78666c748e8ef1442756ebfa68f0bd"
+      "commit": "8d7d5505abdf097f35728d9774b6b2882684645f"
     },
     {
       "project": "u-boot",
       "path": "opensrc/GPL-gcc.tar.gz!dl/u-boot-2009.06.tar.bz2!u-boot-2009.06",
       "tree": "e8382f81e54322c37700d22f77c00c12545b4e0e",
       "version": "2009.06",
-      "commit": "fa4f282f5ec9d335508671e0a6df8a905045f862"
+      "commit": "6b1f78ae6ad037382ad430b07064105c88f7ac02"
     }
   ],
   "configs": {

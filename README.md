@@ -7,6 +7,17 @@ Each [release record](releases) links the archive to commits in the component re
 An inventory entry identifies a source publication. Versions may be filename hints.
 A missing component means the extractor did not identify a full source tree.
 
+## Source histories
+
+Browse the [old and new commits](history/mapping.csv), [evidence](history/README.md)
+and [archive manifest](history/archive.csv). Join the two tables by association.
+Release tags identify exact source inputs, including unpatched inner tarballs.
+Package tags preserve separate inputs. Device branches are provided where a
+model maps to one unambiguous source tip. For models with multiple trees,
+consult the release records. A successful CI job on the archived commit is
+historical evidence for the same inputs. Its original job and recipe links
+remain intact. Reconstruction branches keep applied patches separate.
+
 ## Verify a publication
 
 Use Git, curl, jq, libarchive and Python 3.11 or later. Start in this repository
@@ -29,7 +40,7 @@ configurations. For the historical procedure, use the record's atlas_revision
 for extract.py. Run supplement.py with the record, archive and configuration
 output directory at supplement_revision when present. The config_revision
 field identifies a later configuration lookup. A component's publication_revision
-identifies a separate publication step. The signed commit trailers point back
+identifies a separate publication step. The archived import commit trailers point back
 to the corresponding tools and inventory.
 
 If a generated GNU Global database exceeds the GitHub file limit, the publication
@@ -44,12 +55,13 @@ identify the publication.
 
 For new AVM imports, refresh the inventory with `python3 discover.py > archives.csv`
 and commit the tools and inventory first. Use sibling component repositories.
-Start their imports and packages branches at the published main and packages tips
-where available. Run `python3 publish.py data/ID.json` with extraction output saved
-next to its configuration files. Push imports to main and packages to packages
-before publishing the records. Parents track ingestion order only. Compare snapshots
-directly by commit ID. A separate package commit retains the vendor patch series
-when supplied with an inner tarball.
+Run `python3 publish.py data/ID.json` with extraction output saved next to its
+configuration files. Push the printed release and package tag refs to the
+corresponding repositories before publishing the records. The publisher signs
+new snapshots. Supply a full `derived_from` commit ID with
+`derivation_evidence` when a parent is established. Otherwise the source
+starts an independent history. Never use the last import as a fallback.
+Preserve the vendor patch series in its separate package tree.
 
 ## Build checks
 
@@ -128,5 +140,5 @@ kernel. The two RouterOS checks share one snapshot across ARM and MIPS.
 For Lantiq records with `linked_files`, the kernel snapshot preserves links
 into the parent SDK. `linked_sources.py` matches each link against a regular
 file at the corresponding path in the same archive. The Linux
-[packages branch](https://github.com/0-gio/linux/tree/packages) stores these files. CI checks the package tree and replaces the
+package tags preserve these files. CI checks the package tree and replaces the
 links inside its temporary checkout. Verification repeats the lookup.

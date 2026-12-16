@@ -17,13 +17,13 @@
       "project": "busybox",
       "path": "apps/busybox-1.00.tar.gz!busybox-1.00",
       "tree": "3765a877a93c792964ae23a4fe9c1d27f976803d",
-      "commit": "e83acf3458a5b4cc9a5ac05b1c277304686f7634"
+      "commit": "0349eaa482ec5da8c538b0827fe4e4677b683df2"
     },
     {
       "project": "iproute2",
       "path": "apps/iproute2-2.2.4-ss001007.tar.gz!iproute2",
       "tree": "cef5077a4e55c395682d5c3c344b48864354a158",
-      "commit": "69dcb0ad26b67ca0b5b46e7526639a246d9bf5a6"
+      "commit": "c328f4b9068b7305549c859447c48c24d4ae233c"
     },
     {
       "project": "linux",
@@ -31,7 +31,7 @@
       "tree": "d880b4e81e9aea8aa2da6a715411fc3b53e5559b",
       "version": "2.6.20",
       "profile": "mips/malta_defconfig",
-      "commit": "c0b2f7c1c075134fb1c2cb9ce533787eb59f831e"
+      "commit": "bba885dede6b24262a97f70d57860c2f9de56b39"
     }
   ],
   "configs": {},

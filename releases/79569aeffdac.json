@@ -18,19 +18,19 @@
       "path": "GPL_RT-AC1200GU_3.0.0.4.380.10732-g5506a3c.tgz!asuswrt/release/src/router/busybox",
       "tree": "a13fa97a1a26182d8fa1b50379f2322987aa64b2",
       "version": "1.17.4",
-      "commit": "d6dce4339d348802e53a8d08f224335007a37665"
+      "commit": "16ed7a15db42c68c5399eae9cc6ae266415a288d"
     },
     {
       "project": "iproute2",
       "path": "GPL_RT-AC1200GU_3.0.0.4.380.10732-g5506a3c.tgz!asuswrt/release/src/router/iproute2",
       "tree": "eab0daa5fa212ad42aea43b2c2ed2998fe38ca17",
-      "commit": "bcd70f9fee1b0db425dc0681e8b64497c4d5efb9"
+      "commit": "8d72888603d42f8893aa0abf38999a69d7dcf22b"
     },
     {
       "project": "iproute2",
       "path": "GPL_RT-AC1200GU_3.0.0.4.380.10732-g5506a3c.tgz!asuswrt/release/src/router/iproute2-3.x",
       "tree": "1a5a710353e32ccb188d0ec0d57cd43762934b6f",
-      "commit": "04996d315d24b34a4e750e681d0bdcb2f0c57dc6"
+      "commit": "20c4f95bb9e95c90555c310a6deb3bfba10d3e9f"
     },
     {
       "project": "linux",
@@ -38,14 +38,14 @@
       "tree": "eca0ff9564856ec329acb6b3e6e4bf3214151610",
       "version": "2.6.36",
       "profile": "config_base",
-      "commit": "cab6c6859a692dfe60b99812d83071c0ce8b0e1d"
+      "commit": "8aaf969492f2872854e950f13ab86554792e7c65"
     },
     {
       "project": "u-boot",
       "path": "GPL_RT-AC1200GU_3.0.0.4.380.10732-g5506a3c.tgz!asuswrt/release/src-ra-4300/Uboot",
       "tree": "ff6e448af5fd11e99b1f050a21e317541b3672f4",
       "profile": "shipped",
-      "commit": "3d1dad8201e4a00ce30f0562ed863ca20d2696e1"
+      "commit": "5e6d8e022863242cd5ef1542b257ba68aac14f07"
     }
   ],
   "configs": {},

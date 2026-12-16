@@ -20,21 +20,21 @@
         "0006-avm-telnetd.patch",
         "0008-TFTP-support-for-Docsis-specification.patch"
       ],
-      "commit": "0b42058d7112aecd3a602b33df827ed43a901f4e",
-      "package_commit": "814c808f866e47bce22a3324e4d8d0603262e4c3"
+      "commit": "c61df09cc1dde1c64106a9ee818612b46d07186b",
+      "package_commit": "1d838ee92312f2af3ad38d6712c9cc88eb987c4c"
     },
     {
       "project": "iproute2",
       "path": "sources/iproute2",
       "tree": "4561ff1c276fae50352bc356280785d100185e05",
-      "commit": "e40769246afacf6247d7f8f0cba895d30510a81d"
+      "commit": "999b3fe9220305c474d728cf247df53e5130a2c6"
     },
     {
       "project": "linux",
       "path": "sources/kernel/linux",
       "tree": "62670eba0fa19e4764e48910f4ba01719d9b5a6e",
       "version": "5.15.111",
-      "commit": "13e3861a27051076b4da6dafbc6c88592621ee5f"
+      "commit": "949525ff859ab8a82c20516c8db222d8a9bd2806"
     }
   ],
   "configs": {

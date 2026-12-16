@@ -23,8 +23,8 @@
       "profile": "mt7621",
       "config": "0d07b67ceff47e845c27de5ea65780417a0941d427a5c05710566479fa824dd3",
       "overlay": "3.10.108",
-      "commit": "57c97d311d342b1f60eb2ba53624596fd5c32504",
-      "package_commit": "c26f1b459face71a85d734fb00de13e3032f4261"
+      "commit": "e7a59c7f266809d17dcde20fd2055e23e7eb6895",
+      "package_commit": "08dbca18344cea3caff85e8d0d64ab69199d3d1b"
     }
   ],
   "configs": {

@@ -17,31 +17,31 @@
       "project": "busybox",
       "path": "apps/busybox-1.01_ipv6",
       "tree": "de64e68b3fe5aa04519df06f84283757dfe69968",
-      "commit": "384919603f5be8e1626e10e6ee2cd9f8345b97df"
+      "commit": "7911bacca2ed82f148a2610a483dbde4e25102cf"
     },
     {
       "project": "iproute2",
       "path": "apps/ipv6_tools/iproute2-2.6.31",
       "tree": "23abd51259e65c1d8952b137765204c7cee34cce",
-      "commit": "fd69748046606b2e31649367b8a22215b044c1f7"
+      "commit": "90bc392e7be05fc8caa96f881e3730186aa71d97"
     },
     {
       "project": "iproute2",
       "path": "apps/ipv6_tools/iproute2-2.6.33",
       "tree": "4a8e84b684492110beaf8bbfea575338f85f0c02",
-      "commit": "522f75bbfa27935d6cdddc4b30afec2bfc28469c"
+      "commit": "d6e1a1b87586d09ccb1214bfadcb0841368119ed"
     },
     {
       "project": "iproute2",
       "path": "apps/ipv6_tools/iproute2-2.6.33.tar.bz2!iproute2-2.6.33",
       "tree": "bc421c447ac2312076203b4ec32092b8bbd0c1b2",
-      "commit": "d3589e387762cdc2832efcfd2b411a206122e66c"
+      "commit": "7cd96eee69865e8e973a9364e0110c286108a283"
     },
     {
       "project": "iproute2",
       "path": "apps/ipv6_tools/iproute2-2.6.39.tar.gz!iproute2-2.6.39",
       "tree": "c2059d034692a5d6a144ce3b757fb9f16abf6412",
-      "commit": "446a08bb7f6c2131a83ab207dd560b66611cdbad"
+      "commit": "8acd148fab1256132bd00353629868a561a8581c"
     },
     {
       "project": "linux",
@@ -49,7 +49,7 @@
       "tree": "c74bd46e9c900b5dc69dc61531981457edae5b60",
       "version": "2.6.31",
       "profile": "shipped",
-      "commit": "5a77ec52acee9efafc0d2615fbc003a55b2deca2"
+      "commit": "3a5b0885bbe564abe0f9779554aae5c801d6263e"
     },
     {
       "project": "linux",
@@ -57,7 +57,7 @@
       "tree": "7ec81a3b326f1dc63139fcab27f0c5eeeffde38b",
       "version": "2.6.30",
       "profile": "mips/malta_defconfig",
-      "commit": "c10291ee6ee262a2c9c543927b4019773c07b6a6"
+      "commit": "e69da0798a164eb0c4893e584b24f46be7f46fd2"
     },
     {
       "project": "linux",
@@ -65,7 +65,7 @@
       "tree": "5caecfdd9edab50789483eb96009e9faf5f1b241",
       "version": "2.6.31",
       "profile": "mips/malta_defconfig",
-      "commit": "767191295a87204cfb47b6fc977769374383d0aa"
+      "commit": "74fca6a42863ffacaf7ba6f1936a9f228950f657"
     },
     {
       "project": "u-boot",
@@ -73,7 +73,7 @@
       "tree": "bbeeb168bb1a281436a74e522b3223993e6b36a1",
       "version": "1.1.4",
       "profile": "ap135_hnat_config",
-      "commit": "7172471f617019d03268338a974f5982345d06db"
+      "commit": "a97fb1136b9be9955f98d5af6404120fddccc10c"
     }
   ],
   "configs": {},

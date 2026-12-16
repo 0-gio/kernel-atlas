@@ -10,7 +10,7 @@
       "path": "GPL/GPL-release_kernel.tar.gz!linux-2.6.13.1",
       "tree": "fc1495a7c89234e4dee316f482faa85186062cd6",
       "version": "2.6.13",
-      "commit": "2fe7f8f5cbc27fbdb6729f37624f54bd48f257ce"
+      "commit": "9044dceeedc7c36b98ae43b444b1067b85cb4a57"
     }
   ],
   "configs": {},

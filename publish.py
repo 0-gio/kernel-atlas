@@ -1,4 +1,5 @@
 """Create signed local component commits and link them in release records."""
+from lineage import slug
 from extract import ROOT, PROJECTS, git, inventory, Path, json, hashlib, sys
 
 def publication_tree(component):
@@ -19,25 +20,32 @@ def publication_tree(component):
     component['tree']=git('linux','mktree','-z',input=b'\0'.join(keep)+b'\0').decode().strip()
     return component['tree']
 
-def snapshot(row, c, branch, tree, revision, path):
+def snapshot(row, c, branch, tree, revision, path, index):
     project=c['project']
     if project not in PROJECTS or git(project,'ls-tree',tree,'.github/workflows'):
         raise ValueError(path)
-    ref='refs/heads/'+branch
-    old=git(project,'for-each-ref','--format=%(objectname)',ref).decode().strip()
+    parent=c.get('derived_from') if branch=='imports' else None
+    if parent:
+        if not c.get('derivation_evidence') or len(parent)!=40 or git(project,'rev-parse','--verify',parent+'^{commit}').decode().strip()!=parent:
+            raise ValueError('derivation needs a pinned parent and evidence')
+    status='Synthetic snapshot. '+(c['derivation_evidence'] if parent else 'Parent unresolved.')
     vendor=row.get('vendor','AVM')
     recipe='routers.csv' if 'vendor' in row else 'archives.csv'
     msg=(f"{vendor} {row['model']} {row['version']} · {project} {branch}\n\n"
-         "Synthetic snapshot. Parent records import order only.\n\n"
+         f"{status}\n\n"
          f"Source-URL: {row['url']}\nSource-SHA256: {row['sha256']}\nSource-Path: {path}\n"
          f"Atlas-Revision: {revision}\nAtlas-Recipe: {recipe}\n")
     if c.get('overlay'):
         msg+=f"Base-URL: {row['base_url']}\nBase-SHA256: {row['base_sha256']}\n"
     if 'source_tree' in c:
         msg+=f"Original-Tree: {c['source_tree']}\nExcluded-Indexes: {', '.join(c['omitted_indexes'])}\n"
-    args=['-p',old] if old else []
+    args=['-p',parent] if parent else []
     commit=git(project,'commit-tree','-S',tree,*args,input=msg.encode()).decode().strip()
-    git(project,'update-ref',ref,commit,old)
+    kind='release' if branch=='imports' else 'package'
+    rid=hashlib.sha256(row['url'].encode()).hexdigest()[:12]
+    tag=f"{kind}/{slug(vendor)}/{slug(row['model'])}/{slug(row['version'])[:60]}/{rid}-{index}"
+    git(project,'tag','-a',tag,commit,'-F','-',input=msg.encode())
+    print(project,'refs/tags/'+tag,flush=True)
     return commit
 
 def publish(file,revision):
@@ -58,15 +66,11 @@ def publish(file,revision):
         data=(file.parent/digest).read_bytes()
         assert hashlib.sha256(data).hexdigest()==digest
         (ROOT/'configs'/digest).write_bytes(data)
-    commits={}
-    for c in r['components']:
-        identity=(c['project'],c['path'],c['tree'])
-        if identity not in commits:
-            commits[identity]=snapshot(r,c,'imports',publication_tree(c),revision,c['path'])
-        c['commit']=commits[identity]
+    for index,c in enumerate(r['components']):
+        c['commit']=snapshot(r,c,'imports',publication_tree(c),revision,c['path'],index)
         if 'package' in c:
             path=c.get('package_path') or c['path'].rsplit('!',1)[0].rsplit('/',1)[0]
-            c['package_commit']=snapshot(r,c,'packages',c['package'],revision,path)
+            c['package_commit']=snapshot(r,c,'packages',c['package'],revision,path,index)
     target.write_text(json.dumps(r,indent=2)+'\n')
     print(k,r['model'],r['version'],flush=True)
 

@@ -20,21 +20,21 @@
         "0006-avm-telnetd.patch",
         "0007-avm-relro.patch"
       ],
-      "commit": "702cabeaf7f944ec97843d16bd929f9eb3920920",
-      "package_commit": "c29b3f5a0ec70d2aa92d88c1c3b210b570394d7f"
+      "commit": "2c3b368c045e88233f2dbf4f9cb166a0525d7c90",
+      "package_commit": "67192a376fa7d8d1dfa275c4b66c25f82aec19f5"
     },
     {
       "project": "iproute2",
       "path": "sources/iproute2",
       "tree": "b72b729ea27b043aebd350a25bfc2c2ce1396121",
-      "commit": "6e45e839744869a70927116c878d2e31c3d03ae0"
+      "commit": "508bbc8ceca7a42d6de6966b1b07c3d74e925cb8"
     },
     {
       "project": "linux",
       "path": "sources/kernel/linux",
       "tree": "6eef26b963dcc6cce63f15db82cd8d5260c08ceb",
       "version": "2.6.39",
-      "commit": "10e18b833b7434a46b2eed3cc76383a25ed2cbf9"
+      "commit": "6d297d805b64ac6979dde9e9e2f3b129f0b5ca10"
     }
   ],
   "configs": {

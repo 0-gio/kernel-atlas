@@ -20,15 +20,15 @@
         "0006-avm-telnetd.patch",
         "0007-avm-relro.patch"
       ],
-      "commit": "299efefdc7468b9ac31645ca0c981eddb76a9af5",
-      "package_commit": "df3e9961a1b7372114b151eca4372bcfec161f79"
+      "commit": "2c3b368c045e88233f2dbf4f9cb166a0525d7c90",
+      "package_commit": "67192a376fa7d8d1dfa275c4b66c25f82aec19f5"
     },
     {
       "project": "linux",
       "path": "sources/kernel/linux",
       "tree": "e883099b5dfb63f2b2b34c991339ef64a44f4f95",
       "version": "4.4.60",
-      "commit": "3efc16c1932c815ea3e414cff6c9d28e9f7b7e10"
+      "commit": "3e361d7b0b0b0d7fb7e8b48a6272071385dffa4f"
     }
   ],
   "configs": {

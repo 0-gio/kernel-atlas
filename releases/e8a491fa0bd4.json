@@ -23,21 +23,21 @@
         "0007-sysctl-ignore-EIO-of-stable_secret-below-proc-sys-ne.patch",
         "0008-shell-fix-SIGWINCH-and-SIGCHLD-in-hush-interrupting-.patch"
       ],
-      "commit": "83334473775416cfac3178fdde8a606ff2094fd4",
-      "package_commit": "ea205a0b4ead135da6b47e98fba03f2f51b4ad74"
+      "commit": "a5c45282e86be710e8a108ae3f9da9bcf7acf0f9",
+      "package_commit": "bd798469ac467ebcf27c905d7dcf294b1b89393a"
     },
     {
       "project": "iproute2",
       "path": "sources/iproute2",
       "tree": "b5a7d8b1a7aefc33149261f848aaa54bcee57dde",
-      "commit": "3904fb742fdebebc2516f9c5c9924a3d09c17dd2"
+      "commit": "35fab3fa2a171aec4e526b785d7232cca5e22697"
     },
     {
       "project": "linux",
       "path": "sources/kernel/linux",
       "tree": "0d6693c960d7181a6e0f101bfe13dfb279cc0ef0",
       "version": "5.15.153",
-      "commit": "ac16ee21a8ac0b086312ad456709b76773b03d21"
+      "commit": "da6e8e7cb00feb8e3ed5108e6383bea3cf34ed32"
     }
   ],
   "configs": {

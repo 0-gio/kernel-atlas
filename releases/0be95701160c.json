@@ -24,21 +24,21 @@
         "0008-shell-fix-SIGWINCH-and-SIGCHLD-in-hush-interrupting-.patch",
         "0008-TFTP-support-for-Docsis-specification.patch"
       ],
-      "commit": "b5c9f6c38c5ff33e80d57c16d7bf6adc9f30e1da",
-      "package_commit": "c3d521e7fe24f3d741ce75651ec663b9497dfe94"
+      "commit": "a5c45282e86be710e8a108ae3f9da9bcf7acf0f9",
+      "package_commit": "91b11d718dedede976c4efe45b49b0c64897f24d"
     },
     {
       "project": "iproute2",
       "path": "sources/iproute2",
       "tree": "b5a7d8b1a7aefc33149261f848aaa54bcee57dde",
-      "commit": "fc094caa70c3d00443bd3cca4a542534c077a07c"
+      "commit": "35fab3fa2a171aec4e526b785d7232cca5e22697"
     },
     {
       "project": "linux",
       "path": "sources/kernel/linux",
       "tree": "169e65277e9948e1222f922d43874af10357ac2a",
       "version": "5.15.153",
-      "commit": "59976fdb6d9630dd02aab90e5c35086c10178c38"
+      "commit": "01dd07c36ce1d35dbf0040d20b0c89d87ac7db72"
     }
   ],
   "configs": {

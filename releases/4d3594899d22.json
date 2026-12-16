@@ -19,7 +19,7 @@
       "tree": "0499c805e8202735c3ad88546329dab2b836cae8",
       "version": "3.3.8",
       "profile": "mips/malta_defconfig",
-      "commit": "0e2a128d176752f69fd3c9301d5662ee8abe5df3"
+      "commit": "b729c2452ebfab2186c33036e1786de4d9f71289"
     },
     {
       "project": "u-boot",
@@ -27,7 +27,7 @@
       "tree": "12149cd39fbb49153603122d5ed5c99c22f43ac0",
       "version": "2012.07",
       "profile": "qemu_mips_config",
-      "commit": "1eea9835be0dff75728c127ea550ab858dced1a2"
+      "commit": "615c9e0b77fc88daa84b54706d3d0acc2d038549"
     }
   ],
   "configs": {},

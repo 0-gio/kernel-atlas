@@ -10,7 +10,7 @@
       "path": "GPL/GPL-kernel.tar.gz!linux",
       "tree": "4f62e5daf6c294b8ff4d12a2a1962fdcfeae1522",
       "version": "4.4.60",
-      "commit": "a4d0e5d73c54b1ca432a1fd03ad4b709984c862b"
+      "commit": "50801766f56b899e6eac0cdadde48760472a58b3"
     },
     {
       "project": "busybox",
@@ -27,8 +27,8 @@
         "0006-avm-telnetd.patch",
         "0007-avm-relro.patch"
       ],
-      "commit": "56c29ac52f8460b890e7701aafb0bcd6dd9fbfc7",
-      "package_commit": "8be07fe810f20edd208dace6fc6cefe310e5fae4"
+      "commit": "2c3b368c045e88233f2dbf4f9cb166a0525d7c90",
+      "package_commit": "67192a376fa7d8d1dfa275c4b66c25f82aec19f5"
     }
   ],
   "configs": {

@@ -27,21 +27,21 @@
         "0013-testsuite-tar-tests-fix-test-after-cve-2025-46394.patch",
         "0014-wget-dont-allow-control-characters-or-spaces-in-the-URL.patch"
       ],
-      "commit": "0db28ebeb2a8ff116b51b98e12bd90cad9906ed2",
-      "package_commit": "7246a1d101fd86b097a53b8b69c493ead017facc"
+      "commit": "31c111cdb168a7513d81be19d3552d40b5caebd0",
+      "package_commit": "f2fabdc4fdc0a26189b7ff831d589f04e4222149"
     },
     {
       "project": "iproute2",
       "path": "sources/iproute2",
       "tree": "4d4d41d17106d5b5833d320c842ddd4f7ab7a6c0",
-      "commit": "decb54b6c238cc2a7b9a93622c1b119ed7ff09c6",
+      "commit": "010660505fd78d457acf7ec088844b8ce7bea907",
       "nss_header": {
-        "commit": "d778ffabd260fdec30100b7177da281d865c19c0",
+        "commit": "0bde0e62ac9357eb519cca5649c56bff900c8d8b",
         "path": "include/uapi/linux/pkt_sched.h",
         "blob": "94d2f0f47a4b0cd48ef13c2acde9a4228c52ce62"
       },
       "cake_header": {
-        "commit": "d778ffabd260fdec30100b7177da281d865c19c0",
+        "commit": "0bde0e62ac9357eb519cca5649c56bff900c8d8b",
         "path": "net/avm_pa/include/uapi/avm/avm_pa/pkt_sched_cake.h",
         "blob": "133a63e706f2a8501c75762da694225319a9f5b8"
       }
@@ -51,7 +51,7 @@
       "path": "sources/kernel/linux",
       "tree": "1b9bc8b638c214c056bf63d2ca55a63e2c605ef2",
       "version": "4.4.271",
-      "commit": "d778ffabd260fdec30100b7177da281d865c19c0"
+      "commit": "0bde0e62ac9357eb519cca5649c56bff900c8d8b"
     }
   ],
   "configs": {

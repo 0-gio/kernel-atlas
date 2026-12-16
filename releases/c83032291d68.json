@@ -19,14 +19,14 @@
       "tree": "1a1ec29dad299ce0c6b72f974e61f52238d483a3",
       "version": "3.10.108",
       "profile": "shipped",
-      "commit": "cac9e167a7f8f314b262e457967d52c80003f6be"
+      "commit": "1b5697a0b07e9627e139dfdc652c1e621bf2c1a2"
     },
     {
       "project": "u-boot",
       "path": "c6u-gpl/mtk_ApSoC_5050/Uboot",
       "tree": "d93f5f0d7b9931eaa78fb534a892aac4ce42f4b5",
       "profile": "shipped",
-      "commit": "accd102b9257a91ffcb4e5bd2dfd6f90a12b4fbf"
+      "commit": "3f658664f25de2a9ab94c8b692ac2b2d38f38bed"
     }
   ],
   "configs": {},

@@ -17,13 +17,13 @@
       "project": "busybox",
       "path": "gpl_wzr-hp-g450_176/apps/busybox-1.00.tar.bz2!busybox-1.00",
       "tree": "3765a877a93c792964ae23a4fe9c1d27f976803d",
-      "commit": "715baa4091fe7e38c0af78b8e7a433c5ca93d67e"
+      "commit": "0349eaa482ec5da8c538b0827fe4e4677b683df2"
     },
     {
       "project": "iproute2",
       "path": "gpl_wzr-hp-g450_176/apps/iproute2-2.6.15-060110.tar.gz!iproute2-2.6.15-060110",
       "tree": "152c6d16779db211cc51f561db4782e0568f89d0",
-      "commit": "7bcc85bae446810928a226391297ab2b8b3e16b9"
+      "commit": "97aa798a1c8f3b2e60aa27320e9630940f0b8579"
     },
     {
       "project": "linux",
@@ -31,7 +31,7 @@
       "tree": "4a535ca6f9a00ef2ca6dbbea9765d9e9b05258db",
       "version": "2.6.31",
       "profile": "mips/ap99_defconfig",
-      "commit": "ddbe3433ccdd0e1e14f7ec7e22acf6f5134e1121"
+      "commit": "7fca6ab492ec4371cb1c2765291c2168f20c1aa8"
     }
   ],
   "configs": {},

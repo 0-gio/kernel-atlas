@@ -20,7 +20,7 @@
       "path": "target/linux/ramips + generic",
       "profile": "mt7621",
       "config": "1761b602cdcf819d9be9a4e861d3859ea6265db3ed9e2cfb1ecb8ee698490941",
-      "commit": "bf1b4b483e443a532e3e09a97c0c25208e6f5f2f"
+      "commit": "ee3516aaf3a854725184e430a88aefd581fdf5c1"
     }
   ],
   "configs": {

@@ -15,10 +15,10 @@ def append(file,revision):
         r['configs'][name]=digest
     for c in extra['components']:
         if any(c['tree']==old['tree'] and c['path']==old['path'] for old in r['components']):continue
-        c['commit']=snapshot(r,c,'imports',c['tree'],revision,c['path'])
+        c['commit']=snapshot(r,c,'imports',c['tree'],revision,c['path'],len(r['components']))
         if 'package' in c:
             path=c['path'].rsplit('!',1)[0].rsplit('/',1)[0]
-            c['package_commit']=snapshot(r,c,'packages',c['package'],revision,path)
+            c['package_commit']=snapshot(r,c,'packages',c['package'],revision,path,len(r['components']))
         r['components'].append(c)
     r['supplement_revision']=revision
     target.write_text(json.dumps(r,indent=2)+'\n')

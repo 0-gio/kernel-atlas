@@ -18,13 +18,13 @@
       "path": "GPL_RT-AX53U_3.0.0.4.386.69196-g13d8e95.tgz!asuswrt/release/src/router/busybox",
       "tree": "dae6a374e3c7bf818954d2009b29b388f8a8d253",
       "version": "1.25.1",
-      "commit": "4255c0c44b6bf9b59c99a4ae879b88e920e3c9ec"
+      "commit": "66861b288df1f7aaf4c449c19afff37cb324e244"
     },
     {
       "project": "iproute2",
       "path": "GPL_RT-AX53U_3.0.0.4.386.69196-g13d8e95.tgz!asuswrt/release/src/router/iproute2-5.18.0",
       "tree": "1ca0f23bbd24cf45403732d47e2970d24ddd400a",
-      "commit": "37cd89caaab06f1958cf5807ba4c0c25c4a734fb"
+      "commit": "9fb834c0ef9822f64c501f6f4a742eed0607a3b6"
     },
     {
       "project": "linux",
@@ -32,7 +32,7 @@
       "tree": "6233f6015195aa79fbe60e28f45ffcb380bda736",
       "version": "4.4.198",
       "profile": "shipped",
-      "commit": "0a745cc6e16a18ff3f49ee66ee1de13b97449fae"
+      "commit": "204efc6473dc046bb16eb4cf670a68b41926f075"
     },
     {
       "project": "u-boot",
@@ -40,7 +40,7 @@
       "tree": "a92b1879a84f8f786fe47eebd0c054030adbf800",
       "version": "2014.10",
       "profile": "qemu_mips_defconfig",
-      "commit": "ec821555d584987fcdedacb887f2820e36f2c3d6"
+      "commit": "6a4b209bcb9ad1f9a24fcdeeb25b41e1ce544328"
     }
   ],
   "configs": {},

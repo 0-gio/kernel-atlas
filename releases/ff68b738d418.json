@@ -19,15 +19,15 @@
         "0005-udhcpc-when-decoding-DHCP_SUBNET-ensure-it-is-4-bytes-long.patch",
         "0006-avm-telnetd.patch"
       ],
-      "commit": "42bfa6d6176fce001c236bc87d591be34d20b824",
-      "package_commit": "c9ef1825ce5aeab0e8333fe126c25b4b0a2943d1"
+      "commit": "2c3b368c045e88233f2dbf4f9cb166a0525d7c90",
+      "package_commit": "61802289793fe8b35094a3cb37a8617fa3d2473d"
     },
     {
       "project": "linux",
       "path": "sources/kernel/linux",
       "tree": "0482c4ea5b33c352c164cb87105854d1ccb85b5f",
       "version": "4.4.271",
-      "commit": "c49edffdee57eed565b4c6a65a9f8edfb7271123"
+      "commit": "d43a51375bc0589389e57aea7ea3dbfe2afe3678"
     }
   ],
   "configs": {

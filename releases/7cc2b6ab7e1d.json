@@ -19,16 +19,16 @@
         "0005-nslookup-sanitize-all-printed-strings-with-printable.patch",
         "0006-avm-telnetd.patch"
       ],
-      "commit": "64f43e4744a4188074f20956dc97cb89bcd48bb1",
-      "package_commit": "f5b6d738d3d275c4cf7693fbd72df8af578c9efd"
+      "commit": "c61df09cc1dde1c64106a9ee818612b46d07186b",
+      "package_commit": "46c759459f80b071ad4817b674219e337eed9334"
     },
     {
       "project": "iproute2",
       "path": "sources/iproute2",
       "tree": "a8221eaf87106427292f4dbc6cae5e96ec276041",
-      "commit": "33b3655e1b1fc6015a1b4b24b248ddc72974e3c4",
+      "commit": "e2a3e072f734e9423ef45195bfd33c85995127c4",
       "nss_header": {
-        "commit": "05e5e55837408c71b5a56bc8f63b555b7d2c9c3c",
+        "commit": "3486652b8b18dde592cac0174546166c894fefc1",
         "path": "include/uapi/linux/pkt_sched.h",
         "blob": "99b79b3a06e001cfccea4f3f9c78bbfc695e21be"
       }
@@ -38,7 +38,7 @@
       "path": "sources/kernel/linux",
       "tree": "1e34815e91ccc1b0d14a5b173ddf02dc4b042811",
       "version": "5.4.213",
-      "commit": "05e5e55837408c71b5a56bc8f63b555b7d2c9c3c"
+      "commit": "3486652b8b18dde592cac0174546166c894fefc1"
     }
   ],
   "configs": {

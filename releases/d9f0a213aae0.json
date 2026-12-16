@@ -23,15 +23,15 @@
         "0007-sysctl-ignore-EIO-of-stable_secret-below-proc-sys-ne.patch",
         "0008-shell-fix-SIGWINCH-and-SIGCHLD-in-hush-interrupting-.patch"
       ],
-      "commit": "2407426bd194fb373bc76393513e3175006cf16b",
-      "package_commit": "3aa89ea93f09ebcfd15fb611924e1b5a100eb840"
+      "commit": "a5c45282e86be710e8a108ae3f9da9bcf7acf0f9",
+      "package_commit": "bd798469ac467ebcf27c905d7dcf294b1b89393a"
     },
     {
       "project": "linux",
       "path": "sources/kernel/linux",
       "tree": "1187b35ef514eb40bd85002ff5e0266169625880",
       "version": "3.18.24",
-      "commit": "625d7b342561c39317ce06becab3f91e67aa0c8d"
+      "commit": "c8fe30a66b0f816c60129a224f77ea9493340f1f"
     }
   ],
   "configs": {

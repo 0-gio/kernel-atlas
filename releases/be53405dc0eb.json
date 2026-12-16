@@ -9,14 +9,14 @@
       "project": "busybox",
       "path": "GPL/base-src-56.tar.gz!base_4mb_build/busybox-1.00-pre3",
       "tree": "32350d8602b1ef35b36d9ab99bcce0e7e50517d0",
-      "commit": "a63776b9a1be27b12a5f0b6bc96558dfc2b3bc21"
+      "commit": "5f94a9f036f51bdc0536ebd6a521420d3bcbc217"
     },
     {
       "project": "linux",
       "path": "GPL/kernel-src-883.tar.gz!kernel_4mb_build/kernel/linux-2.4.17_mvl21",
       "tree": "14dcf4e365b93e488ae26f96ecc4d1af7144ecb8",
       "version": "2.4.17",
-      "commit": "688e4dd8176c93ac6804597ba933921c0989e57e"
+      "commit": "65bfbffe51fc6f6a81ad11665a6e409c550d7dd3"
     }
   ],
   "configs": {

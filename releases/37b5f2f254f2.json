@@ -18,13 +18,13 @@
       "path": "GPL_RT-AC85P_3.0.0.4.382.52516-gcca929d.tgz!asuswrt/release/src/router/busybox-1.17.4",
       "tree": "0fd3c7675543e5796c1cf574c94883d22ab3d5cd",
       "version": "1.17.4",
-      "commit": "77943e9c60c402d9c9e020cb9894c94e75a15981"
+      "commit": "f05a2c1b934da12b48dcf6aa6cde7d55f56bc067"
     },
     {
       "project": "iproute2",
       "path": "GPL_RT-AC85P_3.0.0.4.382.52516-gcca929d.tgz!asuswrt/release/src/router/iproute2-3.x",
       "tree": "1a5a710353e32ccb188d0ec0d57cd43762934b6f",
-      "commit": "625680afcf80b344f5198bd1ab32e7bafe72e8ae"
+      "commit": "20c4f95bb9e95c90555c310a6deb3bfba10d3e9f"
     },
     {
       "project": "linux",
@@ -32,7 +32,7 @@
       "tree": "c65ceccc2945c3bafb1b51f33be6e89cb0240601",
       "version": "3.10.14",
       "profile": "config_base",
-      "commit": "4d93f226b0f52068d54acc3ac49cdabc86696ef8"
+      "commit": "d209d4e17ef63ecd12e10e21e93365bd12e4ca24"
     },
     {
       "project": "u-boot",
@@ -40,7 +40,7 @@
       "tree": "36608e0890a6ccfcb4d9c38d71ca7d65f1cf10c0",
       "profile": "config_ac85p",
       "note": "No AC65P selection. Using the SDK AC85P reference board.",
-      "commit": "79118522354ed633865ec50c0825fd0ecda02e36"
+      "commit": "48416a3bf53684657e364bf540c391faca4362ca"
     }
   ],
   "configs": {},

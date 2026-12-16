@@ -10,34 +10,34 @@
       "path": "GPL/GPL-gcc.tar.gz!dl/busybox-1.20.2.tar.bz2!busybox-1.20.2",
       "tree": "2638387178471d00ef96af990f7d34a395909598",
       "version": "1.20.2",
-      "commit": "99ae561f3d151f52cf5f3b6d335ac6bc7ee217b1"
+      "commit": "83785f0ebcad58157bb7d866037664ab95563f48"
     },
     {
       "project": "busybox",
       "path": "GPL/GPL-wlan.tar.gz!sub_project5/busybox-1.01",
       "tree": "bf76a8a2093d420bbfb29355a9bfe7f55765d820",
-      "commit": "df4e1133a75575457a70dd3c81a1df15ec82ffe1"
+      "commit": "0d9f3e64b6925e941dc5a9cd33f4add3579dc801"
     },
     {
       "project": "linux",
       "path": "GPL/GPL-release_kernel.tar.gz!linux-2.6.32",
       "tree": "ee11a17a290a2d8c2b90df5226f241da696f64e2",
       "version": "2.6.32",
-      "commit": "222b0f6b56196075f1f7da32b2ede7c22ffd562e"
+      "commit": "6347299857b0f63c9d0d241f5f11cdc6bf71df4a"
     },
     {
       "project": "linux",
       "path": "GPL/GPL-wlan.tar.gz!sub_project5/buildroot-2009.08/dl/linux-2.6.30.5.tar.bz2!linux-2.6.30.5",
       "tree": "7ec81a3b326f1dc63139fcab27f0c5eeeffde38b",
       "version": "2.6.30",
-      "commit": "5d16ac55aa83922b389d384e5da053a38dcbac12"
+      "commit": "e69da0798a164eb0c4893e584b24f46be7f46fd2"
     },
     {
       "project": "linux",
       "path": "GPL/GPL-wlan.tar.gz!sub_project5/buildroot-2009.08/dl/linux-2.6.31.tar.bz2!linux-2.6.31",
       "tree": "5caecfdd9edab50789483eb96009e9faf5f1b241",
       "version": "2.6.31",
-      "commit": "6a521b174f42c08f7c26c2ad7b64571727d47bbc"
+      "commit": "74fca6a42863ffacaf7ba6f1936a9f228950f657"
     }
   ],
   "configs": {

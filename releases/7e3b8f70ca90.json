@@ -10,20 +10,20 @@
       "path": "GPL/GPL-gcc.tar.gz!dl/busybox-1.24.2.tar.bz2!busybox-1.24.2",
       "tree": "25da10f27ff0bd5b3dc429a62fcbf640db85b4be",
       "version": "1.24.2",
-      "commit": "720ca3c419225e91fb8c6c0d59f84b4aa7fecf2b"
+      "commit": "7f352c7f18fbe89b3284693d759245dfe00c8a4a"
     },
     {
       "project": "linux",
       "path": "GPL/GPL-kernel.tar.gz!linux",
       "tree": "37d35394f0c156aa9ac7a3a99215e9dd80bb5408",
       "version": "2.6.39",
-      "commit": "2eb0c1f798db6c26787552390470906c4147dbd7"
+      "commit": "534a4a5fb7d3a16c40fe7a808510a9916c4bb51b"
     },
     {
       "project": "iproute2",
       "path": "GPL/GPL-iproute2.tar.gz!.",
       "tree": "e020e86643b702119e334c914f67e75206033f88",
-      "commit": "ad66a42e238fd24d0b4f7b122172b638efe1547a"
+      "commit": "64a4e5f4fa1ac0f061af24dd2d8fd27047f33a69"
     }
   ],
   "configs": {
