@@ -1,7 +1,7 @@
 {
   "parallel": 2,
   "tasks": [
-    "32d2109f11c0-2-iproute2",
-    "0162b29359f0-0-busybox"
+    "4825d20bf021-0-linux",
+    "860ab4a67f6d-2-linux"
   ]
 }
