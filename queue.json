@@ -1,6 +1,8 @@
 {
-  "parallel": 1,
+  "parallel": 3,
   "tasks": [
-    "6c8b9ae8f9e6-1-iproute2"
+    "6c8b9ae8f9e6-1-iproute2",
+    "860ab4a67f6d-0-busybox",
+    "79569aeffdac-4-u-boot"
   ]
 }
