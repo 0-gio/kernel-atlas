@@ -44,7 +44,7 @@ def build():
         if (p,c['tree'],c['commit']) != (c['project'],old['tree'],old['source']):
             raise ValueError(key)
         vendor=slug(r.get('vendor','AVM'))
-        label=f"{vendor}/{slug(r['model'])}/{slug(r['version'])[:60]}/{rid}-{idx}"
+        label=f"{vendor}/{slug(r['model'])[:100]}/{slug(r['version'])[:60]}/{rid}-{idx}"
         tag='release/'+label
         tree=c['tree']
         candidates=matches[p].get(tree,[])

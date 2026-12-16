@@ -43,7 +43,7 @@ def snapshot(row, c, branch, tree, revision, path, index):
     commit=git(project,'commit-tree','-S',tree,*args,input=msg.encode()).decode().strip()
     kind='release' if branch=='imports' else 'package'
     rid=hashlib.sha256(row['url'].encode()).hexdigest()[:12]
-    tag=f"{kind}/{slug(vendor)}/{slug(row['model'])}/{slug(row['version'])[:60]}/{rid}-{index}"
+    tag=f"{kind}/{slug(vendor)}/{slug(row['model'])[:100]}/{slug(row['version'])[:60]}/{rid}-{index}"
     git(project,'tag','-a',tag,commit,'-F','-',input=msg.encode())
     print(project,'refs/tags/'+tag,flush=True)
     return commit
