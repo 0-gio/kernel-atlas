@@ -1,0 +1,1373 @@
+series,position,patch,blob,max_fuzz,offsets,empty,preimages
+Lantiq TD-W89/9980,1,generic/001-squashfs_move_zlib_decomp.patch,94096791f12131af4a5c000e9412228cb72e3c1d,0,0,0,0
+Lantiq TD-W89/9980,2,generic/002-squashfs_factor_out_remaining_zlib.patch,eacbb97aef234f797fc34d360d5bf0042a7ba4d1,0,0,0,0
+Lantiq TD-W89/9980,3,generic/003-squashfs_add_decompressor_framework.patch,fdf0d407a1a7ce658bd348899f2573935f723f70,0,0,0,0
+Lantiq TD-W89/9980,4,generic/004-squashfs_add_decompressor_lzma_lzo.patch,a378c00058d93f3f230489e14525a8cb35402142,0,0,0,0
+Lantiq TD-W89/9980,5,generic/005-squashfs_extra_parameter.patch,09916813462c45986346ed1e18a3d94b79b84cc2,0,0,0,0
+Lantiq TD-W89/9980,6,generic/006-squashfs_add_lzma.patch,9fd57970f255db214321b01b1533128d2db2785a,0,0,0,0
+Lantiq TD-W89/9980,7,generic/007-squashfs_make_lzma_available.patch,ca43a98bc3cfd63c43e74fbcfd040017fa2d8706,0,2,0,0
+Lantiq TD-W89/9980,8,generic/011-mips_boot.patch,c2a043acdef9c85e5c568fb148993ca301a3ff21,0,0,0,0
+Lantiq TD-W89/9980,9,generic/012-extra_optimization.patch,77eb10377c4d5af585153c59134776c9704f0882,0,0,0,0
+Lantiq TD-W89/9980,10,generic/013-gcc4_inline_fix.patch,77ab405439c4e03f812f6bbc14ba5a916277326d,0,0,0,0
+Lantiq TD-W89/9980,11,generic/014-samsung_flash,1faeb41eaa6e2293fa9189f81fa444f807008136,0,0,0,0
+Lantiq TD-W89/9980,12,generic/020-mips_multi_machine_support.patch,dd9bb57c3d0a3766e6f72e8848a6d2195e7e40da,0,0,0,0
+Lantiq TD-W89/9980,13,generic/021-mips_image_cmdline_hack.patch,8b9cfe32cd8248a5c364b33b3513889c9719bb36,0,0,0,0
+Lantiq TD-W89/9980,14,generic/022-mips_use_generic_thread_info_allocator.patch,786afd1dc6163f68fae607654ff231d58af46d11,0,0,0,0
+Lantiq TD-W89/9980,15,generic/025-mips_disable_fpu.patch,e1e9f73699bb2c7aa2b4e57a7bd88357b4f37bbb,0,1,0,0
+Lantiq TD-W89/9980,16,generic/028-module_exports.patch,5d86333c7301d1d1d45ac59bc232375d21d079dc,0,0,0,0
+Lantiq TD-W89/9980,17,generic/029-arm_module_unresolved_weak_sym.patch,8a3b2e23cb9a9a04aa32d40b356c565254da1510,0,0,0,0
+Lantiq TD-W89/9980,18,generic/030-pci_disable_common_quirks.patch,4050cf14c7e0a68cc32b997c2382c6fc128f2b50,1,2,0,0
+Lantiq TD-W89/9980,19,generic/031-ppc_gcc_build_fix.patch,6945ebf4c967e4a9694813f6800e1a1ec5310ec9,0,0,0,0
+Lantiq TD-W89/9980,20,generic/050-lzo_compressed_kernels.patch,733d1756f682cc0bf7abebd3cc2ff3a1fb491aa9,0,0,0,0
+Lantiq TD-W89/9980,21,generic/051-lzo_compressed_kernel_for_arm.patch,49512bb41d702263805fe774e98bb8a8b80f9977,0,0,0,0
+Lantiq TD-W89/9980,22,generic/052-lzo_compressed_kernel_for_x86.patch,ea7d2400ba05b91490b524b1566eac415cf36780,0,0,0,0
+Lantiq TD-W89/9980,23,generic/053-lzo_compression_for_initramfs.patch,c05c3833d05f2f40b34bd61bfa55447cf65b60b1,0,0,0,0
+Lantiq TD-W89/9980,24,generic/055-lzma_arm_kernel.patch,a0111bd554b187be29b8c533b9ee13734881af1b,0,0,0,0
+Lantiq TD-W89/9980,25,generic/057-arm_fix_uncompress_code.patch,d11d11ba05afd1a322617173c5f40d2cca9b32d2,0,0,0,0
+Lantiq TD-W89/9980,26,generic/060-block2mtd_init.patch,3a47c85bb9ffdf450c8532488db212b3ed3ba0d0,0,0,0,0
+Lantiq TD-W89/9980,27,generic/065-rootfs_split.patch,22b3f5e9000ce7113126535756d88a68d218ffbe,0,0,0,0
+Lantiq TD-W89/9980,28,generic/066-block2mtd_probe.patch,b2b1a347f46a54240e8ad0430f8fda60f6db070b,0,0,0,0
+Lantiq TD-W89/9980,29,generic/070-redboot_space.patch,6ace83c01a75bfb070fbf736fed7e43b1330f5e2,0,0,0,0
+Lantiq TD-W89/9980,30,generic/071-redboot_boardconfig.patch,f9bc4fe36ba791a018d8d8440067f1e853252502,0,0,0,0
+Lantiq TD-W89/9980,31,generic/080-mtd_plat_nand_chip_fixup.patch,3897c33c236c81a80c6b2e1c5b7782d27f630ce0,0,0,0,0
+Lantiq TD-W89/9980,32,generic/081-mtd_myloader_partition_parser.patch,61b822ee884b6c1e07fb9c7c00272a9c98eff8ba,0,0,0,0
+Lantiq TD-W89/9980,33,generic/082-mtd_info_move_forward_decl.patch,13f0a217d4723d99b3dc33e85f5ed79a945c1542,0,0,0,0
+Lantiq TD-W89/9980,34,generic/083-mtd_fix_nand_correct_data_return_code.patch,97148d07d0cf4436f58f41db6e324933bb56e351,0,0,0,0
+Lantiq TD-W89/9980,35,generic/084-mtd_m25p80_add_pm25lv_flash_support.patch,30c5cc95294145da0d9cec29c6fe6b19a7a68816,0,0,0,0
+Lantiq TD-W89/9980,36,generic/085-mtd_m25p80_add_en25pxx_support.patch,d3bd1dd5ef1a4227e6e7d15158f219af22af5254,0,0,0,0
+Lantiq TD-W89/9980,37,generic/086-mtd_m25p80_add_xxxs33b_support.patch,0c7c227ed8aeb136098f92ed28ce049776c9bfa4,0,0,0,0
+Lantiq TD-W89/9980,38,generic/087-mtd-m25p80-add-w25q32-chip-support.patch,5f44c1d696c579bf8fd733bcdd44f64605e638d8,0,0,0,0
+Lantiq TD-W89/9980,39,generic/100-netfilter_layer7_2.21.patch,be7d97fe1203646d5082b42bd10ec9394d19b6a0,0,0,0,0
+Lantiq TD-W89/9980,40,generic/101-netfilter_layer7_pktmatch.patch,f65e301fd1fd36d5ab2ab2cc592daeaa08b67be5,0,0,0,0
+Lantiq TD-W89/9980,41,generic/110-netfilter_match_speedup.patch,a9eb1089f5f206af1793b3897c123bf26bb1b00f,0,0,0,0
+Lantiq TD-W89/9980,42,generic/150-netfilter_imq.patch,9540ce0dde630abc2ef22ba15ad391e3fee2965a,0,3,0,0
+Lantiq TD-W89/9980,43,generic/180-netfilter_depends.patch,fc00d159c3dcef3b85fe260ade1de66023c14c9f,0,0,0,0
+Lantiq TD-W89/9980,44,generic/190-netfilter_rtsp.patch,29e82084ca71771078f0d24454b5ce9b6c850af8,0,0,0,0
+Lantiq TD-W89/9980,45,generic/200-sched_esfq.patch,f3636e6521a8b15590af680b1bd4de7919d7e398,0,0,0,0
+Lantiq TD-W89/9980,46,generic/201-jhash3.patch,0218fa19c5848b19720cc84262c9403f55fcd17a,0,0,0,0
+Lantiq TD-W89/9980,47,generic/202-mips_mem_functions_performance.patch,6ea9ba51ee0d24cf3a3ac657278109d9b11de859,0,0,0,0
+Lantiq TD-W89/9980,48,generic/203-slab_maxsize.patch,0c1ae72a4ebe435e684bcd198039d89090e0cd13,0,0,0,0
+Lantiq TD-W89/9980,49,generic/204-jffs2_eofdetect.patch,16d3e1f8e8fa72edc5c9219402f7d50b6768c163,0,0,0,0
+Lantiq TD-W89/9980,50,generic/205-skb_padding.patch,face44c0a3b41f5a399cd99781d5ec090bd6c149,0,0,0,0
+Lantiq TD-W89/9980,51,generic/207-powerpc_asm_segment_h.patch,1272e82c751b6169d0b54286ad2962e48e00379c,0,0,0,0
+Lantiq TD-W89/9980,52,generic/208-mips_oprofile_fix.patch,2e019dba2ce9abf2f369c5e84c3ceda74bb0c697,0,0,0,0
+Lantiq TD-W89/9980,53,generic/209-mini_fo.patch,0b4091c64e119bb12f7a36de486b114b78b118c8,0,0,0,0
+Lantiq TD-W89/9980,54,generic/210-mini_fo_2.6.25_fixes.patch,d71e3b6faa6644c2337588f4b344cc5677419841,0,0,0,0
+Lantiq TD-W89/9980,55,generic/211-mini_fo_2.6.25_dentry_open_war.patch,48a19429b996fdadc74305005d6aa07cc648ca8a,0,0,0,0
+Lantiq TD-W89/9980,56,generic/212-mini_fo_2.6.26_fixes.patch,8bd9ba32447e15df6ebc7153edfe89dfd38f43f6,0,0,0,0
+Lantiq TD-W89/9980,57,generic/213-mini_fo_2.6.27_fixes.patch,f92c18b254fe3a64d398be9691277c289d65f392,0,0,0,0
+Lantiq TD-W89/9980,58,generic/214-mini_fo_2.6.29.patch,63d704bf5182912015e715a4ae77adfba7786133,0,0,0,0
+Lantiq TD-W89/9980,59,generic/215-mini_fo_2.6.30.patch,2d20920614f2828482dac80de0b512bd30ba39a7,0,0,0,0
+Lantiq TD-W89/9980,60,generic/216-mini_fo_locking.patch,4f075920fbfd1e8b8baa1855175b81dca2c77007,0,0,0,0
+Lantiq TD-W89/9980,61,generic/217-mini_fo_dentry_check.patch,cf53e4826f9a32a5a9fc053524310ca5c6b6e546,0,0,0,0
+Lantiq TD-W89/9980,62,generic/219-kobject_uevent.patch,7e00b224cc9ecfabb476713fb077947e2f1c2481,0,0,0,0
+Lantiq TD-W89/9980,63,generic/220-sound_kconfig.patch,f374009a650cf5cc370ead4f2084eef341393520,0,0,0,0
+Lantiq TD-W89/9980,64,generic/221-binfmt_elf_gcc4.1.patch,694737e4084585c19cb0798443c8868accdf5977,0,0,0,0
+Lantiq TD-W89/9980,65,generic/222-partial_eraseblock_write.patch,0c7672e8be04f2d9df0c80999a437d84373235e2,0,0,0,0
+Lantiq TD-W89/9980,66,generic/240-packet_socket_type.patch,864f5733aca953cf68db4fedffd80e7fb232e35c,0,0,0,0
+Lantiq TD-W89/9980,67,generic/250-pppoe_header_pad.patch,042546f317e8a95b82e98d1e50fa8936a360fb41,0,0,0,0
+Lantiq TD-W89/9980,68,generic/260-crypto_optional_tests.patch,0808c778e9203bbcf00e7099b426e36153027a9f,0,2,0,0
+Lantiq TD-W89/9980,69,generic/400-ledtrig_morse.patch,1892eb5bd9c8fad928a805757f5d364e8fe79ef9,0,0,0,0
+Lantiq TD-W89/9980,70,generic/402-ledtrig_netdev.patch,d6f7353dc1cc8dae714f69448d2980e42dff3c4d,0,0,0,0
+Lantiq TD-W89/9980,71,generic/410-gpio_buttons.patch,41f52afea475c9876c2c88bd2c7fd42c3774e904,0,0,0,0
+Lantiq TD-W89/9980,72,generic/420-gpiodev.patch,7e4b85b25b338f3c93a31dcde456c97506333182,0,0,0,0
+Lantiq TD-W89/9980,73,generic/430-scsi_header_fix.patch,adbd383914498dd33079a9d5b426d3e6f8d0b96f,0,0,0,0
+Lantiq TD-W89/9980,74,generic/510-yaffs_support.patch,e490452e58f25a8378a498eb17496c0cd3bed846,0,0,0,0
+Lantiq TD-W89/9980,75,generic/511-yaffs-cvs-2009-04-24.patch,5c70e79a058d050e90224ac0ef80dcb1180235ab,0,0,0,0
+Lantiq TD-W89/9980,76,generic/600-phy_extension.patch,f3841012a7016eb218e17ec8942a813705f6b9c1,0,0,0,0
+Lantiq TD-W89/9980,77,generic/620-phy_adm6996.patch,b3e469a8d655c6485b0e8800357811365f6d8c25,0,0,0,0
+Lantiq TD-W89/9980,78,generic/630-phy_packets.patch,fdfdac7c297c9d1d221337f208342631442faef6,0,0,0,0
+Lantiq TD-W89/9980,79,generic/640-br2684_backport_routed.patch,28dd74dd7c6a1fe96196637b054373a713bbc3ea,0,0,0,0
+Lantiq TD-W89/9980,80,generic/650-swconfig.patch,6825037ce90812d301220b2dc86c3d860b25e252,0,0,0,0
+Lantiq TD-W89/9980,81,generic/651-swconfig-2.6.32-fix.patch,bc8f8fcff986f1eabf8e82820fd69168b660c771,0,0,0,0
+Lantiq TD-W89/9980,82,generic/660-phy_mvswitch.patch,36551fd57018f225b5369acddd985e74df3ab5aa,0,0,0,0
+Lantiq TD-W89/9980,83,generic/670-phy_ip175c.patch,862868c8d17a423d54c8fd513a907d1ca903445c,0,0,0,0
+Lantiq TD-W89/9980,84,generic/680-phy_ar8216.patch,00372aae0e11689eac851b7776ec055217450fba,0,0,0,0
+Lantiq TD-W89/9980,85,generic/690-phy_rtl8306.patch,a4793cb63b6fceea853cc7835eb75d4fccd83bdb,0,0,0,0
+Lantiq TD-W89/9980,86,generic/691-phy_rtl8366.patch,db29760c5bf10ea9e6ef4a3334a58c22d49ad240,0,0,0,0
+Lantiq TD-W89/9980,87,generic/700-rtc7301.patch,dfaad429f867b91a96173b659673b959f3d9e239,0,0,0,0
+Lantiq TD-W89/9980,88,generic/750-glamo-headers.patch,419d98a4242e21ae7b067a1641a54037494fd141,0,0,0,0
+Lantiq TD-W89/9980,89,generic/801-usb_serial_endpoint_size.patch,fea67c49f648132fed2e387d7bd37a6ef1a79ec1,0,0,0,0
+Lantiq TD-W89/9980,90,generic/840-unable_to_open_console.patch,c9a27746893275aefc8f5bebb1431c35b06dbee1,0,1,0,0
+Lantiq TD-W89/9980,91,generic/902-darwin_scripts_include.patch,6d4b08cbc59d178cf354ff62653069ed10204ad2,0,0,0,0
+Lantiq TD-W89/9980,92,generic/903-hostap_txpower.patch,7552ceb33dd00fc0be9381b325389e3a6b0a16bc,0,0,0,0
+Lantiq TD-W89/9980,93,generic/903-stddef_include.patch,7fe248d8d333820172dba0c46fc5bfd11103169a,0,0,0,0
+Lantiq TD-W89/9980,94,generic/905-i386_build.patch,c701fdaa95d7df0fc92665c331c7819ad65d94aa,0,0,0,0
+Lantiq TD-W89/9980,95,generic/920-01-hotpluggable-spi-gpio.patch,b10bc9a65e6e57e89aa4ee2d4aa1b17cfca59519,0,0,0,0
+Lantiq TD-W89/9980,96,generic/920-04-spi-gpio-implement-spi-delay.patch,19032881b81e2215320ac36f7288c36c94af9c29,0,0,0,0
+Lantiq TD-W89/9980,97,generic/921-gpio_spi_driver.patch,73563f2337f822c23b3d5d5593024495d951a16b,0,0,0,0
+Lantiq TD-W89/9980,98,generic/922-gpiommc.patch,8c995874a8941f974a1c07273f3a98c1f2e9d2cd,0,1,0,0
+Lantiq TD-W89/9980,99,generic/923-gpiommc-configfs-locking.patch,2e4e820b2beb4361b60eb2cf6ca056e1b30e8fce,0,0,0,0
+Lantiq TD-W89/9980,100,generic/924-cs5535_gpio.patch,453affe583354eb32f822efe76a0f028f4e0675e,0,0,0,0
+Lantiq TD-W89/9980,101,generic/925-modify-i2c-gpio-initcall-level.patch,1708e33d019310ff00b4fa6769bb667e88ecb8f8,0,0,0,0
+Lantiq TD-W89/9980,102,generic/940-wireless_mesh_header.patch,bd44529fbb1241c891f8b939d6e98ffce9bdba5e,0,0,0,0
+Lantiq TD-W89/9980,103,generic/951-revert_gcc4_4_fixes.patch,d2c76a8f2b6c656ecb4d266663e373f152cc0dbe,0,0,0,0
+Lantiq TD-W89/9980,104,generic/970-ocf_kbuild_integration.patch,5a30d822739d201fb6b7c06654a5300d92c82afb,0,0,0,0
+Lantiq TD-W89/9980,105,generic/971-ocf_20080917.patch,669be1a6f4d34a895d2a532d1bf947281cff4aa9,0,0,0,0
+Lantiq TD-W89/9980,106,generic/972-ocf_compile_fix.patch,a3fa226814be9a6e8c74b325c72cee1dcdc0329b,0,0,0,0
+Lantiq TD-W89/9980,107,generic/973-ocf_2.6.27_fix.patch,ecb9bef51315daf64ae57d788d6a67e99c65e3b8,0,0,0,0
+Lantiq TD-W89/9980,108,generic/974-ssb_b43_default_on.patch,98dde2a3c8b34837443cda706165adf4a8fc97f7,0,0,0,0
+Lantiq TD-W89/9980,109,generic/977-textsearch_kconfig_hacks.patch,94d6b91d8a7f914ac8cf31e8423dc2719dee888d,0,0,0,0
+Lantiq TD-W89/9980,110,generic/978-lib80211_kconfig_hacks.patch,e0dc6365fe6626f7cb147c25032ec287d0fe57c7,0,0,0,0
+Lantiq TD-W89/9980,111,generic/979-crypto_add_kconfig_prompts.patch,b40b2cea961638bd33645824e9f1e331ee9bfd08,0,0,0,0
+Lantiq TD-W89/9980,112,generic/980-vm_exports.patch,616bb2d54b0fb4fab4bfa789fc6f18dbabc52745,0,8,0,0
+Lantiq TD-W89/9980,113,generic/985-cris-headers.patch,73ede933bae86813b50b51a7b692e30bdd89b97e,0,0,0,0
+Lantiq TD-W89/9980,114,generic/991-ppc4xx_optimization.patch,0efb777809b08ebaa06a0df590bdcb633f38ec22,0,0,0,0
+Lantiq TD-W89/9980,115,generic/992-kernel-optimizations.patch,cab31ac9b9575aa88688f92102c4d66ad82de0c3,0,0,0,0
+Lantiq TD-W89/9980,116,generic/998-openwrt_lzma_options.patch,face9154d8da77d1abdb032bf5acee19b4bf0961,0,0,0,0
+Lantiq TD-W89/9980,117,generic/999-use_preinit_as_init.patch,0a52a87e83ca0835696da255dd89201b4099194b,0,1,0,0
+Lantiq TD-W89/9980,118,platform/000-lq-lxdb-hooks-to-kernel.patch,f3c606c836de1ab27487260088f37ce466483666,0,0,0,0
+Lantiq TD-W89/9980,119,platform/001-lq-mach-groups.patch,2416ea47895e67987dfb0c923dd07665341bee72,0,0,0,0
+Lantiq TD-W89/9980,120,platform/002-PCIe.patch,4ef44e75620c2c03bb624edc9390ee1ba8570899,0,1,0,0
+Lantiq TD-W89/9980,121,platform/003-lq-kernel-vmlinux-lzma.patch,092c634249a17d6b3ee7000445a672fa5cbffaec,0,0,0,0
+Lantiq TD-W89/9980,122,platform/004-lq-kernel-atm.patch,6124a9d276c53d00e95864adc89f16824d51387e,0,0,0,0
+Lantiq TD-W89/9980,123,platform/005-34Kc-APRP-changes.patch,345099ee5bcfac40f31fb3fa1f5a4dda23028182,0,0,0,0
+Lantiq TD-W89/9980,124,platform/006-34Kc-APRP-Cache-Split.patch,287b8cfada11f0fca3420ef37dc69945709e7125,0,0,0,0
+Lantiq TD-W89/9980,125,platform/007-34Kc-APRP-WatchDog-VPE1.patch,9a8ee5b57f3912c26c9f7b0392606b182b9acdcd,0,0,0,0
+Lantiq TD-W89/9980,126,platform/008-34Kc-MT-platform-specific-changes.patch,8c8c726aa77c4b58ef7e8bda5c4fafe44a4257db,0,0,0,0
+Lantiq TD-W89/9980,127,platform/010-jffs2-summary-vmalloc.patch,4d7334b53916761576122800542de01d06af3173,0,0,0,0
+Lantiq TD-W89/9980,128,platform/020-ppa-api-drivers.patch,62f1934128e1ccad2eaced20a452623c88938ce5,0,0,0,0
+Lantiq TD-W89/9980,129,platform/021-ppa-net-atm-support.patch,ca4c08d7004f6cb89fc8d4b25e4de854029d2936,0,0,0,0
+Lantiq TD-W89/9980,130,platform/022-vlan-tagging.patch,530dc2182457dfe854b60e5fa8f8b5599c74842a,0,0,0,0
+Lantiq TD-W89/9980,131,platform/023-br2684-del-backendif-support.patch,21cec4bfe93f130cae460a085c8567baa5f2fe57,0,0,0,0
+Lantiq TD-W89/9980,132,platform/024-atm-qos-classes.patch,f206d00cf97475095d010130ebffa5fa94fd96c4,0,0,0,0
+Lantiq TD-W89/9980,133,platform/025-ltq_sys_opt_udp_redirect_netfilter_procfs.patch,657e66396c7e52346e685f3dd6753f24b910343c,0,1,0,0
+Lantiq TD-W89/9980,134,platform/026-net-atm-koam.patch,4713f934bc108f195bfab88c08b3dafe52e8db14,0,0,0,0
+Lantiq TD-W89/9980,135,platform/027-usb-gadget-driver-support.patch,2ecabd2d27ebb9ee30a233b223ded0a46f303d86,0,2,0,0
+Lantiq TD-W89/9980,136,platform/028-ltq_alg_enhancements_and_fixes.patch,4b949b5ab7ed57214573a2bfd1fa6cb4015482a2,2,3,0,0
+Lantiq TD-W89/9980,137,platform/029-bittorrent_random_remove_conntrack.patch,98a492056c77a222552be7fe63b340406ee6486d,0,0,0,0
+Lantiq TD-W89/9980,138,platform/030-macro_protect_for_lq-apps_build.patch,3c6fa917fe89ae07230cc6d05057d664950452df,0,0,0,0
+Lantiq TD-W89/9980,139,platform/031-ltq-bridge-opt.patch,03da05eda5d311bed09d4722025bec531136bf16,0,3,0,0
+Lantiq TD-W89/9980,140,platform/032-ltq-iptables-ltqattack-webstr-synflood.patch,2557307439ad44bc50bf190c259430b3960ad9d7,0,0,0,0
+Lantiq TD-W89/9980,141,platform/033-ltq-iptables-port-trigger.patch,af80d7736e9e10c0b144540f4f882dfdfb3c823e,0,0,0,0
+Lantiq TD-W89/9980,142,platform/034-ltq-igmp-snoop-support.patch,84173ec99f10d8b358c54bdf8bdd198696ee8bf1,0,2,0,0
+Lantiq TD-W89/9980,143,platform/035-ltq_rtsp_talk_alg_ppa_driver_fixes.patch,c99363ceae234c53292e0732a79e6e8c91546626,0,0,0,0
+Lantiq TD-W89/9980,144,platform/036-qos-skbuff-mark-prio.patch,e1d675036c35a335fca5c9109109735af0368167,0,1,0,0
+Lantiq TD-W89/9980,145,platform/037-ipsec_esp_conn_track.patch,7369d3597ba9c775512af96de7728846ded3ad92,0,0,0,0
+Lantiq TD-W89/9980,146,platform/038-pppoe-ip6-output-fix.patch,cdf04dc2fcdaafc2f27e331b6b973037bbb44725,0,0,0,0
+Lantiq TD-W89/9980,147,platform/039-ipsec_ike.patch,003ca6605d2319c01abfe9c3280193067d9a57de,0,0,0,0
+Lantiq TD-W89/9980,148,platform/040-IPQOS_skbuff_prio_changes.patch,636446354b5e20d7981d51c343bfc34a28184c3f,0,1,0,0
+Lantiq TD-W89/9980,149,platform/040-usb_pci_dependancy_removal.patch,fbd381005e590dad3dd05bd16f8600930b21d03e,0,0,0,0
+Lantiq TD-W89/9980,150,platform/041-IPQOS_lcp_packet_prioritization.patch,9cf1b25dd448227179557739883a4fdc80c0b444,0,0,0,0
+Lantiq TD-W89/9980,151,platform/042-send_rs_in_routermode.patch,91a31e67b193e74dbda0188d5f84b69771cd4a3b,0,1,0,0
+Lantiq TD-W89/9980,152,platform/043-accpt_ra_in_routermode.patch,ff451a9e14e494534fbb0a24d81a5bf95bb27361,0,0,0,0
+Lantiq TD-W89/9980,153,platform/044-ltq-mld-snoop-support.patch,be255db53dc7c2d6f6f3ba706faf695bad9e3bae,0,0,0,0
+Lantiq TD-W89/9980,154,platform/045-ipv6-multicast-logo-testcase-support.patch,72bcdb18ec914c843e74db6444be8fe5d55770a2,0,0,0,0
+Lantiq TD-W89/9980,155,platform/046-ipv6_6rd_support.patch,be227e9bb2789a0a27e7ea944aa140d940a6a40a,0,0,0,0
+Lantiq TD-W89/9980,156,platform/047-ltq-ipv4-multicast-acceleration-support.patch,e0df259678b4b630b80ab00027e6eb9baac87733,0,0,0,0
+Lantiq TD-W89/9980,157,platform/048-ltq-kernel-optimizations,49c1c8cd74e1b26acbf57f3895eb3096f8a5fa13,0,0,0,0
+Lantiq TD-W89/9980,158,platform/049-ltq-usb_max_sector.patch,154f5fc1789d5fb7f955e869160f5a8f611f3a67,0,0,0,0
+Lantiq TD-W89/9980,159,platform/050-ltq-disable-ipv4-multicast-acceleration-support.patch,5e1fa3d734482b074892acc14a2465ce805de89c,0,0,0,0
+Lantiq TD-W89/9980,160,platform/051-ltq-fix-for-snooping-bug.patch,961d34dafb068679b5f6cd4db267c8a9d36bd1e5,0,0,0,0
+Lantiq TD-W89/9980,161,platform/052-ltq-multicast-latency-fix.patch,b9c0aa99bd504eca38e23af3df0d14311f7a2b7c,2,3,0,0
+Lantiq TD-W89/9980,162,platform/053-IPQOS_lcp_packet_prio_enhanced.patch,1b303d5186c879a6eb52641b0f4cf5f30465632a,0,0,0,0
+Lantiq TD-W89/9980,163,platform/053-ltq-danube-boardfreeze-fix.patch,2f935fcfc07c5f0251ffc4c16a833e90b80ffbf5,2,1,0,0
+Lantiq TD-W89/9980,164,platform/054-ar10-pcie-support.patch,3b82e7d003d5d10a570d32b788797a0d708b45d2,0,0,0,0
+Lantiq TD-W89/9980,165,platform/055-ltq-ppa-support-6rd.patch,33a67fa906e8bcbd0b1608463b5f7fcdeab05138,0,0,0,0
+Lantiq TD-W89/9980,166,platform/056-mii_flow_control_gset.patch,15b9954cb8e4062fc01001a33a1761fb2c0f2d0d,0,0,0,0
+Lantiq TD-W89/9980,167,platform/057-ltq-multiendurance-optimizations,a262976d7d0d82c121033506d564936d9207c17d,0,0,0,0
+Lantiq Archer VR200,1,generic/001-squashfs_move_zlib_decomp.patch,94096791f12131af4a5c000e9412228cb72e3c1d,0,0,0,0
+Lantiq Archer VR200,2,generic/002-squashfs_factor_out_remaining_zlib.patch,eacbb97aef234f797fc34d360d5bf0042a7ba4d1,0,0,0,0
+Lantiq Archer VR200,3,generic/003-squashfs_add_decompressor_framework.patch,fdf0d407a1a7ce658bd348899f2573935f723f70,0,0,0,0
+Lantiq Archer VR200,4,generic/004-squashfs_add_decompressor_lzma_lzo.patch,a378c00058d93f3f230489e14525a8cb35402142,0,0,0,0
+Lantiq Archer VR200,5,generic/005-squashfs_extra_parameter.patch,09916813462c45986346ed1e18a3d94b79b84cc2,0,0,0,0
+Lantiq Archer VR200,6,generic/006-squashfs_add_lzma.patch,9fd57970f255db214321b01b1533128d2db2785a,0,0,0,0
+Lantiq Archer VR200,7,generic/007-squashfs_make_lzma_available.patch,740247162489f7800117826f2f97f48146e2ff1a,0,0,0,0
+Lantiq Archer VR200,8,generic/008-jffs2_make_lzma_available.patch,482b7039a2729053f95d6b31c37c9e4781629d45,0,0,0,0
+Lantiq Archer VR200,9,generic/009-jffs-fix-min-max-confusion.patch,bc2734af0c6fcd66a268001b3d2181f7e4b96da1,0,0,0,0
+Lantiq Archer VR200,10,generic/011-mips_boot.patch,c2a043acdef9c85e5c568fb148993ca301a3ff21,0,0,0,0
+Lantiq Archer VR200,11,generic/012-extra_optimization.patch,77eb10377c4d5af585153c59134776c9704f0882,0,0,0,0
+Lantiq Archer VR200,12,generic/013-gcc4_inline_fix.patch,77ab405439c4e03f812f6bbc14ba5a916277326d,0,0,0,0
+Lantiq Archer VR200,13,generic/014-cfi_fix_amd_extended_table_check.patch,7010d367b8f25449a593d19fbbe4e69f543ecc2c,0,0,0,0
+Lantiq Archer VR200,14,generic/020-mips_multi_machine_support.patch,dd9bb57c3d0a3766e6f72e8848a6d2195e7e40da,0,0,0,0
+Lantiq Archer VR200,15,generic/021-mips_image_cmdline_hack.patch,8b9cfe32cd8248a5c364b33b3513889c9719bb36,0,0,0,0
+Lantiq Archer VR200,16,generic/022-mips_use_generic_thread_info_allocator.patch,786afd1dc6163f68fae607654ff231d58af46d11,0,0,0,0
+Lantiq Archer VR200,17,generic/025-mips_disable_fpu.patch,a3511d742510073b6cb9ce98ca3c399a5e1e7c1f,0,0,0,0
+Lantiq Archer VR200,18,generic/027-mips_module_reloc.patch,c0dc64e2693f8df4484b923cb2ed914d252ecc86,0,0,0,0
+Lantiq Archer VR200,19,generic/028-module_exports.patch,5d86333c7301d1d1d45ac59bc232375d21d079dc,0,0,0,0
+Lantiq Archer VR200,20,generic/029-arm_module_unresolved_weak_sym.patch,8a3b2e23cb9a9a04aa32d40b356c565254da1510,0,0,0,0
+Lantiq Archer VR200,21,generic/030-pci_disable_common_quirks.patch,72dfd350ad703fb0246bc17fe844ced1d0b5d872,2,1,0,0
+Lantiq Archer VR200,22,generic/031-ppc_gcc_build_fix.patch,6945ebf4c967e4a9694813f6800e1a1ec5310ec9,0,0,0,0
+Lantiq Archer VR200,23,generic/050-lzo_compressed_kernels.patch,733d1756f682cc0bf7abebd3cc2ff3a1fb491aa9,0,0,0,0
+Lantiq Archer VR200,24,generic/051-lzo_compressed_kernel_for_arm.patch,49512bb41d702263805fe774e98bb8a8b80f9977,0,0,0,0
+Lantiq Archer VR200,25,generic/052-lzo_compressed_kernel_for_x86.patch,ea7d2400ba05b91490b524b1566eac415cf36780,0,0,0,0
+Lantiq Archer VR200,26,generic/053-lzo_compression_for_initramfs.patch,c05c3833d05f2f40b34bd61bfa55447cf65b60b1,0,2,0,0
+Lantiq Archer VR200,27,generic/055-lzma_arm_kernel.patch,a0111bd554b187be29b8c533b9ee13734881af1b,0,0,0,0
+Lantiq Archer VR200,28,generic/057-arm_fix_uncompress_code.patch,d11d11ba05afd1a322617173c5f40d2cca9b32d2,0,0,0,0
+Lantiq Archer VR200,29,generic/060-block2mtd_init.patch,3a47c85bb9ffdf450c8532488db212b3ed3ba0d0,0,0,0,0
+Lantiq Archer VR200,30,generic/065-rootfs_split.patch,1d92ebeae85cd636054554f86db953ec2a155f48,0,0,0,0
+Lantiq Archer VR200,31,generic/066-block2mtd_probe.patch,b9130a446c70c80934f765f3542c116a61f10982,1,0,0,0
+Lantiq Archer VR200,32,generic/070-redboot_space.patch,6ace83c01a75bfb070fbf736fed7e43b1330f5e2,0,0,0,0
+Lantiq Archer VR200,33,generic/071-redboot_boardconfig.patch,f9bc4fe36ba791a018d8d8440067f1e853252502,0,0,0,0
+Lantiq Archer VR200,34,generic/080-mtd_plat_nand_chip_fixup.patch,3897c33c236c81a80c6b2e1c5b7782d27f630ce0,0,0,0,0
+Lantiq Archer VR200,35,generic/081-mtd_myloader_partition_parser.patch,61b822ee884b6c1e07fb9c7c00272a9c98eff8ba,0,0,0,0
+Lantiq Archer VR200,36,generic/082-mtd_info_move_forward_decl.patch,13f0a217d4723d99b3dc33e85f5ed79a945c1542,0,0,0,0
+Lantiq Archer VR200,37,generic/083-mtd_fix_nand_correct_data_return_code.patch,97148d07d0cf4436f58f41db6e324933bb56e351,0,0,0,0
+Lantiq Archer VR200,38,generic/084-mtd_m25p80_add_pm25lv_flash_support.patch,1e31e3bc85d0327b39cd568dc3c7ff504c41e10c,0,0,0,0
+Lantiq Archer VR200,39,generic/085-mtd_m25p80_add_en25pxx_support.patch,348e390e26e79979190fcc875404ee22f847acf9,0,0,0,0
+Lantiq Archer VR200,40,generic/086-mtd_m25p80_add_xxxs33b_support.patch,16c21aa5863131f6ac779110dbcf687a1508521e,0,0,0,0
+Lantiq Archer VR200,41,generic/087-mtd-m25p80-add-w25q32-chip-support.patch,75425d2bc55e76b15e1937d61d3342345b8bd0db,0,0,0,0
+Lantiq Archer VR200,42,generic/089-mtd-samsung-flash.patch,46923358b31c0ac8f195c9dcbca795c92000225a,0,0,0,0
+Lantiq Archer VR200,43,generic/090-mtd-m25p80-add-en25f32-chip-support.patch,033ad77fc044ec233d82b000ed7721d276e52671,0,0,0,0
+Lantiq Archer VR200,44,generic/091-mtd-m25p80-add-w25q64-chip-support.patch,9c3d0fbaf6e50a04a140a26a997f006d960041be,0,1,0,0
+Lantiq Archer VR200,45,generic/092-mtd-m25p80-add-s25fl-chip-support.patch,7ef929d389c89dba82fd3dc791692037ba2fde9d,0,1,0,0
+Lantiq Archer VR200,46,generic/100-netfilter_layer7_2.21.patch,be7d97fe1203646d5082b42bd10ec9394d19b6a0,0,0,0,0
+Lantiq Archer VR200,47,generic/101-netfilter_layer7_pktmatch.patch,f65e301fd1fd36d5ab2ab2cc592daeaa08b67be5,0,0,0,0
+Lantiq Archer VR200,48,generic/110-netfilter_match_speedup.patch,a9eb1089f5f206af1793b3897c123bf26bb1b00f,0,0,0,0
+Lantiq Archer VR200,49,generic/150-netfilter_imq.patch,8a6cf3e8211a22a2017733ba3d16485af05ccfe2,0,3,0,0
+Lantiq Archer VR200,50,generic/180-netfilter_depends.patch,fc00d159c3dcef3b85fe260ade1de66023c14c9f,0,0,0,0
+Lantiq Archer VR200,51,generic/190-netfilter_rtsp.patch,29e82084ca71771078f0d24454b5ce9b6c850af8,0,0,0,0
+Lantiq Archer VR200,52,generic/200-sched_esfq.patch,f3636e6521a8b15590af680b1bd4de7919d7e398,0,0,0,0
+Lantiq Archer VR200,53,generic/201-jhash3.patch,0218fa19c5848b19720cc84262c9403f55fcd17a,0,0,0,0
+Lantiq Archer VR200,54,generic/202-mips_mem_functions_performance.patch,6ea9ba51ee0d24cf3a3ac657278109d9b11de859,0,0,0,0
+Lantiq Archer VR200,55,generic/203-slab_maxsize.patch,0c1ae72a4ebe435e684bcd198039d89090e0cd13,0,0,0,0
+Lantiq Archer VR200,56,generic/204-jffs2_eofdetect.patch,16d3e1f8e8fa72edc5c9219402f7d50b6768c163,0,0,0,0
+Lantiq Archer VR200,57,generic/205-skb_padding.patch,face44c0a3b41f5a399cd99781d5ec090bd6c149,0,0,0,0
+Lantiq Archer VR200,58,generic/207-powerpc_asm_segment_h.patch,1272e82c751b6169d0b54286ad2962e48e00379c,0,0,0,0
+Lantiq Archer VR200,59,generic/208-mips_oprofile_fix.patch,2e019dba2ce9abf2f369c5e84c3ceda74bb0c697,0,0,0,0
+Lantiq Archer VR200,60,generic/209-mini_fo.patch,8f9140ac5b7a8d01d43aa77fa325539437db95e9,0,0,0,0
+Lantiq Archer VR200,61,generic/210-mini_fo_2.6.25_fixes.patch,d71e3b6faa6644c2337588f4b344cc5677419841,0,0,0,0
+Lantiq Archer VR200,62,generic/211-mini_fo_2.6.25_dentry_open_war.patch,48a19429b996fdadc74305005d6aa07cc648ca8a,0,0,0,0
+Lantiq Archer VR200,63,generic/212-mini_fo_2.6.26_fixes.patch,8bd9ba32447e15df6ebc7153edfe89dfd38f43f6,0,0,0,0
+Lantiq Archer VR200,64,generic/213-mini_fo_2.6.27_fixes.patch,f92c18b254fe3a64d398be9691277c289d65f392,0,0,0,0
+Lantiq Archer VR200,65,generic/214-mini_fo_2.6.29.patch,63d704bf5182912015e715a4ae77adfba7786133,0,0,0,0
+Lantiq Archer VR200,66,generic/215-mini_fo_2.6.30.patch,2d20920614f2828482dac80de0b512bd30ba39a7,0,0,0,0
+Lantiq Archer VR200,67,generic/216-mini_fo_locking.patch,4f075920fbfd1e8b8baa1855175b81dca2c77007,0,0,0,0
+Lantiq Archer VR200,68,generic/217-mini_fo_dentry_check.patch,cf53e4826f9a32a5a9fc053524310ca5c6b6e546,0,0,0,0
+Lantiq Archer VR200,69,generic/219-kobject_uevent.patch,7e00b224cc9ecfabb476713fb077947e2f1c2481,0,0,0,0
+Lantiq Archer VR200,70,generic/220-sound_kconfig.patch,f374009a650cf5cc370ead4f2084eef341393520,0,0,0,0
+Lantiq Archer VR200,71,generic/221-binfmt_elf_gcc4.1.patch,694737e4084585c19cb0798443c8868accdf5977,0,0,0,0
+Lantiq Archer VR200,72,generic/222-partial_eraseblock_write.patch,0c7672e8be04f2d9df0c80999a437d84373235e2,0,0,0,0
+Lantiq Archer VR200,73,generic/223-kobject-add-broadcast_uevent.patch,cc4ffb25533285eda399cfb2af96326668e1f7ed,0,0,0,0
+Lantiq Archer VR200,74,generic/240-packet_socket_type.patch,864f5733aca953cf68db4fedffd80e7fb232e35c,0,2,0,0
+Lantiq Archer VR200,75,generic/250-pppoe_header_pad.patch,042546f317e8a95b82e98d1e50fa8936a360fb41,0,0,0,0
+Lantiq Archer VR200,76,generic/251-atm_header_changes.patch,238d6f81c432e6392d9108ef971f47b35870cfe5,0,0,0,0
+Lantiq Archer VR200,77,generic/260-crypto_optional_tests.patch,b689fa63eaf2989d4444010f5e15c93fe232fc88,0,0,0,0
+Lantiq Archer VR200,78,generic/270-bridge_no_eap_forward.patch,6d50a8076c5bed70fbbc19dbe527f437b9fe0927,0,0,0,0
+Lantiq Archer VR200,79,generic/271-bridge_always_accept_eap.patch,e16a3f7bc1b1b684cb3bacd92abd5bb6697126f5,0,0,0,0
+Lantiq Archer VR200,80,generic/280-bridge-suppress-info.patch,58ff39575b1e0afaf184e9bcee322ac6b42d2323,0,0,0,0
+Lantiq Archer VR200,81,generic/300-ipv6_accept_ra_when_forwarding.patch,e9c95cf9dc666af2ac1d7b347dd358ccc445fd51,0,0,0,0
+Lantiq Archer VR200,82,generic/301-ipv6_send_rs_when_forwarding.patch,fab7f89f49ef9b8d4420449fb172279d936ed47a,0,1,0,0
+Lantiq Archer VR200,83,generic/310-usb-add-usb_find_device_by_name.patch,dd976d673ef6403fa48cef2924d983b10ffece5d,0,0,0,0
+Lantiq Archer VR200,84,generic/400-ledtrig_morse.patch,4edb071adea2d27bd51306575d92b2f6df090254,0,0,0,0
+Lantiq Archer VR200,85,generic/402-ledtrig_netdev.patch,11b87acac5326366b764293befebcadbc22da5e7,0,0,0,0
+Lantiq Archer VR200,86,generic/403-ledtrig-usbdev.patch,be3c3c76893fcc5acf58b3ad777bc99dab149bbf,0,0,0,0
+Lantiq Archer VR200,87,generic/410-gpio_buttons.patch,41f52afea475c9876c2c88bd2c7fd42c3774e904,0,0,0,0
+Lantiq Archer VR200,88,generic/411-add-KEY_WPS_BUTTON-definition.patch,c78874a380a8f03d382a423a2267eca1b6e6db26,0,0,0,0
+Lantiq Archer VR200,89,generic/420-gpiodev.patch,7e4b85b25b338f3c93a31dcde456c97506333182,0,0,0,0
+Lantiq Archer VR200,90,generic/430-scsi_header_fix.patch,adbd383914498dd33079a9d5b426d3e6f8d0b96f,0,0,0,0
+Lantiq Archer VR200,91,generic/510-yaffs_support.patch,e490452e58f25a8378a498eb17496c0cd3bed846,0,0,0,0
+Lantiq Archer VR200,92,generic/511-yaffs-cvs-2009-04-24.patch,5c70e79a058d050e90224ac0ef80dcb1180235ab,0,0,0,0
+Lantiq Archer VR200,93,generic/600-phy_extension.patch,f3841012a7016eb218e17ec8942a813705f6b9c1,0,0,0,0
+Lantiq Archer VR200,94,generic/601-phy-add-aneg-done-function.patch,7ab076b4af8408dcc96cd6c29014c7a31e8155b9,0,0,0,0
+Lantiq Archer VR200,95,generic/620-phy_adm6996.patch,2df48a935d93bc2bcf4d6e9c4d30a362ec02ab10,0,0,0,0
+Lantiq Archer VR200,96,generic/630-phy_packets.patch,fdfdac7c297c9d1d221337f208342631442faef6,0,0,0,0
+Lantiq Archer VR200,97,generic/640-br2684_backport_routed.patch,e69de29bb2d1d6434b8b29ae775ad8c2e48c5391,0,0,1,0
+Lantiq Archer VR200,98,generic/650-swconfig.patch,6825037ce90812d301220b2dc86c3d860b25e252,0,0,0,0
+Lantiq Archer VR200,99,generic/660-phy_mvswitch.patch,36551fd57018f225b5369acddd985e74df3ab5aa,2,1,0,0
+Lantiq Archer VR200,100,generic/670-phy_ip175c.patch,a9452b3bbeb9a4f945e69a81c7a3ac11004623fa,0,1,0,0
+Lantiq Archer VR200,101,generic/680-phy_ar8216.patch,0566600a0ee0ffd19a1250c8d50b42307e206adb,0,1,0,0
+Lantiq Archer VR200,102,generic/690-phy_rtl8306.patch,36ce9dfce71a85bc5497cb5e0434b6530cfeb5b5,0,1,0,0
+Lantiq Archer VR200,103,generic/691-phy_rtl8366.patch,56050912c10f0ef1a99587a6cc65a01eae3e276b,0,1,0,0
+Lantiq Archer VR200,104,generic/700-rtc7301.patch,dfaad429f867b91a96173b659673b959f3d9e239,0,0,0,0
+Lantiq Archer VR200,105,generic/750-glamo-headers.patch,419d98a4242e21ae7b067a1641a54037494fd141,0,0,0,0
+Lantiq Archer VR200,106,generic/801-usb_serial_endpoint_size.patch,fea67c49f648132fed2e387d7bd37a6ef1a79ec1,0,0,0,0
+Lantiq Archer VR200,107,generic/802-usb_serial_option_add_more_devices.patch,6ab2dfe19b34d0e30a572e93027be40c70cd4506,0,2,0,0
+Lantiq Archer VR200,108,generic/840-unable_to_open_console.patch,8d90396761391fd154676296b62b09499ad46b4d,0,1,0,0
+Lantiq Archer VR200,109,generic/902-darwin_scripts_include.patch,6d4b08cbc59d178cf354ff62653069ed10204ad2,0,0,0,0
+Lantiq Archer VR200,110,generic/903-hostap_txpower.patch,7552ceb33dd00fc0be9381b325389e3a6b0a16bc,0,0,0,0
+Lantiq Archer VR200,111,generic/903-stddef_include.patch,7fe248d8d333820172dba0c46fc5bfd11103169a,0,0,0,0
+Lantiq Archer VR200,112,generic/905-i386_build.patch,c701fdaa95d7df0fc92665c331c7819ad65d94aa,0,0,0,0
+Lantiq Archer VR200,113,generic/920-01-hotpluggable-spi-gpio.patch,b10bc9a65e6e57e89aa4ee2d4aa1b17cfca59519,0,0,0,0
+Lantiq Archer VR200,114,generic/920-04-spi-gpio-implement-spi-delay.patch,19032881b81e2215320ac36f7288c36c94af9c29,0,0,0,0
+Lantiq Archer VR200,115,generic/921-gpio_spi_driver.patch,73563f2337f822c23b3d5d5593024495d951a16b,0,0,0,0
+Lantiq Archer VR200,116,generic/922-gpiommc.patch,aef06810ab36f01e1a32109f478e8f887ae303ee,0,0,0,0
+Lantiq Archer VR200,117,generic/923-gpiommc-configfs-locking.patch,2e4e820b2beb4361b60eb2cf6ca056e1b30e8fce,0,0,0,0
+Lantiq Archer VR200,118,generic/924-cs5535_gpio.patch,453affe583354eb32f822efe76a0f028f4e0675e,0,0,0,0
+Lantiq Archer VR200,119,generic/925-modify-i2c-gpio-initcall-level.patch,1708e33d019310ff00b4fa6769bb667e88ecb8f8,0,0,0,0
+Lantiq Archer VR200,120,generic/930-kmsg_dump_backport.patch,4b0369059e5b49f8ccecd2978657d020e6864acb,0,1,0,0
+Lantiq Archer VR200,121,generic/931-crashlog.patch,0c06700aef85cc56225fdfc9c28b425508b39db7,0,1,0,0
+Lantiq Archer VR200,122,generic/940-wireless_mesh_header.patch,bd44529fbb1241c891f8b939d6e98ffce9bdba5e,0,0,0,0
+Lantiq Archer VR200,123,generic/951-revert_gcc4_4_fixes.patch,d2c76a8f2b6c656ecb4d266663e373f152cc0dbe,0,0,0,0
+Lantiq Archer VR200,124,generic/970-ocf_kbuild_integration.patch,5a30d822739d201fb6b7c06654a5300d92c82afb,0,0,0,0
+Lantiq Archer VR200,125,generic/971-ocf_20080917.patch,5681b6ff7afe8780d7e2f16c711c312b08d3dc59,2,4,0,0
+Lantiq Archer VR200,126,generic/972-ocf_compile_fix.patch,a3fa226814be9a6e8c74b325c72cee1dcdc0329b,0,0,0,0
+Lantiq Archer VR200,127,generic/973-ocf_2.6.27_fix.patch,ecb9bef51315daf64ae57d788d6a67e99c65e3b8,0,0,0,0
+Lantiq Archer VR200,128,generic/974-ssb_b43_default_on.patch,3176dcb4d878d3784e4be39fbbc39481395d4f3a,0,0,0,0
+Lantiq Archer VR200,129,generic/975-hifn795x-byteswap.patch,3a37c951ec007e297072b53e77c64c7668b46c41,0,0,0,0
+Lantiq Archer VR200,130,generic/975-ssb_update.patch,3d856dfe9e66067f76821f1a04729dd12f015383,0,0,0,0
+Lantiq Archer VR200,131,generic/976-ssb_add_dma_dev.patch,fd463b4a75de9533a42034912795c0b3e835ef6a,0,0,0,0
+Lantiq Archer VR200,132,generic/976-ssb_commit_settings_export.patch,58a57fe37aaacb7185e18ca7b70658fac2972cb9,0,0,0,0
+Lantiq Archer VR200,133,generic/976-ssb_increase_pci_delay.patch,af67367b1d8a6715dcb4e460d891cf693619198a,0,0,0,0
+Lantiq Archer VR200,134,generic/977-textsearch_kconfig_hacks.patch,94d6b91d8a7f914ac8cf31e8423dc2719dee888d,0,1,0,0
+Lantiq Archer VR200,135,generic/978-lib80211_kconfig_hacks.patch,e0dc6365fe6626f7cb147c25032ec287d0fe57c7,0,0,0,0
+Lantiq Archer VR200,136,generic/979-crypto_add_kconfig_prompts.patch,b40b2cea961638bd33645824e9f1e331ee9bfd08,0,0,0,0
+Lantiq Archer VR200,137,generic/980-vm_exports.patch,3d82a46d0620130b9310abdd07092bc9d1d7c2e0,0,0,0,0
+Lantiq Archer VR200,138,generic/985-cris-headers.patch,73ede933bae86813b50b51a7b692e30bdd89b97e,0,0,0,0
+Lantiq Archer VR200,139,generic/991-ppc4xx_optimization.patch,0efb777809b08ebaa06a0df590bdcb633f38ec22,0,0,0,0
+Lantiq Archer VR200,140,generic/998-openwrt_lzma_options.patch,face9154d8da77d1abdb032bf5acee19b4bf0961,0,0,0,0
+Lantiq Archer VR200,141,generic/999-use_preinit_as_init.patch,c1f8ef075e43f6cfd43765b09585ded0262dc15d,0,1,0,0
+Lantiq Archer VR200,142,platform/000-lq-lxdb-hooks-to-kernel.patch,e2035393b789520cbca045c39cab909dc97a158d,0,0,0,0
+Lantiq Archer VR200,143,platform/001-lq-mach-groups.patch,2416ea47895e67987dfb0c923dd07665341bee72,0,0,0,0
+Lantiq Archer VR200,144,platform/002-PCIe.patch,45e1d9899af35df15041e5b849910a2606485791,0,1,0,0
+Lantiq Archer VR200,145,platform/003-lq-kernel-vmlinux-lzma.patch,092c634249a17d6b3ee7000445a672fa5cbffaec,0,0,0,0
+Lantiq Archer VR200,146,platform/004-lq-kernel-atm.patch,4e0090ae9f260daea91d8b0df6174f539c5147fe,0,0,0,0
+Lantiq Archer VR200,147,platform/005-34Kc-APRP-changes.patch,345099ee5bcfac40f31fb3fa1f5a4dda23028182,0,0,0,0
+Lantiq Archer VR200,148,platform/006-34Kc-APRP-Cache-Split.patch,287b8cfada11f0fca3420ef37dc69945709e7125,0,0,0,0
+Lantiq Archer VR200,149,platform/007-34Kc-APRP-WatchDog-VPE1.patch,9a8ee5b57f3912c26c9f7b0392606b182b9acdcd,0,0,0,0
+Lantiq Archer VR200,150,platform/008-34Kc-MT-platform-specific-changes.patch,8c8c726aa77c4b58ef7e8bda5c4fafe44a4257db,0,0,0,0
+Lantiq Archer VR200,151,platform/020-ppa-api-drivers.patch,62f1934128e1ccad2eaced20a452623c88938ce5,0,1,0,0
+Lantiq Archer VR200,152,platform/021-ppa-net-atm-support.patch,ca4c08d7004f6cb89fc8d4b25e4de854029d2936,0,1,0,0
+Lantiq Archer VR200,153,platform/022-vlan-tagging.patch,530dc2182457dfe854b60e5fa8f8b5599c74842a,0,2,0,0
+Lantiq Archer VR200,154,platform/023-br2684-del-backendif-support.patch,21cec4bfe93f130cae460a085c8567baa5f2fe57,1,4,0,0
+Lantiq Archer VR200,155,platform/024-atm-qos-classes.patch,f206d00cf97475095d010130ebffa5fa94fd96c4,0,0,0,0
+Lantiq Archer VR200,156,platform/025-ltq_sys_opt_udp_redirect_netfilter_procfs.patch,657e66396c7e52346e685f3dd6753f24b910343c,0,2,0,0
+Lantiq Archer VR200,157,platform/026-net-atm-koam.patch,4713f934bc108f195bfab88c08b3dafe52e8db14,0,0,0,0
+Lantiq Archer VR200,158,platform/027-usb-gadget-driver-support.patch,2ecabd2d27ebb9ee30a233b223ded0a46f303d86,0,8,0,0
+Lantiq Archer VR200,159,platform/028-ltq_alg_enhancements_and_fixes.patch,4b949b5ab7ed57214573a2bfd1fa6cb4015482a2,2,3,0,0
+Lantiq Archer VR200,160,platform/029-bittorrent_random_remove_conntrack.patch,98a492056c77a222552be7fe63b340406ee6486d,0,0,0,0
+Lantiq Archer VR200,161,platform/030-macro_protect_for_lq-apps_build.patch,3c6fa917fe89ae07230cc6d05057d664950452df,0,1,0,0
+Lantiq Archer VR200,162,platform/031-ltq-bridge-opt.patch,03da05eda5d311bed09d4722025bec531136bf16,0,3,0,0
+Lantiq Archer VR200,163,platform/032-ltq-iptables-ltqattack-webstr-synflood.patch,2557307439ad44bc50bf190c259430b3960ad9d7,0,0,0,0
+Lantiq Archer VR200,164,platform/033-ltq-iptables-port-trigger.patch,79a1fe681330fb06cb26e22d9432aa73ffca4ed7,0,0,0,0
+Lantiq Archer VR200,165,platform/034-ltq-igmp-snoop-support.patch,84173ec99f10d8b358c54bdf8bdd198696ee8bf1,0,2,0,0
+Lantiq Archer VR200,166,platform/035-ltq_rtsp_talk_alg_ppa_driver_fixes.patch,c99363ceae234c53292e0732a79e6e8c91546626,0,0,0,0
+Lantiq Archer VR200,167,platform/036-qos-skbuff-mark-prio.patch,e1d675036c35a335fca5c9109109735af0368167,0,1,0,0
+Lantiq Archer VR200,168,platform/037-ipsec_esp_conn_track.patch,7369d3597ba9c775512af96de7728846ded3ad92,0,0,0,0
+Lantiq Archer VR200,169,platform/038-pppoe-ip6-output-fix.patch,cdf04dc2fcdaafc2f27e331b6b973037bbb44725,0,0,0,0
+Lantiq Archer VR200,170,platform/039-ipsec_ike.patch,003ca6605d2319c01abfe9c3280193067d9a57de,0,0,0,0
+Lantiq Archer VR200,171,platform/040-IPQOS_skbuff_prio_changes.patch,636446354b5e20d7981d51c343bfc34a28184c3f,0,1,0,0
+Lantiq Archer VR200,172,platform/040-usb_pci_dependancy_removal.patch,fbd381005e590dad3dd05bd16f8600930b21d03e,0,0,0,0
+Lantiq Archer VR200,173,platform/041-IPQOS_lcp_packet_prioritization.patch,9cf1b25dd448227179557739883a4fdc80c0b444,0,0,0,0
+Lantiq Archer VR200,174,platform/044-ltq-mld-snoop-support.patch,be255db53dc7c2d6f6f3ba706faf695bad9e3bae,0,0,0,0
+Lantiq Archer VR200,175,platform/045-ipv6-multicast-logo-testcase-support.patch,72bcdb18ec914c843e74db6444be8fe5d55770a2,0,0,0,0
+Lantiq Archer VR200,176,platform/046-ipv6_6rd_support.patch,be227e9bb2789a0a27e7ea944aa140d940a6a40a,0,0,0,0
+Lantiq Archer VR200,177,platform/047-ltq-ipv4-multicast-acceleration-support.patch,e0df259678b4b630b80ab00027e6eb9baac87733,0,0,0,0
+Lantiq Archer VR200,178,platform/048-ltq-kernel-optimizations,49c1c8cd74e1b26acbf57f3895eb3096f8a5fa13,0,0,0,0
+Lantiq Archer VR200,179,platform/049-ltq-usb_max_sector.patch,154f5fc1789d5fb7f955e869160f5a8f611f3a67,0,0,0,0
+Lantiq Archer VR200,180,platform/050-ltq-disable-ipv4-multicast-acceleration-support.patch,5e1fa3d734482b074892acc14a2465ce805de89c,0,0,0,0
+Lantiq Archer VR200,181,platform/051-ltq-fix-for-snooping-bug.patch,961d34dafb068679b5f6cd4db267c8a9d36bd1e5,0,0,0,0
+Lantiq Archer VR200,182,platform/052-ltq-multicast-latency-fix.patch,b9c0aa99bd504eca38e23af3df0d14311f7a2b7c,2,3,0,0
+Lantiq Archer VR200,183,platform/053-IPQOS_lcp_packet_prio_enhanced.patch,1b303d5186c879a6eb52641b0f4cf5f30465632a,0,0,0,0
+Lantiq Archer VR200,184,platform/053-ltq-danube-boardfreeze-fix.patch,2f935fcfc07c5f0251ffc4c16a833e90b80ffbf5,2,1,0,0
+Lantiq Archer VR200,185,platform/054-ar10-pcie-support.patch,3b82e7d003d5d10a570d32b788797a0d708b45d2,0,5,0,0
+Lantiq Archer VR200,186,platform/055-ltq-ppa-support-6rd.patch,33a67fa906e8bcbd0b1608463b5f7fcdeab05138,0,0,0,0
+Lantiq Archer VR200,187,platform/056-mii_flow_control_gset.patch,15b9954cb8e4062fc01001a33a1761fb2c0f2d0d,0,0,0,0
+Lantiq Archer VR200,188,platform/057-ltq-multiendurance-optimizations,a262976d7d0d82c121033506d564936d9207c17d,0,0,0,0
+Lantiq Archer VR200,189,platform/058-clocksource_mips-sym-export-fix-for-cgu-driver.patch,02406b62a3a5aa7a4a29583d1034a2335b1fd668,0,0,0,0
+Lantiq Archer VR200,190,platform/059-ltq-mmc-driver-sourcing.patch,d5db7f2a2a3366aa89e8799926b606a93a297db8,0,0,0,0
+Lantiq Archer VR200,191,platform/060-reverse-mips_module_reloc.patch,792b8e823fd2ee0837ba8ec27acd7b8fdac7e749,0,0,0,0
+Lantiq Archer VR200,192,platform/061-broadcast-uevent.patch,9b2c989c4e618a960df8d133a3fa0de7f896dfb8,0,0,0,0
+Lantiq Archer VR200,193,platform/062-usb-roothub-fs-fix.patch,f381794d373f85e31a6bd3df6f4256dfacf721dd,0,1,0,0
+Lantiq Archer VR200,194,platform/063-ipqos_vlanid_stripoff.patch,cac147476655576469802c6bf5c508d9ba5d5a06,0,0,0,0
+Lantiq Archer VR200,195,platform/064-ipqos_ipt_ebt_path_seperation.patch,48f884ec3e86680e9c990995975d07d93cb3c2bd,0,2,0,0
+Lantiq Archer VR200,196,platform/065-ipqos_ebt_imq_target.patch,e9e6d8a514c9dac74d5a74f21f6d0571d5fa2845,0,0,0,0
+Lantiq Archer VR200,197,platform/066-hn-related-flags.patch,195f962c6ba19260fb94c6e0b401a0679d37dc87,0,0,0,0
+Lantiq Archer VR200,198,platform/067-hn-mac-snoop-support.patch,43c18f95ef73d47d6ea2c853028eb0cadc856bbc,0,0,0,0
+Lantiq Archer VR200,199,platform/068-multiple-pci-host.patch,87a0d358931db3cc9e2a24e57d886d226b9b96f2,0,0,0,0
+Lantiq Archer VR200,200,platform/069-rtsp_alg_hdle_diff_streamn_svr_and_fix_setupmsg_handling.patch,c30ae6b5cb13f90eda4d4b59b4a1d38aebc2e703,0,0,0,0
+Lantiq Archer VR200,201,platform/070-dslite_ppa_hooks.patch,af5317fc3f091687ffc82dfa2b72661edb067e4e,0,0,0,0
+Lantiq Archer VR200,202,platform/071-simultaneous_bridging_routing.patch,f9496f8c1716d1bd38153d15af1fd19f642ea516,0,0,0,0
+Lantiq Archer VR200,203,platform/072-ipqos_fix_ebt_imq.patch,5a396477af4d33493564087938a13e55c4177f50,0,0,0,0
+Lantiq Archer VR200,204,platform/073-multiwan_vlan_handling.patch,fc915bdd3f4176d83de50bba42690173cd1459e0,0,0,0,0
+Lantiq Archer VR200,205,platform/074-vlan_sw_port_isolation.patch,f1f11896debbcf2b36ba7364a733b09aacc67774,0,0,0,0
+Lantiq Archer VR200,206,platform/075-icmpv6_invalid_src_linux.patch,bee6240d64a71df0a83dc63a334bf17f44c6e30f,0,0,0,0
+Lantiq Archer VR200,207,platform/076-backport-ftrace-support.patch,2a5bd69fc842e7ca45de0db025836a4d7abdf941,0,0,0,0
+Lantiq Archer VR200,208,platform/077-url-filtering-crash-fix-ifxattack-inc-buffer.patch,ae92d7ffdc11fd47f93048c03b71d7051c36be98,0,0,0,0
+Lantiq Archer VR200,209,platform/078-atm-port-mirror.patch,b25c00f68ee54cfd55b989d45baff167ebab5729,0,0,0,0
+Lantiq Archer VR200,210,platform/079-vpe1_wired_tlb_initialisation_fix.patch,d4e58dabdbe0e0a38d1f6333eb7b16a2ecbd339e,0,0,0,0
+Lantiq Archer VR200,211,platform/080-gluebi-mount-rootfs-based-on-volume-name.patch,fec3ed9ba06c93e884ff5a834d0b10e77be8bb99,0,0,0,0
+Lantiq Archer VR200,212,platform/081-ltq-mtd-nand-mlc-support.patch,40a28dd8974f91726734ad342385cba4a8bee275,0,0,0,0
+Lantiq Archer VR200,213,platform/082-ar10-mem-reservation-for-wave400.patch,567f9b084d88692b6f671d9614aab1777bb619d6,0,0,0,0
+Lantiq Archer VR200,214,platform/083-torrents-netfilter.patch,39429d85185a62249e7327ce85d90f3765aafd19,0,0,0,0
+Lantiq Archer VR200,215,platform/084-ltq-cpufreq.patch,d792dc9aa5f3c802bc62ac3a4c76197e9d56a6f5,0,0,0,0
+Lantiq Archer VR200,216,platform/086-ipv6-fragment-dslite.patch,cfcfe16ee98812e8f8cc9a0931990de874c2e1f3,0,0,0,0
+Lantiq Archer VR200,217,platform/087-usbnet-ppadp_fix.patch,089230fc58ab4ec46e9c0440e543df5ad72171c2,0,0,0,0
+Lantiq Archer VR200,218,platform/088-include-cpufreq-kconfig.patch,3505818d76d82e142c6e8dee6aaa66d0b0484af7,0,0,0,0
+Lantiq Archer VR200,219,platform/089-rtsp-alg-ipv6-support,50397d7b2433947164810576ba040d47e1a31193,0,0,0,0
+Lantiq Archer VR200,220,platform/090-include_smp_config_ar10,fed3c7704501bebe623c5641fae4d7005166675d,0,0,0,0
+Lantiq Archer VR200,221,platform/091-fix-warnings-for-new-compiler.patch,bf53f7dbaf4189f0ab5b8668823b6a0988bc86c9,0,0,0,0
+Lantiq Archer VR200,222,platform/092-icu_affinity_smvp.patch,b67c82fbdaf2f8f79578f6f01d5d545242afc747,0,0,0,0
+Lantiq Archer VR200,223,platform/093-kmemleak-mips.patch,bc8f8716b0f29496b6f0de57f22e441a37f9633a,0,0,0,0
+Lantiq Archer VR200,224,platform/094-ltq-qos-alg.patch,11bc46492ccb111accfdbe484e898b9029eda133,0,0,0,0
+Lantiq Archer VR200,225,platform/095-tos-skbprio.patch,eebc73c7b7129f97eb681129c74996638248296b,0,0,0,0
+Lantiq Archer VR200,226,platform/096-ipqos-classifier-disable-acceleration.patch,fa9c1b8634a9675afda96e7f13a5624058b1a716,0,0,0,0
+Lantiq Archer VR200,227,platform/097-fix-for-ipoa-vcmux.patch,90cf538a386a23ddc4ec1efc20d55e7fd88e4802,0,0,0,0
+Lantiq Archer VR200,228,platform/098-ipqos-mark-to-skbprio.patch,d6e6d14c4f2b52ca382e5adce957121fdd69ea7b,0,0,0,0
+Lantiq Archer VR200,229,platform/099-ipqos-fix-classifier-disable-acceleration.patch,ca08effa436b3b35b4d10af587782d580d0069c9,2,1,0,0
+Lantiq Archer VR200,230,platform/110-pcie-aer.patch,f4ea2f153387a5f523e7bf98cdbecbe903237e93,0,0,0,0
+Lantiq Archer VR200,231,platform/111-dump-info-userspace-crash.patch,393f6947e2fe79ca09d253cecd994e2fe8417f55,0,0,0,0
+Lantiq Archer VR200,232,platform/112-netdev-advance-stats-support.patch,4a139390224fdbdd852dd7268b2f711ef1c73576,0,0,0,0
+Lantiq Archer VR200,233,platform/113-ltq-imq-ppa.patch,88380fb1112169d3e3cf31f6298ecb023da5a6b1,0,0,0,0
+Lantiq Archer VR200,234,platform/114-ltq-mulitcast-allow-bridge-queries.patch,ff29bc3216520c8732965ddb593c0d14283953a7,0,0,0,0
+Lantiq Archer VR200,235,platform/114-vbg400-platform-specific.patch,3fdac77b4080e98e69ba39fa64edbbaf84b2033f,0,5,0,0
+Lantiq Archer VR200,236,platform/115-fix-start-mem-initrd.patch,d8aed612f626357d1717f2fa425f963a2a041058,0,1,0,0
+Lantiq Archer VR200,237,platform/115-macvlan-bridge-support.patch,4fae5cce3f2e81e5f5712ab5a2700eb8e2b3acd1,0,0,0,0
+Lantiq Archer VR200,238,platform/116-extend-mii-media-check.patch,8a82dfcd49879e843792d74a6d8dcae6d3075e5b,0,2,0,0
+Lantiq Archer VR200,239,platform/117-eth-addr-ifnum.patch,3bd773a910f726e4662027156c1d96c007d05338,0,0,0,0
+Lantiq Archer VR200,240,platform/118-ltq-multicast-spinlock-fix.patch,27750152b32ef391b32fc1cae9e3709140f18eee,0,2,0,0
+Lantiq Archer VR200,241,platform/119-lan-port-sep.patch,b770f48221016e13077c5472ded2b80c8509d2d7,0,0,0,0
+Lantiq Archer VR200,242,platform/119-ltq-usb3-xhci.patch,380338818ac0aeae921e1a8423a02fb42a9fe41c,0,0,0,0
+Lantiq Archer VR200,243,platform/120-sata-ahci.patch,7fe458fa592c6335450231df13a3035df97716b4,0,0,0,0
+Lantiq Archer VR200,244,platform/121-fix-generic-patches-compatibility-issues.patch,f210ecc7bbca5d3a2095a48fbb6a08ceb93d1fac,0,0,0,0
+Lantiq Archer VR200,245,platform/122-kmalloc_high_change_for_atheros.patch,4e52f8bdd2caf7785fb9ede9fb7169b7abbe132f,0,0,0,0
+Lantiq Archer VR200,246,platform/123-smp-usbbootupcrash-fix.patch,7d979661d8db4a425fcdfabe63e82a1fede855a9,0,0,0,0
+Lantiq Archer VR200,247,platform/124-cache-fix-for-tntfs.patch,445fe8ebc5eec0690acb290824f0196fedf2049c,0,0,0,0
+Lantiq Archer VR200,248,platform/125-oam-crash-fix.patch,3bace57de957f31f9a8fa367ae6e5d15393f4523,0,0,0,0
+Lantiq Archer VR200,249,platform/126-fix-vcc-reg-exception.patch,6193ac1e5e590ac3de5bf19a10790d5286cd69aa,0,0,0,0
+Lantiq Archer VR200,250,platform/127-nand-onfi-bugfix.patch,54ffed2c13b4e292c8341a2c9c5852e7390a365d,0,0,0,0
+QCA Deco E4R,1,generic/006-arm_kernel_xz_support.patch,bfb175759bff06e68294272a0d361cc0d799cd56,0,0,0,5
+QCA Deco E4R,2,generic/020-ssb_update.patch,e427574f77ae69f8d97e6cb53e85634b4a2ef539,0,0,0,12
+QCA Deco E4R,3,generic/025-bcma_backport.patch,29aaa2958206b8aad470536d6e4dbddaea941a1e,0,0,0,20
+QCA Deco E4R,4,generic/026-bcma_pmu_regression.patch,35ca6b81e340a60deef5e998148653f37c14aa77,0,0,0,1
+QCA Deco E4R,5,generic/027-bcma-add-missing-iounmap-on-error-path.patch,dc8367b6c520b9d8a4d4d40329307a836560299a,0,0,0,1
+QCA Deco E4R,6,generic/028-bcma-fix-regression-in-interrupt-assignment-on-mips.patch,9386af29cfb2254b4741c7b74987e4bdc8d1ef4f,0,0,0,1
+QCA Deco E4R,7,generic/040-Controlled-Delay-AQM.patch,85f563b9f2ad75f95630985c38c26c151cb0002a,0,0,0,5
+QCA Deco E4R,8,generic/041-codel-use-Newton-method-instead-of-sqrt-and-divides.patch,f91b42eda22136ac130c911711fdf679c5d1977d,0,0,0,1
+QCA Deco E4R,9,generic/042-fq_codel-Fair-Queue-Codel-AQM.patch,26bbbcb4942f58c27c4e1e09ef5701cfab04b3f5,0,0,0,4
+QCA Deco E4R,10,generic/043-net-codel-Add-missing-include-linux-prefetch.h.patch,3510ee041924eb0968a1018407fc96528f8c44d9,0,0,0,1
+QCA Deco E4R,11,generic/044-net-codel-fix-build-errors.patch,219285d7896eacb9de8b6c2fb81c343d5ce06c16,0,0,0,1
+QCA Deco E4R,12,generic/045-codel-use-u16-field-instead-of-31bits-for-rec_inv_sq.patch,933a3dcdaf90c058c3c503538ff9d8138eb8d5cd,0,0,0,1
+QCA Deco E4R,13,generic/046-fq_codel-qdisc-backlog.patch,f9bcbbd08f77ba2aebed37d9fe60ba51b286025f,0,0,0,3
+QCA Deco E4R,14,generic/047-spi_message_queue.patch,9aff0be2a35803069651ecbfb6a01bcf5f567156,0,0,0,3
+QCA Deco E4R,15,generic/048-spi-Dont-call-prepare-unprepare-transfer-if-not-popu.patch,deef32e45b8061280a5a1c294c5db6620a44b0aa,0,0,0,1
+QCA Deco E4R,16,generic/049-codel-refine-one-condition-to-avoid-a-nul-rec_inv_sqrt.patch,bfb6ae205c2103f3b92cb7f42eaf51d467e77dc5,0,0,0,1
+QCA Deco E4R,17,generic/050-rng_git_backport.patch,825eb73a438b256d476eb620e9d3204847aeb608,0,0,0,8
+QCA Deco E4R,18,generic/051-rng_git_backport-remove_irqf_sample_random.patch,93706ed3f67b2be044dcd86bca12f7fe86d34947,0,0,0,33
+QCA Deco E4R,19,generic/065-8139cp-fixes.patch,33ca1a128af612e8281421b5adc50784a94ed930,0,9,0,1
+QCA Deco E4R,20,generic/070-gpio-add-flags-to-export-GPIOs-when-requesting.patch,fb4387eb21dea4245d3f8c49cb0046a4a9ecc887,0,0,0,3
+QCA Deco E4R,21,generic/080-prot-release-cb.patch,8af8a198f1a07227fdb4f0a234b3485ff6ea2389,1,2,0,2
+QCA Deco E4R,22,generic/090-CVE-2013-1763.patch,6c0c2236ddf183fb26c4b315a2e5704480ad4a70,0,0,0,1
+QCA Deco E4R,23,generic/100-overlayfs_v12.patch,14e655897b9acd39594d75698f51f215c0d05b96,0,0,0,20
+QCA Deco E4R,24,generic/102-ehci_hcd_ignore_oc.patch,400d2ed8e7cfc965e5c4c60f73143a0a5e848e4a,0,0,0,3
+QCA Deco E4R,25,generic/110-fix_mtd_include.patch,c63dbc059685ebe2b50f4b24da01efe0d709c4b8,0,0,0,1
+QCA Deco E4R,26,generic/130-pppoatm-queue-depth.patch,247a3122901b461956969c9b5113348a1dfbaf01,0,0,0,1
+QCA Deco E4R,27,generic/131-atm-fixes.patch,4d3bd4f16ba836445019e26278c8c4f4e149a4f2,0,0,0,5
+QCA Deco E4R,28,generic/132-solos-dma.patch,beba89125006c7c22a9e14395717e7e76be7dcb4,0,0,0,1
+QCA Deco E4R,29,generic/140-ixp4xx_hss_module_h_include.patch,94acf3780393df84667b70e224f515a7c47d1c71,0,0,0,1
+QCA Deco E4R,30,generic/200-fix_localversion.patch,0d1bae8d455c92ffab1da33801dee2dff7eef5c1,0,0,0,1
+QCA Deco E4R,31,generic/201-extra_optimization.patch,6fe8b0938d6051f11b005eedc80ee93391ff0d6e,0,0,0,1
+QCA Deco E4R,32,generic/202-reduce_module_size.patch,bca1e356a0a1c1ff0b8911707138b6faecd5cec2,0,0,0,1
+QCA Deco E4R,33,generic/210-darwin_scripts_include.patch,72d344ecde0a6d00bef453a3df6befd236f237a1,0,0,0,4
+QCA Deco E4R,34,generic/211-stddef_include.patch,7fe248d8d333820172dba0c46fc5bfd11103169a,0,0,0,1
+QCA Deco E4R,35,generic/212-x86_reloc_portability.patch,d0c8106a608303186bf7b6ef7b22eac6b9d561c9,0,0,0,1
+QCA Deco E4R,36,generic/220-module_exports.patch,be6b6ff9d9906b5795c8768c7c35525b206df865,0,0,0,2
+QCA Deco E4R,37,generic/230-openwrt_lzma_options.patch,f17f40ac9361fe7d3c20cf714f2398cacf00aac3,0,0,0,3
+QCA Deco E4R,38,generic/250-netfilter_depends.patch,cbe3892316ae229a0b2a7cafb5a87276cd30b62c,0,0,0,1
+QCA Deco E4R,39,generic/251-sound_kconfig.patch,f374009a650cf5cc370ead4f2084eef341393520,0,0,0,1
+QCA Deco E4R,40,generic/252-mv_cesa_depends.patch,53701458aac094e0e3a8480efb97ee26c97bea6b,0,0,0,1
+QCA Deco E4R,41,generic/253-ssb_b43_default_on.patch,29d2a41a3b01ac3ea0083a8506eb890474d147ef,0,0,0,2
+QCA Deco E4R,42,generic/254-textsearch_kconfig_hacks.patch,1659fda937a1e591c8d8b61b765cff916d9cef35,0,0,0,1
+QCA Deco E4R,43,generic/255-lib80211_kconfig_hacks.patch,8dde331a9d800e72f8454b58d139afa9b4a4ff20,0,0,0,1
+QCA Deco E4R,44,generic/256-crypto_add_kconfig_prompts.patch,8462c711f02168fbcab88f668cf77aaec48ea634,0,0,0,1
+QCA Deco E4R,45,generic/257-wireless_ext_kconfig_hack.patch,daac5898aea5efdda06e10905689893510c7b8fc,0,0,0,1
+QCA Deco E4R,46,generic/258-netfilter_netlink_kconfig_hack.patch,9d827c253b2593cd6e8cf9047ca8d49086e21611,0,0,0,1
+QCA Deco E4R,47,generic/300-mips_expose_boot_raw.patch,b114ef404537e123bfdd31665839fb135a8996a5,0,0,0,1
+QCA Deco E4R,48,generic/301-mips_image_cmdline_hack.patch,9193c68f0d4e6e3d1d266d32639813faab9c74cf,0,0,0,2
+QCA Deco E4R,49,generic/302-mips_use_generic_thread_info_allocator.patch,1bcc74b41a5cda9b57ac32d1ce7305ace6244561,0,0,0,1
+QCA Deco E4R,50,generic/303-mips_fix_kexec.patch,e6928dde916e2f7e0dda03906d5716d03beb9fec,0,0,0,1
+QCA Deco E4R,51,generic/304-mips_disable_fpu.patch,e747feac611f6a0312abd6166e550d19ddb54995,0,0,0,5
+QCA Deco E4R,52,generic/305-mips_module_reloc.patch,b4b142cb75209939ace13a54d7a706f1e08674f2,0,0,0,3
+QCA Deco E4R,53,generic/306-mips_mem_functions_performance.patch,e4324717b4459ce1f1009053e6317c930b01b6e4,0,0,0,3
+QCA Deco E4R,54,generic/307-mips_oprofile_fix.patch,f83c96bb81f64a65764dc81705927b24c3933353,0,0,0,1
+QCA Deco E4R,55,generic/308-mips-show-correct-cpu-name-for-24KEc.patch,ac6304a2b5aeb4dc66628baa303e1b8c336a9348,0,0,0,1
+QCA Deco E4R,56,generic/309-mips_fuse_workaround.patch,78ab64f0623d6fb346ae06303406ebe180a3e0e6,0,0,0,2
+QCA Deco E4R,57,generic/310-arm_module_unresolved_weak_sym.patch,d1eba550388547283831eba5dd618c3c47b61d98,0,0,0,1
+QCA Deco E4R,58,generic/320-ppc4xx_optimization.patch,3f67f1b6cb54e19b060bb64da6a8097ad9947f4e,0,0,0,2
+QCA Deco E4R,59,generic/321-powerpc_crtsavres_prereq.patch,941aa909de00e3f44cdcec04d58ef1b56bf10bef,0,0,0,1
+QCA Deco E4R,60,generic/322-ppc4xx-crypto-compile-fix.patch,226e41154c38cbb07d7db339d1227b231bf86e2c,0,0,0,1
+QCA Deco E4R,61,generic/330-mips-add-crash-and-kdump-support.patch,7a79c4144c9a8dd20432e8fda00a9a4d227a276c,0,0,0,9
+QCA Deco E4R,62,generic/331-mips-kexec-enhanche-the-support.patch,5ffc2e29bdbdafbea5bab39b7cef3ef7a18aad2a,0,0,0,4
+QCA Deco E4R,63,generic/332-mips-kexec-init-the-arguments-for-the-new-kernel-image.patch,5507dde64d21fb6dd33feb42e12b992620c5f6e3,0,0,0,1
+QCA Deco E4R,64,generic/333-mips-kexec-get-kernel-parameters-from-kexec-tools.patch,9da936314c327e8ada83cf0e88d2b89fd9f24beb,0,0,0,1
+QCA Deco E4R,65,generic/334-mips-fix-compiling-failure-of-relocate_kernel.patch,46a7395d5d4e9853a85aaba18f8effdd590577dc,0,0,0,2
+QCA Deco E4R,66,generic/335-mips-kexec-cleanup-kexec-tools-parameter-handling.patch,f7a8eed00029ef455579262a13fda9ec6fd82cd3,0,0,0,1
+QCA Deco E4R,67,generic/340-module_alloc_size_check.patch,549df5a6673163a4048dcbb3720f8586585d0dfe,0,0,0,1
+QCA Deco E4R,68,generic/400-rootfs_split.patch,e8a1d48c121285f14f20bb539b5ab57845ad79e8,0,0,0,6
+QCA Deco E4R,69,generic/401-partial_eraseblock_write.patch,3b22cfcb25997a02e1257d30abadb33b8e4b3327,2,4,0,2
+QCA Deco E4R,70,generic/410-mtd_info_move_forward_decl.patch,251f522e445f6ea05b40c72f3cf5b67821f51971,0,0,0,1
+QCA Deco E4R,71,generic/420-redboot_space.patch,fb6700b07efed031675c89bd6126ac47bbf4dcda,0,0,0,1
+QCA Deco E4R,72,generic/421-redboot_boardconfig.patch,db8377b303897270b6bdfb9e6dc3c7e946d9aade,0,0,0,1
+QCA Deco E4R,73,generic/430-mtd_myloader_partition_parser.patch,d60126dcdfe58e9fb24e9595fca290be6ec3fb66,0,0,0,2
+QCA Deco E4R,74,generic/440-block2mtd_init.patch,00208c8700f68733259e513bb0cf597ce7a0860c,0,0,0,2
+QCA Deco E4R,75,generic/441-block2mtd_refresh.patch,979b43b6e8d4cb1192b22fd8bf97264c7eecff37,0,0,0,1
+QCA Deco E4R,76,generic/442-block2mtd_probe.patch,c427e9fd01bf26b763ced0f24c069d8448e04447,0,0,0,1
+QCA Deco E4R,77,generic/443-block2mtd-avoid-recursive-call-of-mtd_writev.patch,0ce9368f9171ad6c664239ac470198d544773841,0,0,0,1
+QCA Deco E4R,78,generic/450-mtd_plat_nand_chip_fixup.patch,fd2b9b57b90fd32efe907b2a062d887309f6750b,0,0,0,2
+QCA Deco E4R,79,generic/451-mtd_fix_nand_correct_data_return_code.patch,2f72d8594d27562f622ce20d4a8cd77ae5196a51,0,0,0,1
+QCA Deco E4R,80,generic/460-cfi_cmdset_0002_no_erase_suspend.patch,0c4b9bea0e0bde9b4e591c987d0d46916c3b2a0b,0,0,0,1
+QCA Deco E4R,81,generic/470-mtd_m25p80_add_pm25lv_flash_support.patch,ff27d04f8fc962d942bc6d64452ce7314714bbf3,0,0,0,1
+QCA Deco E4R,82,generic/473-mtd_m25p80_add_w25q128.patch,b00c9fae35f82a5e7ed3c94a8245f36c0c47ac5a,0,0,0,1
+QCA Deco E4R,83,generic/475-mtd_cfi_cmdset_0002-add-buffer-write-cmd-timeout.patch,3b43535da505e489ca0f4589d6c380a5cdf29a65,0,0,0,1
+QCA Deco E4R,84,generic/476-mtd-m25p80-allow-to-disable-small-sector-erase.patch,231d4548c7d6ce569562e46eda6194140ae0534e,0,0,0,2
+QCA Deco E4R,85,generic/477-mtd-m25p80-add-support-for-the-EON-EN25Q64-chip.patch,439cbde1637299c3d73b6000619ae199b7324ae7,0,0,0,1
+QCA Deco E4R,86,generic/478-mtd-partial_eraseblock_unlock.patch,de4481a93a6d52a6b6e19374f5abf3dfa2720d7d,0,1,0,1
+QCA Deco E4R,87,generic/500-yaffs_support.patch,7776dcfb90d1665870cde4bb8f1f3bdb6fc4b0bc,0,0,0,2
+QCA Deco E4R,88,generic/503-yaffs_symlink_bug.patch,dabf2871bf760e009d62ee17b3577f24862c97a0,0,0,0,1
+QCA Deco E4R,89,generic/504-yaffs_mutex_fix.patch,b34b12f7858f1cbc8cce5d6d8e6d2231ccba7d38,0,0,0,1
+QCA Deco E4R,90,generic/505-2.6.39_fix.patch,5108f7be3f1b0d43cd76ab68c966f02c5ceda263,0,0,0,1
+QCA Deco E4R,91,generic/506-yaffs2-3.2_fix.patch,f84332ab29939e2b5ff7d192c25cf04c64f4799d,0,0,0,3
+QCA Deco E4R,92,generic/507-yaffs2-3.3_fix.patch,a269dc2567255caf972d1f7e6e063d729ec6b829,0,0,0,1
+QCA Deco E4R,93,generic/510-jffs2_make_lzma_available.patch,fa79ba313daff2286726a054e9b5aefced7a6da2,0,0,0,19
+QCA Deco E4R,94,generic/511-debloat_lzma.patch,1e41661ebb60fdbfa7e0ba613e236e4e0d94405a,0,0,0,6
+QCA Deco E4R,95,generic/512-jffs2_eofdetect.patch,1fac6d1f191f9095264c4e766595774d5b2ef2b5,0,0,0,2
+QCA Deco E4R,96,generic/520-squashfs_update_xz_comp_opts.patch,523b89f9acf7e9724dc42e83036acc16eb2847da,0,0,0,1
+QCA Deco E4R,97,generic/540-crypto-xz-decompression-support.patch,3b37007305f6451fc09df29e1b712d2e52b979fc,0,0,0,3
+QCA Deco E4R,98,generic/541-ubifs-xz-decompression-support.patch,3442d90db7dcaac9607a8c3cd06cb7c68cdf0f91,0,0,0,3
+QCA Deco E4R,99,generic/550-ubifs-symlink-xattr-support.patch,b0d818e8df5dd788e4217116c8e5ffeab40cb5da,0,0,0,3
+QCA Deco E4R,100,generic/600-netfilter_layer7_2.22.patch,f3055590abb6d8fd2528c1ae31dec5a25009433b,0,0,0,12
+QCA Deco E4R,101,generic/601-netfilter_layer7_pktmatch.patch,f65e301fd1fd36d5ab2ab2cc592daeaa08b67be5,0,0,0,2
+QCA Deco E4R,102,generic/602-netfilter_layer7_match.patch,b2e48c824f8e53f735994c86a16d8d6e514c689e,0,0,0,1
+QCA Deco E4R,103,generic/603-netfilter_layer7_2.6.36_fix.patch,92a7200602fae711a680d5d253f0d3c97824ef88,0,0,0,1
+QCA Deco E4R,104,generic/604-netfilter_cisco_794x_iphone.patch,662a499d179fd7b6e48327cce13fedc67f17bfb6,0,0,0,3
+QCA Deco E4R,105,generic/605-netfilter_conntrack_flush.patch,cbcd29ac39fd9e54c56576f461f5f65b07584395,0,0,0,1
+QCA Deco E4R,106,generic/606-netfilter_cdrouter_sip_bug.patch,c92e2f514dad5f6fef981013f90e2d7ec39ef10e,0,0,0,1
+QCA Deco E4R,107,generic/610-netfilter_match_bypass_default_checks.patch,51c9e0999ba1b718e39b9e99726f12f2e1943859,0,0,0,2
+QCA Deco E4R,108,generic/611-netfilter_match_bypass_default_table.patch,3cf0e5a32d9f21a5e5d38da41e5d70e09e918f95,0,0,0,1
+QCA Deco E4R,109,generic/612-netfilter_match_reduce_memory_access.patch,f506165e1d3639f3c1c2cc88753cc0ddb529f5be,0,0,0,1
+QCA Deco E4R,110,generic/613-netfilter_optional_tcp_window_check.patch,1c259d4f0c5b5c1c6d0da2a53ae31677b0047183,0,0,0,1
+QCA Deco E4R,111,generic/620-sched_esfq.patch,1fdf09d0991a5a57163672388e816d590a39e1b8,0,0,0,4
+QCA Deco E4R,112,generic/621-sched_act_connmark.patch,b6adce1febd0979cbdad8b022ee9b5dbfb92a765,0,0,0,3
+QCA Deco E4R,113,generic/622-sched_hfsc_remove_service_curves.patch,a62a1609022b88a115cdd42c271c8c2f3437ae2f,0,0,0,1
+QCA Deco E4R,114,generic/623-softirq-reduce-latencies.patch,69ed370b4b3cb20c368687b55f46a0e82c358081,0,1,0,1
+QCA Deco E4R,115,generic/630-packet_socket_type.patch,231b745c6a10a2686f2a518d7d357e532c76ae18,0,0,0,2
+QCA Deco E4R,116,generic/640-bridge_no_eap_forward.patch,bbdb3bf1dd911b624069514c251468721101b078,0,0,0,1
+QCA Deco E4R,117,generic/641-bridge_always_accept_eap.patch,e04199b301213659d471a40287d0db45cc27f859,0,0,0,1
+QCA Deco E4R,118,generic/642-bridge_port_isolate.patch,68434bfc291cbd09cf957f4fbe4983d1bbf825a8,0,0,0,4
+QCA Deco E4R,119,generic/643-bridge_remove_ipv6_dependency.patch,301b6be44197c09a775c28a630e9ba15664fe1c8,0,0,0,5
+QCA Deco E4R,120,generic/644-net-add-a-synchronize_net-in-netdev_rx_handler_unreg.patch,937a47a80f0e7a9778837649feb1bfbb32c5439d,0,2,0,1
+QCA Deco E4R,121,generic/645-bridge-remove-a-redundant-synchronize_net.patch,5bef2aa3ebe74d99f29c8f9f730cdba3ccc7ef2a,2,1,0,1
+QCA Deco E4R,122,generic/646-bridge-flush-br-s-address-entry-in-fdb-when-remove-t.patch,b3f713cb7bbf1779de066aa5814921c60b18234b,0,0,0,1
+QCA Deco E4R,123,generic/647-bridge-fix-NULL-pointer-deref-of-br_port_get_rcu.patch,0565c4b6aea5acc02f23158b91ed5677b799636b,0,0,0,1
+QCA Deco E4R,124,generic/650-pppoe_header_pad.patch,5862dc113e9d6034c344a3113accdda1b89b3df7,0,0,0,1
+QCA Deco E4R,125,generic/651-wireless_mesh_header.patch,5c83d194854e5e50406be1b1c014a4de8f1cf25e,0,0,0,1
+QCA Deco E4R,126,generic/652-atm_header_changes.patch,238d6f81c432e6392d9108ef971f47b35870cfe5,0,0,0,1
+QCA Deco E4R,127,generic/653-disable_netlink_trim.patch,ffa6502cd6514627136951b2d3558bafb9ba054b,0,0,0,1
+QCA Deco E4R,128,generic/654-avoid_skb_cow_realloc.patch,5b2537127f63f4519b925b1f1de3e1d03fea3e1b,0,0,0,1
+QCA Deco E4R,129,generic/655-increase_skb_pad.patch,5d14daadfac7fe5c3224d77c8c784de642576023,0,0,0,1
+QCA Deco E4R,130,generic/660-net-support-igmp-max-memberships-unresolved-mfc.patch,41128b613e86dfe4595b8c8921c53b4e5be5ad08,0,0,0,1
+QCA Deco E4R,131,generic/665-export-symbols-for-sfe.patch,9fab7b8383c5ae69ccda3b5fed202b16c5fe6115,0,4,0,2
+QCA Deco E4R,132,generic/666-sfe-bypass-userspace.patch,f0f6fcda7710c66b2856398b4499a515fec85590,0,0,0,2
+QCA Deco E4R,133,generic/670-hyfi-bridge-hooks.patch,b7d948b7bfcfc0556c02ebc893a1b48a27e0c5a6,0,1,0,8
+QCA Deco E4R,134,generic/700-swconfig.patch,48cb64372eed230af849ea3bd469d262aeadf09f,0,0,0,2
+QCA Deco E4R,135,generic/701-phy_extension.patch,201c857d2f77092d9cd1829cb40775818236803e,0,0,0,2
+QCA Deco E4R,136,generic/702-phy_add_aneg_done_function.patch,0649afb10ab844d879b0a885e12eb4fa756b13e3,0,0,0,3
+QCA Deco E4R,137,generic/703-phy_export_switch_h.patch,e389b5735df755c5e61d8b06b18f15d520e84e3e,0,0,0,2
+QCA Deco E4R,138,generic/710-phy-add-mdio_register_board_info.patch,f4c00ca7f47369a9641bc1dda7655476161c8a2e,0,0,0,7
+QCA Deco E4R,139,generic/720-phy_adm6996.patch,c99824a6b02196d98fb34fcf6021a4efb30966c4,0,0,0,2
+QCA Deco E4R,140,generic/721-phy_packets.patch,575fbaeaade9d170ed33b259512af85826c11656,0,4,0,7
+QCA Deco E4R,141,generic/722-phy_mvswitch.patch,8a456117fa0132414f31c73c48d4981d009eed7e,0,0,0,2
+QCA Deco E4R,142,generic/723-phy_ip175c.patch,8eff10cf45b6580f3404c6f89643dfc80c7cc313,0,0,0,2
+QCA Deco E4R,143,generic/724-phy_ar8216.patch,eed6e2b92a4ecb7466e10c4472a8e696fff878a8,0,0,0,2
+QCA Deco E4R,144,generic/725-phy_rtl8306.patch,db0ee6582ef06a25fe3a3c98c7b1dcc80ad4208c,0,0,0,2
+QCA Deco E4R,145,generic/726-phy_rtl8366.patch,d258e4b56441de62bdac2398d8d7a9c1bf7aa14d,0,0,0,2
+QCA Deco E4R,146,generic/727-phy-rtl8367.patch,a24f497c9b2ec6b799b6726f14dd42642ac07c28,0,0,0,2
+QCA Deco E4R,147,generic/728-phy-micrel.patch,c41d0309c53817fd61b5c4f1c251ba70d5ac312c,0,0,0,2
+QCA Deco E4R,148,generic/729-phy-rtl8367b.patch,82a7386f96d034f81c14339e2b7027a804f4f643,0,0,0,2
+QCA Deco E4R,149,generic/729-phy-tantos.patch,0466d94b425adb964c99a1e6dde8722a6b53c7e4,1,2,0,2
+QCA Deco E4R,150,generic/750-hostap_txpower.patch,8e2ec9afce15995ca17334f279544dbd71f2b197,0,0,0,6
+QCA Deco E4R,151,generic/810-pci_disable_common_quirks.patch,4802157189248046e262e224ae7c1ad18f9a6905,0,0,0,2
+QCA Deco E4R,152,generic/811-pci_disable_usb_common_quirks.patch,7bf8eaf1e195791eff0d4dfbaa820d1bf2b24962,0,0,0,2
+QCA Deco E4R,153,generic/820-usb_add_usb_find_device_by_name.patch,ee50ff90efa8eac035820b74b1cca394fc39d5cb,0,0,0,2
+QCA Deco E4R,154,generic/830-ledtrig_morse.patch,3283807f2b3b2c5f14135ec15e17aff58a093224,0,0,0,3
+QCA Deco E4R,155,generic/831-ledtrig_netdev.patch,7f94b1cd396fa17f26a5149aa178cd6352faf8c6,0,0,0,3
+QCA Deco E4R,156,generic/832-ledtrig_usbdev.patch,8933497e84877aac899bf31c46649b6b973a8839,0,0,0,3
+QCA Deco E4R,157,generic/835-gpiodev.patch,f41d5a685087b8d2b278a257f1755beb209be31f,0,0,0,2
+QCA Deco E4R,158,generic/840-rtc7301.patch,35dd3b8bd7367f4b6e656e2e3a35eb6c790d951f,0,0,0,3
+QCA Deco E4R,159,generic/841-rtc_pt7c4338.patch,2c9e6035aa98cd46c99666ae81e66c9ebf3ae9a1,0,0,0,3
+QCA Deco E4R,160,generic/850-glamo_headers.patch,c75e1d62ea024bb5a94413bd38e2af842d5e92ff,0,0,0,2
+QCA Deco E4R,161,generic/861-04_spi_gpio_implement_spi_delay.patch,7828869c512625fd220a7b5490a5607fd6d5b2f8,0,0,0,1
+QCA Deco E4R,162,generic/862-gpio_spi_driver.patch,6cbea32a3186fd7e5b542e17da0438743d811809,0,0,0,4
+QCA Deco E4R,163,generic/863-gpiommc.patch,32606711f5e551204146236fdbccb3ee0474a701,0,0,0,6
+QCA Deco E4R,164,generic/864-gpiommc_configfs_locking.patch,d4201eb50886e1e8f31ee0d4235d611b29e35afa,0,0,0,1
+QCA Deco E4R,165,generic/865-gpiopwm.patch,015f14ab319c11693a38103d858d9ace45319d55,0,0,0,2
+QCA Deco E4R,166,generic/870-hifn795x_byteswap.patch,3a37c951ec007e297072b53e77c64c7668b46c41,0,0,0,1
+QCA Deco E4R,167,generic/871-sound_codec_tlv320aic32x4_add_more_mclk_and_spi_support.patch,619ffac0b0f26dc0ac4faf91ea3e5c9d5b6b6855,0,0,0,2
+QCA Deco E4R,168,generic/900-slab_maxsize.patch,1c9569450adc080c3cf22a2efb916592056a58da,0,0,0,1
+QCA Deco E4R,169,generic/910-kobject_uevent.patch,aa9a40f0998100b97c1fd4303c54f4d992d08194,0,0,0,1
+QCA Deco E4R,170,generic/911-kobject_add_broadcast_uevent.patch,104df13bf295ef69d91bbb26e5d5a9cc3f4508f1,0,0,0,2
+QCA Deco E4R,171,generic/920-unable_to_open_console.patch,11f67dc2c9269e6bf2af0768fc406bb00a5f8ffd,0,0,0,1
+QCA Deco E4R,172,generic/921-use_preinit_as_init.patch,a71251dcd7f2ca11f27138b1d9c4cee94a153bb7,0,0,0,1
+QCA Deco E4R,173,generic/930-crashlog.patch,bce0ea40cc352e70bd939062aa975261a7463b34,0,0,0,7
+QCA Deco E4R,174,generic/940-ocf_kbuild_integration.patch,b5cce90a1bc1269e1d2d6968fef7ce0003039a60,0,0,0,2
+QCA Deco E4R,175,generic/941-ocf_20120127.patch,794627a85489493450afb01e2c835cbeac487224,0,0,0,5
+QCA Deco E4R,176,generic/950-vm_exports.patch,1cd970c80519d289db48c244a79c2c4eae1a83b0,0,0,0,7
+QCA Deco E4R,177,generic/957-dont-drop-packets-with-offsets-pointing.patch,03b2ac6cb2ab9a3ae39be6234dde2535ba312053,0,0,0,1
+QCA Deco E4R,178,generic/960-decompress_unlzo_fix.patch,ee7c118ef06b6ee35ae524631b3050a5bd7aa010,0,0,0,2
+QCA Deco E4R,179,generic/980-update_arm_machtypes.patch,391511c8fd8f39df50db3ddc19d0f584495528cb,0,0,0,1
+QCA Deco E4R,180,generic/992-mpcore_wdt_fix_watchdog_counter_loading.patch,fb16e2aa627e7253127ba6f75c8430f2780a8831,0,0,0,3
+QCA Deco E4R,181,generic/993-mpcore_wdt_fix_wdioc_setoptions_handling.patch,fa261ce6482fbb07dc5c7043ba76655957c1d219,0,0,0,1
+QCA Deco E4R,182,generic/994-mpcore_wdt_fix_timer_mode_setup.patch,009092376fb506d3a2b29390f28b9b3ecaf04f03,0,0,0,2
+QCA Deco E4R,183,generic/995-ath3k_endian_fix.patch,55f227f7b25e00554d4cd99600b951ac0fabf3d5,0,0,0,1
+QCA Deco E4R,184,generic/996-conntrack-events-support-multiple-registrant.patch,69fbf699e4f0b794d7bf0af451b71a164e0e95ad,0,0,0,4
+QCA Deco E4R,185,generic/996-phy_ar80xx.patch,90e0dd50253fa4fd7ca8fb49aea75c3334b95189,0,0,0,2
+QCA Deco E4R,186,generic/997-Add-bridge-API-to-access-the-bridge-slave-port-given.patch,1f755683ea2210b06d1760c02b5d1b0140c952a7,0,1,0,2
+QCA Deco E4R,187,generic/998-Add-support-to-refresh-bridge-FDB-entries-for-NSS-ac.patch,b03d5e7a4d523c813f2878c1e42a4bb649ced26c,0,1,0,3
+QCA Deco E4R,188,platform/000-USB-OHCI-Add-a-generic-platform-device-driver.patch,240cca03b27e925ac03bcb555514941190d28853,0,0,0,4
+QCA Deco E4R,189,platform/001-USB-EHCI-Add-a-generic-platform-device-driver.patch,f94f39c2e88037cd5bae2fef107cbe464c299788,0,0,0,4
+QCA Deco E4R,190,platform/002-USB-use-generic-platform-driver-on-ath79.patch,d3a3b7106a47d740d4ef417aa69a131dd0b4b224,0,0,0,6
+QCA Deco E4R,191,platform/100-MIPS-ath79-separate-common-PCI-code.patch,6062c894fb13751bf9bf233eb462b9d1be70a304,0,0,0,3
+QCA Deco E4R,192,platform/101-MIPS-ath79-rename-pci-ath724x.h.patch,f28f20cb237e959ce2063995f6e57d1d510c645d,0,0,0,4
+QCA Deco E4R,193,platform/102-MIPS-ath79-make-ath724x_pcibios_init-visible-for-ext.patch,9696a75228e67c0db3aadc442619b07ae58d5314,0,0,0,2
+QCA Deco E4R,194,platform/103-MIPS-ath79-add-a-common-PCI-registration-function.patch,34587b63a143513df6cb7040524f98cca7841619,0,0,0,4
+QCA Deco E4R,195,platform/104-MIPS-ath79-rename-pci-ath724x.c-to-make-it-reflect-t.patch,e7189289ccedc3c3140690bc76389774617adcd8,0,0,0,3
+QCA Deco E4R,196,platform/105-MIPS-ath79-replace-ath724x-to-ar724x.patch,0a224ed54de73ed2002a3d9f78088c1582d5e4de,0,0,0,5
+QCA Deco E4R,197,platform/106-MIPS-ath79-use-io-accessor-macros-in-pci-ar724x.c.patch,108ac10e437762445c9a18fc10de2111e0fd0f88,0,0,0,1
+QCA Deco E4R,198,platform/107-MIPS-ath79-remove-superfluous-alignment-checks-from-.patch,9ce1c396e66a80cd994216601983238a1655457e,0,0,0,1
+QCA Deco E4R,199,platform/108-MIPS-ath79-fix-broken-ar724x_pci_-read-write-functio.patch,97db6de9a8dcb927a0110d1143ca1493906d5632,0,0,0,1
+QCA Deco E4R,200,platform/109-MIPS-ath79-add-a-workaround-for-a-PCI-controller-bug.patch,8ed823b59a694e6afe96a890e6dd9ddc7147f755,0,0,0,1
+QCA Deco E4R,201,platform/110-MIPS-ath79-fix-a-wrong-IRQ-number.patch,8702e65fc001d473464db846b427b6a31fa99e1d,0,0,0,2
+QCA Deco E4R,202,platform/111-MIPS-ath79-add-PCI-IRQ-handling-code-for-AR724X-SoCs.patch,0c15a549677d4e029b8ac346e5a21d41495e04ae,0,0,0,3
+QCA Deco E4R,203,platform/112-MIPS-ath79-get-rid-of-some-ifdefs-in-mach-ubnt-xm.c.patch,4ef080541da5463ef3f5b8f34136d890ea252df4,0,0,0,1
+QCA Deco E4R,204,platform/113-MIPS-ath79-allow-to-use-board-specific-pci_plat_dev_.patch,38765b0a9e3680c4f242051afcf873316f11d370,0,0,0,3
+QCA Deco E4R,205,platform/114-MIPS-ath79-add-support-for-the-PCI-host-controller-o.patch,4021af2ca60823b1678a8591d83f5a7ba58f7bbc,0,0,0,4
+QCA Deco E4R,206,platform/115-MIPS-ath79-allow-to-use-SoC-specific-PCI-IRQ-maps.patch,7daaf1923b1403a83368a6710a33322914071bfe,0,0,0,2
+QCA Deco E4R,207,platform/116-MIPS-ath79-remove-ar724x_pci_add_data-function.patch,70013c8d925e1c8fee822c21bd277372ae242560,0,0,0,3
+QCA Deco E4R,208,platform/117-MIPS-ath79-register-PCI-controller-on-the-PB44-board.patch,969b79d8b24dd28672881f966d29093ccedcc7a6,0,0,0,1
+QCA Deco E4R,209,platform/118-MIPS-ath79-update-copyright-headers-of-PCI-related-f.patch,da173a5f1d1caa8cfe3fdb7d3afb6eb688de4de5,0,0,0,4
+QCA Deco E4R,210,platform/119-MIPS-ath79-add-early_printk-support-for-AR934X.patch,512f2da1000dd19a4b4cd0ab16a9af1ee14a7218,0,0,0,2
+QCA Deco E4R,211,platform/120-MIPS-ath79-sort-case-statements-in-ath79_detect_sys_.patch,afbb04e4fccffcb42fac5c7b4186b7d147d4cd5b,0,0,0,1
+QCA Deco E4R,212,platform/121-MIPS-ath79-add-SoC-detection-code-for-AR934X.patch,59bb3d8c5d8a5f83a93565a3b48473730db600b0,0,0,0,4
+QCA Deco E4R,213,platform/122-MIPS-ath79-add-clock-initialization-code-for-AR934X.patch,39e161cc20e5b3b0aeff71d907f12d0742111964,0,0,0,2
+QCA Deco E4R,214,platform/123-MIPS-ath79-add-GPIO-support-code-for-AR934X.patch,77c8d5a57cf9a0c9d5d0e9b9f9e81d5f437b2471,0,0,0,2
+QCA Deco E4R,215,platform/124-MIPS-ath79-rework-IP2-IP3-interrupt-handling.patch,0f30d3836f737a04c9fc05a793b2881a8629e520,0,0,0,1
+QCA Deco E4R,216,platform/125-MIPS-ath79-add-IRQ-handling-code-for-AR934X.patch,126807725556392845bc2c58382a5c70a02be5cf,0,0,0,3
+QCA Deco E4R,217,platform/126-MIPS-ath79-add-AR934X-specific-glue-to-ath79_device_.patch,14d4a27d166237ee437c0895780e1d8b5b4f8607,0,0,0,2
+QCA Deco E4R,218,platform/127-MIPS-ath79-register-UART-device-for-AR934X-SoCs.patch,2c7eecabf70b76e1bff52c2d1379b8d719e051ea,0,0,0,1
+QCA Deco E4R,219,platform/128-MIPS-ath79-add-WMAC-registration-code-for-AR934X.patch,adbe3e4bb5f01ab54e8ce876843578457207c926,0,0,0,3
+QCA Deco E4R,220,platform/129-MIPS-ath79-add-PCI_AR724X-Kconfig-symbol.patch,27a46e638821423a9330528bfe03e7b6dc73c52a,0,0,0,3
+QCA Deco E4R,221,platform/130-MIPS-ath79-add-PCI-registration-code-for-AR934X.patch,bd9386d8c979ad9742e3fb82777745bb00b848bc,0,0,0,2
+QCA Deco E4R,222,platform/131-MIPS-ath79-add-initial-support-for-the-Atheros-DB120.patch,30c2c1b1878c1cdea09b00a95a21e2d1d08846b0,0,0,0,4
+QCA Deco E4R,223,platform/132-MIPS-ath79-use-correct-IRQ-number-for-the-OHCI-contr.patch,07ddb512d6c4a8f4a1544102e323aadb0cf6e301,0,0,0,1
+QCA Deco E4R,224,platform/133-MIPS-ath79-use-a-helper-function-for-USB-resource-in.patch,0def09f1309d9466c11ae6fbdc49b703a6894ce0,0,0,0,1
+QCA Deco E4R,225,platform/134-MIPS-ath79-add-USB-platform-setup-code-for-AR934X.patch,c77de28038ad104729cf67b0b215facac4b660eb,0,0,0,2
+QCA Deco E4R,226,platform/135-MIPS-ath79-register-USB-host-controller-on-the-DB120.patch,e82da3daac4224e2901320c3ac66c03b90bee1cd,0,0,0,1
+QCA Deco E4R,227,platform/136-MIPS-ath79-use-correct-fractional-dividers-for-CPU-D.patch,cb6aa3221d79641daa26fde66fc4163bfd5453d5,0,0,0,1
+QCA Deco E4R,228,platform/137-MIPS-ath79-fix-CPU-DDR-frequency-calculation-for-SRI.patch,a2fa4db56c69cb0f5b8ac0135de501e93807a9e6,0,0,0,2
+QCA Deco E4R,229,platform/140-MIPS-pci-ar724x-avoid-data-bus-error-due-to-a-missin.patch,a05b1e7a9203356086fd0cb44efebbd4c44248ad,0,0,0,1
+QCA Deco E4R,230,platform/141-MIPS-pci-ar724x-use-correct-value-for-AR724X_PCI_MEM.patch,d409a7a6a1b8794093f466c1d73c85f4cca98eb2,0,0,0,1
+QCA Deco E4R,231,platform/142-MIPS-pci-ar71xx-fix-AR71XX_PCI_MEM_SIZE.patch,7fb56f831e9e0ec93845b42154a46ca219cf4eca,0,0,0,1
+QCA Deco E4R,232,platform/143-MIPS-pci-ar724x-convert-to-a-platform-driver.patch,fd9868963d17fe9ec796c1830af9435289ba98d5,0,0,0,1
+QCA Deco E4R,233,platform/144-MIPS-pci-ar71xx-convert-to-a-platform-driver.patch,a78469b718fc442be2d51d1450b9767c3fbbe2a4,0,0,0,1
+QCA Deco E4R,234,platform/145-MIPS-ath79-move-global-PCI-defines-into-a-common-hea.patch,4861db00f3838ef08ef2aff53b34c18635199ff1,0,0,0,3
+QCA Deco E4R,235,platform/146-MIPS-ath79-register-platform-devices-for-the-PCI-con.patch,cc2572f88ec3bb01c531355a68b56b01a93f4e9b,0,0,0,1
+QCA Deco E4R,236,platform/147-MIPS-ath79-remove-unused-ar7-1x-24-x_pcibios_init-fu.patch,0157e347c7e6f34bc0643828b59d66d2a01024d5,0,0,0,4
+QCA Deco E4R,237,platform/148-MIPS-avoid-possible-resource-conflict-in-register_pc.patch,fc1385fc7f5717daf3ca681c8442d06747d09478,0,0,0,1
+QCA Deco E4R,238,platform/149-MIPS-pci-ar724x-use-dynamically-allocated-PCI-contro.patch,3a67cae2d29fc9e50aedcb45d6da268a30a31925,0,0,0,1
+QCA Deco E4R,239,platform/150-MIPS-pci-ar724x-remove-static-PCI-resources.patch,698b2ae0a6c433161c319b93e0e5d10005a935d3,0,0,0,2
+QCA Deco E4R,240,platform/151-MIPS-pci-ar724x-use-per-controller-IRQ-base.patch,5b690ab3e098ad59865970cd29b18248a09845a3,0,0,0,1
+QCA Deco E4R,241,platform/152-MIPS-pci-ar724x-setup-command-register-of-the-PCI-co.patch,38c43bccdb845ccbc4b92cd6878e4d8dd442d786,0,0,0,3
+QCA Deco E4R,242,platform/153-MIPS-pci-ar71xx-use-dynamically-allocated-PCI-contro.patch,4db1fd92b358605c3129b9cc0e26a94a2751023b,0,0,0,1
+QCA Deco E4R,243,platform/154-MIPS-pci-ar71xx-remove-static-PCI-controller-resourc.patch,d31ba264bd580e0f5cb6436e18378f460671301c,0,0,0,1
+QCA Deco E4R,244,platform/160-MIPS-ath79-add-early-printk-support-for-the-QCA955X-.patch,7f1f2302f9c7186794dbfdcea5525d0dc30deb94,0,0,0,2
+QCA Deco E4R,245,platform/161-MIPS-ath79-add-SoC-detection-code-for-the-QCA9558-So.patch,1d9dd4beb460691f4e0a9c502a2db6713c5855de,0,0,0,4
+QCA Deco E4R,246,platform/162-MIPS-ath79-add-clock-setup-for-the-QCA955X-SoCs.patch,bb0924c430d736d323485cb4122293c66c5c1a80,0,0,0,2
+QCA Deco E4R,247,platform/163-MIPS-ath79-add-IRQ-handling-code-for-the-QCA955X-SoC.patch,8d24c742d37c5f7a5ad8d12e09aa2ff34f9a4f7a,0,0,0,3
+QCA Deco E4R,248,platform/164-MIPS-ath79-add-GPIO-setup-code-for-the-QCA955X-SoCs.patch,dc4251be93bc92f5a088d603ba7713df0e757663,0,0,0,2
+QCA Deco E4R,249,platform/165-MIPS-ath79-add-QCA955X-specific-glue-to-ath79_device.patch,f3e3b6eecfe11bc5a55bdef5d293048ac4dda816,0,0,0,1
+QCA Deco E4R,250,platform/166-MIPS-ath79-register-UART-for-the-QCA955X-SoCs.patch,aacb8bbeb0dbc94960f28648e65ea35bfdc045b1,0,0,0,1
+QCA Deco E4R,251,platform/167-MIPS-ath79-add-USB-controller-registration-code-for-.patch,5a27a9b714b666e4e0151f71c0168dbd25604142,0,0,0,2
+QCA Deco E4R,252,platform/168-MIPS-ath79-add-WMAC-registration-code-for-the-QCA955.patch,efc354e9d96fce51c2e44200b9a58a533628ef42,0,0,0,3
+QCA Deco E4R,253,platform/169-MIPS-ath79-allow-to-specify-bus-number-in-PCI-IRQ-ma.patch,bd95d718b2c1e271fde250818e51da357db7a500,0,0,0,2
+QCA Deco E4R,254,platform/170-MIPS-ath79-add-PCI-controller-registration-code-for-.patch,0c3889fdb9892cc3c3dddc19987137089c71ec7f,0,0,0,3
+QCA Deco E4R,255,platform/171-MIPS-ath79-add-support-for-the-Qualcomm-Atheros-AP13.patch,dc26f9c7bc22666df9b49f1aaf86c2fb55f00b57,0,0,0,4
+QCA Deco E4R,256,platform/172-MIPS-ath79-add-SoC-detection-code-for-the-QCA9531.patch,d75f333580d59bc1fddbc34b13199fe96989b566,2,0,0,4
+QCA Deco E4R,257,platform/200-spi-ath79-add-delay-between-SCK-changes.patch,28cc1fbe93cc6324d9d8000fad14ef031bcc1ea2,0,0,0,1
+QCA Deco E4R,258,platform/201-spi-ath79-add-missing-HIGH-LOW-SCK-transition.patch,fd3d9689a2847207104978ca97fbfa4d465430b4,0,0,0,1
+QCA Deco E4R,259,platform/202-spi-ath79-remove-superfluous-chip-select-code.patch,eec3293d9ec36fbfed7a3c138ac82a3020a89efa,0,0,0,1
+QCA Deco E4R,260,platform/203-spi-ath79-use-gpio_request_one.patch,12559bcae1cda8c3e39f2ca4b675766e098122f8,0,0,0,1
+QCA Deco E4R,261,platform/204-spi-ath79-avoid-multiple-initialization-of-the-SPI-c.patch,084bd98bbeae6770b757ff5fde500dfd4ae73848,0,0,0,1
+QCA Deco E4R,262,platform/205-spi-ath79-add-shutdown-handler.patch,a1461ceaef113ff3be9483954c024d12b62860a0,0,0,0,1
+QCA Deco E4R,263,platform/206-spi-ath79-make-chipselect-logic-more-flexible.patch,5a4c0df5d43804f867653588cf148b73962f603a,0,0,0,8
+QCA Deco E4R,264,platform/210-MIPS-ath79-simplify-misc-irq-handling.patch,84a8ca36fc2990ca395c258ee6867351c47a1206,0,0,0,2
+QCA Deco E4R,265,platform/211-ar933x_uart-improve-serial-clock-calculation.patch,510b75ed0f42ee2256d867d7638758da8bcb6362,0,0,0,1
+QCA Deco E4R,266,platform/212-MIPS-ath79-fix-GPIO-function-selection-for-AR934x-So.patch,9ffb398ea4ed72249593e443b0031b3c93a384cd,0,1,0,2
+QCA Deco E4R,267,platform/216-MIPS-ath79-add-audio-support.patch,b77ecf08a8260edcb56c2e2b70fc31f9aa43a940,0,2,0,3
+QCA Deco E4R,268,platform/300-ehcpi-platform-remove-ehci_update_device.patch,e9a5b70054028aa4c69f5339cfae2679eca1c1f8,0,0,0,1
+QCA Deco E4R,269,platform/310-lib-add-rle-decompression.patch,0cb9462294428dffc6913f915a5a75f8a83fe128,0,0,0,4
+QCA Deco E4R,270,platform/401-mtd-physmap-add-lock-unlock.patch,36e30c246b0e8d966b347a896605a48fba9c9661,0,0,0,2
+QCA Deco E4R,271,platform/402-mtd-SST39VF6401B-support.patch,246abd5dc0832fbd61322d08cb7f3b56041a72b9,0,0,0,1
+QCA Deco E4R,272,platform/403-mtd_fix_cfi_cmdset_0002_status_check.patch,9ed059822be5b99ab0c3d8694adc763d77fc98cd,0,0,0,1
+QCA Deco E4R,273,platform/404-mtd-wrt160nl-trx-parser.patch,75bfbc315bf5529e34ad4587557a7a93947bcf5b,0,0,0,2
+QCA Deco E4R,274,platform/405-mtd-tp-link-partition-parser.patch,021491591ac7d269556f69e9abba5fabacb625ad,0,0,0,2
+QCA Deco E4R,275,platform/406-mtd-m25p80-allow-to-specify-max-read-size.patch,8861c615fa613caea0c44628d131aa78fdc7512a,0,0,0,2
+QCA Deco E4R,276,platform/407-mtd-m25p80-allow-to-pass-probe-types-via-platform-data.patch,14f2de536c11120e02ce7110b5dd7b4a14d8afa8,0,0,0,2
+QCA Deco E4R,277,platform/408-mtd-redboot_partition_scan.patch,9d7a696f1b09eabede66bf685d02a80a657fad01,0,0,0,1
+QCA Deco E4R,278,platform/409-mtd-rb4xx_nand_driver.patch,e1a339890f8e70068e6124f22e79c86c0ff6d2ab,0,0,0,2
+QCA Deco E4R,279,platform/410-mtd-rb750-nand-driver.patch,d67f720d69b04c7223532b19e7aa7737fa6cc493,0,0,0,2
+QCA Deco E4R,280,platform/411-mtd-cfi_cmdset_0002-force-word-write.patch,e4e879b5b9270e82408746a615640a997a7d749b,0,0,0,1
+QCA Deco E4R,281,platform/412-mtd-m25p80-zero-partition-parser-data.patch,a667139d0119721ec3672d991e56abb832e6f4d2,0,0,0,1
+QCA Deco E4R,282,platform/413-mtd-ar934x-nand-driver.patch,289458fbd973054064e6239b263b42085d74ae2b,0,0,0,2
+QCA Deco E4R,283,platform/420-net-ar71xx_mac_driver.patch,f117133169413bc6e6feb1111ed1b8eae57b9aec,0,0,0,2
+QCA Deco E4R,284,platform/422-dsa-trailer-tag-validation-fix.patch,3e3902bac0dd1c970a9a4750121db73ac8982d33,0,0,0,1
+QCA Deco E4R,285,platform/423-dsa-add-88e6063-driver.patch,bfb0b8e75c298859a6fb56e33a0b89614a7bc854,0,0,0,2
+QCA Deco E4R,286,platform/430-drivers-link-spi-before-mtd.patch,f54861be6caf5cb69f45195debbb02f2170c06b9,0,0,0,1
+QCA Deco E4R,287,platform/431-spi-add-various-flags.patch,67ba43f0cde29d17959d79f9766e061adeda363a,0,0,0,1
+QCA Deco E4R,288,platform/432-spi-rb4xx-spi-driver.patch,6cfe2e832e60bbd1379b66e18c635b10812e381d,0,0,0,2
+QCA Deco E4R,289,platform/433-spi-rb4xx-cpld-driver.patch,579315b3a83eea2bcc0d52720b47285c4cdfbc23,0,0,0,2
+QCA Deco E4R,290,platform/434-spi-ap83_spi_controller.patch,b4dbcd4705ecf91372ea3bc76737b69a469cdb11,0,0,0,2
+QCA Deco E4R,291,platform/435-spi-vsc7385_driver.patch,14626879b33076fdd8302c9d69c956e7c52c0dd3,0,0,0,2
+QCA Deco E4R,292,platform/440-leds-wndr3700-usb-led-driver.patch,88d09089deeb8584b5d895ceaa658f85128e9fe0,0,0,0,2
+QCA Deco E4R,293,platform/441-leds-rb750-led-driver.patch,e8073a2e80cd088bc2ee52bcdd63094854b35867,0,0,0,2
+QCA Deco E4R,294,platform/450-gpio-nxp-74hc153-gpio-chip-driver.patch,1e67abfdd565410cbbb45a0f9821e07523337769,0,0,0,2
+QCA Deco E4R,295,platform/460-spi-bitbang-export-spi_bitbang_bufs.patch,919b85cb77d7b5ae01a8fb46a576ab41703ac4e8,0,0,0,2
+QCA Deco E4R,296,platform/461-spi-add-type-field-to-spi_transfer.patch,850f24a07ade1f2a1474f9bb4d9782d2ac63fee2,0,0,0,1
+QCA Deco E4R,297,platform/462-mtd-m25p80-set-spi-transfer-type.patch,48e69c0d696f0906a5380649cd6b46e7118e9fb8,0,0,0,1
+QCA Deco E4R,298,platform/463-spi-ath79-add-fast-flash-read.patch,9ccc4a45e02292054eaaaac439e5a33fa5c84e19,0,0,0,2
+QCA Deco E4R,299,platform/464-QCA-MIPS-ath79-spi-add-mode123-support.patch,0eeaab51eb47f25d55ed0ba92893edb37d00dad4,0,0,0,2
+QCA Deco E4R,300,platform/465-QCA-MIPS-ath79-spi-devtree-support.patch,9e0cb47b7e74fa751b699b5490fd9ec9979a836a,0,0,0,1
+QCA Deco E4R,301,platform/470-MIPS-ath79-swizzle-pci-address-for-ar71xx.patch,7912384d395392a4711c6add8af107dd1ec0a087,0,0,0,2
+QCA Deco E4R,302,platform/500-MIPS-fw-myloader.patch,f269763edb36a181d55ad8dc3cd9f59f8bd31bd0,0,0,0,2
+QCA Deco E4R,303,platform/501-MIPS-ath79-add-mac-argument-to-ath79_register_wmac.patch,bab4f701d19a5969a2d49c7894f9460dfffd737d,0,0,0,5
+QCA Deco E4R,304,platform/502-MIPS-ath79-export-ath79_gpio_base.patch,0a218a684a32e6d27c34b547ceb34be85ee6f31f,1,1,0,2
+QCA Deco E4R,305,platform/503-MIPS-ath79-add-flash-acquire-release.patch,81350ca3bcca37dc96f054c91fbbb435867f9dde,2,1,0,2
+QCA Deco E4R,306,platform/504-MIPS-ath79-add-ath79_device_reset_get.patch,55780996f577a23da7116a15b23f0693ca398745,2,1,0,2
+QCA Deco E4R,307,platform/505-MIPS-ath79-add-ath79_gpio_function_select.patch,86e136f67ec3730a4468843ef57a52f534ade544,0,0,0,2
+QCA Deco E4R,308,platform/505-QCA-MIPS-ath79-add-ath79_gpio_function_select.patch,2554c937c30cc003802bf9297bca07aa497cf2c1,0,0,0,2
+QCA Deco E4R,309,platform/506-MIPS-ath79-prom-parse-redboot-args.patch,aab959b900768f2d4e7956490735ab462b7f7b85,0,0,0,1
+QCA Deco E4R,310,platform/507-MIPS-ath79-prom-add-myloader-support.patch,67c1faf9b078f9819cf5aeab569afb98b5e2e329,0,0,0,1
+QCA Deco E4R,311,platform/508-MIPS-ath79-prom-image-command-line-hack.patch,1ec4dda444640a3afe9da58d9bbeb4669773e355,0,0,0,1
+QCA Deco E4R,312,platform/509-MIPS-ath79-process-board-kernel-option.patch,9236c6686d9242925ae2d2f49193a963cdcfc3e7,0,1,0,1
+QCA Deco E4R,313,platform/510-MIPS-ath79-init-gpio-pin-of-wmac-device.patch,2d2235e292a8f0af884b7288ccc320848fb0d529,0,0,0,1
+QCA Deco E4R,314,platform/520-MIPS-ath79-enable-UART-function.patch,1cb407f833a30aa395dbead38304535258caa8f6,0,0,0,1
+QCA Deco E4R,315,platform/521-MIPS-ath79-enable-UART-for-early_serial.patch,489bc967380cb89bb7826d1d05e78fbfe814d16e,0,0,0,1
+QCA Deco E4R,316,platform/601-MIPS-ath79-add-more-register-defines.patch,54a2363410353ba614a71fe903b57a122d7dca4e,0,2,0,1
+QCA Deco E4R,317,platform/601-QCA-MIPS-ath79-add-more-register-defines.patch,74c8a4a2ccffc610bf40cc21f39e470231fa5075,0,2,0,1
+QCA Deco E4R,318,platform/602-MIPS-ath79-add-openwrt-stuff.patch,e61496fcd49eb7a711e9de9e0bf5c97bfd5b1178,1,3,0,2
+QCA Deco E4R,319,platform/602-QCA-MIPS-ath79-add-openwrt-stuff.patch,172acf44b3de4dfcfc589111ade584f8fd719aaa,0,2,0,2
+QCA Deco E4R,320,platform/603-MIPS-ath79-ap121-fixes.patch,1cacde6046a26b083094f222862419b21c20ddbf,0,1,0,3
+QCA Deco E4R,321,platform/604-MIPS-ath79-ap81-fixes.patch,3cc012d1a0fe0ca328029f5a3c26642d7b1bbcf6,0,1,0,2
+QCA Deco E4R,322,platform/605-MIPS-ath79-db120-fixes.patch,97d8b539bb36c2962080df6fc17fd28537be121f,0,1,0,2
+QCA Deco E4R,323,platform/606-MIPS-ath79-pb44-fixes.patch,f9ec7753f1aa75c5be2321bd071253217c37f24a,0,1,0,2
+QCA Deco E4R,324,platform/607-MIPS-ath79-ubnt-xm-fixes.patch,cbbe20b49cd6e70e057fada3121bd5711055d70e,0,1,0,2
+QCA Deco E4R,325,platform/608-MIPS-ath79-ubnt-xm-add-more-boards.patch,bee07b35c882f986c5ece240439c3238da4c99a9,0,1,0,3
+QCA Deco E4R,326,platform/609-MIPS-ath79-ap136-fixes.patch,a8196fc9260fd4c0a7b4d8725b5a8c6be20baf49,2,0,0,1
+QCA Deco E4R,327,platform/609-QCA-MIPS-ath79-ap136-fixes.patch,d5f5d2219d214a2a0ce497b3e12a84309e3f7fe8,0,0,0,1
+QCA Deco E4R,328,platform/610-MIPS-ath79-openwrt-machines.patch,0230908973db9fbdada75912338f1ce921eeccc9,0,9,0,4
+QCA Deco E4R,329,platform/610-QCA-MIPS-ath79-openwrt-machines.patch,79c1e8a78dd338055c0b444f0e67982c735770ec,0,0,0,3
+QCA Deco E4R,330,platform/611-MIPS-ath79-CAP4200AG-support.patch,993293eb900759521b66cc68dec0835cca3031e7,0,3,0,3
+QCA Deco E4R,331,platform/611-MIPS-ath79-ap136-128MB-RAM.patch,a3cebb0bdf6e0e31ed0fec7e335ee9486f01229c,0,1,0,1
+QCA Deco E4R,332,platform/612-MIPS-ath79-TL-WA7510N-v1-support.patch,6bd58b0ecbf84e8bd77ce0a9be29e225a2bdfa4f,0,2,0,2
+QCA Deco E4R,333,platform/613-MIPS-ath79-ubnt-xm-add-unifi-outdoor.patch,8a1c770ba5cbb77426982e05c27c59f06eaf43cd,0,1,0,2
+QCA Deco E4R,334,platform/614-MIPS-ath79-MR600-support.patch,f56fd7496d700c52c678f39dc98c35667ff8d564,0,3,0,3
+QCA Deco E4R,335,platform/615-MIPS-ath79-RB435G-support.patch,592141769832bd17a5f78702a9708bd39fb6976a,0,1,0,1
+QCA Deco E4R,336,platform/620-MIPS-ath79-OTP-support.patch,087dbc0829b56eb09080ff5be157bb0f5798d563,0,1,0,3
+QCA Deco E4R,337,platform/621-MIPS-ath79-add-ath79_wmac_disable_25ghz-helpers.patch,ca5900b17e7fd17aac0e5edf5df2ba3b39f23442,0,0,0,2
+QCA Deco E4R,338,platform/622-QCA-MIPS-ath79-add-AP143-support.patch,fa3f58d8c11b1e25ad2d8d2b566377b531c49a97,0,0,0,4
+QCA Deco E4R,339,platform/623-QCA-MIPS-ath79-AP143-fixes.patch,9eaab1c30d0589e604993240761525fcde93ef74,0,0,0,1
+QCA Deco E4R,340,platform/624-ag71xx-separate-qca953x-from-ar934x.patch,cbca75c302cf5d713576bccd32286ab2960b9c73,0,0,0,9
+QCA Deco E4R,341,platform/625-MIPS-ath79-add-SoC-detection-code-for-QCA9561.patch,e456fe68d009e390486984597d202a3e29796de5,0,0,0,12
+QCA Deco E4R,342,platform/626-QCA-MIPS-ath79-add-AP152-support.patch,aef2dea89feed661ee479b58a0a7fc9e664262ad,0,0,0,3
+QCA Deco E4R,343,platform/627-QCA-MIPS-ath79-add-QCA9531-version2-support.patch,6e6c26154b9b55fe85c770e5faf695741d8b2646,2,1,0,3
+QCA Deco E4R,344,platform/628-watchdog-ath79_wdt-avoid-spurious-restarts-on-AR934x.patch,09a64bfc56d9d6479f189ee099dd8440345d2c6d,0,0,0,1
+QCA Deco E4R,345,platform/629-QCA-MIPS-ath79-add-AP147-support.patch,65e30ef29060800847c654a081c8d6e942d93c33,0,0,0,6
+QCA Deco E4R,346,platform/630-MIPS-ath79-enable-dsp.patch,3071ab88f5492851e6c411f0970f5e762cbb2789,0,0,0,1
+QCA Deco E4R,347,platform/631-QCA-MIPS-Add-devid-support-for-Micron-flash.patch,c9153bf907d31ffc326773004f2b2aa4cfb521f3,0,0,0,1
+QCA Deco E4R,348,platform/632-QCA-MIPS-Add-devid-support-for-GigaDevice-flash.patch,ea13cea37d44226eacee7b315d8cac99232dae08,0,0,0,1
+QCA Deco E4R,349,platform/633-QCA-MIPS-Add-32M-NOR-flash-support.patch,45d709f74f988c841e9bfba229698a18f8b7d767,0,0,0,1
+QCA Deco E4R,350,platform/640-MIPS-ath79-mtd-caldata-fixup.patch,6a352e85d660ee80e9b71d0a76ab9a78bfb12204,1,4,0,4
+QCA Deco E4R,351,platform/650-MIPS-ath79-fix-ar933x-reset.patch,a81d6ea6e0267eb08837dc5608c420fe53fc6f97,0,0,0,1
+QCA Deco E4R,352,platform/651-MIPS-ath79-ap121-ethernet-init-fix.patch,c8dbd6133d84ecbb2e8ac88d629dafca7fb7e8ad,0,0,0,1
+QCA Deco E4R,353,platform/660-QCA-MIPS-ath79-export-wmac-data.patch,2922c6a99c04b3403e0e2f462889eba7b1a13d8a,0,2,0,2
+QCA Deco E4R,354,platform/661-QCA-MIPS-ath79-export-ehci-pdata.patch,b65eedf5f265e4bb64036fa37d0a775103345d4c,0,0,0,2
+QCA Deco E4R,355,platform/662-QCA-MIPS-ath79-wmac-dt-fixup.patch,9bc05e2a9c5561760ea69cb3369a6daceba062df,0,1,0,2
+QCA Deco E4R,356,platform/663-QCA-MIPS-ath79-add-qca956x-usb2-support.patch,b324b0b9189f60a94aec15fad3dd2fe6dd4a3b7f,0,0,0,1
+QCA Deco E4R,357,platform/664-QCA-MIPS-ath79-ath9k-fix-reading-the-WMAC-revision-on-QCA953x.patch,4ebe60c15bb8019afc28d6a5f8bf97c9111f606b,0,0,0,1
+QCA Deco E4R,358,platform/665-ath9k-Allow-platform-override-without-EEPROM-overrid.patch,8fca7a778921def5dcbf4c9abea34c78f65d00c2,0,1,0,2
+QCA Deco E4R,359,platform/666-include-ath9k_platform-sync-status-with-upstream-cod.patch,fedebad07d3426acbd8b9fb6beddac0f72dd0f30,0,0,0,1
+QCA Deco E4R,360,platform/667-remove-the-second-argument-of-kmap_atomic.patch,1822a4ed4ed5b94860731194064653c9e9103c75,0,0,0,7
+QCA Deco E4R,361,platform/736-MIPS-ath79-fix-chained-irq-disable.patch,ba063d44a34a207ec584f7f89815209509f06288,0,0,0,1
+QCA Deco E4R,362,platform/743-MIPS-ath79-fix-disable_irq-on-CPU-IRQs.patch,ebec2cdd005ce4dff4d61d34e1a1264670e220e4,0,0,0,1
+QCA Deco E4R,363,platform/801-QCA-MIPS-ath79-add-audio-support.patch,a24d335b7fa96e68b84cd2f4607140a443cb0df9,0,2,0,2
+QCA Deco E4R,364,platform/802-QCA-MIPS-ath79-add-nand-flash-support.patch,f41299729343a91eb4d84f0d3be821bea6bd3d34,2,2,0,2
+QCA Deco E4R,365,platform/803-QCA-MIPS-ath79-i2c-add-driver.patch,64c4ca26fc65ad084b451d62c6013df608de785b,2,9,0,3
+QCA Deco E4R,366,platform/901-mdio_bitbang_ignore_ta_value.patch,39584aabfae67f095ce51a8b956af27c8f9a52f1,0,0,0,1
+QCA Deco E4R,367,platform/902-unaligned_access_hacks.patch,921cf194d625e11e0233370fd27dfaa20b48716e,0,0,0,6
+QCA Deco E4R,368,platform/903-QCA-MIPS-ath79-add-ap135-nand.patch,d88420e39b9daca7627a4b411378225188ecfe02,2,5,0,4
+QCA Deco E4R,369,platform/904-devtree.patch,89c5fd68c101331d88b85b545174a9f188926461,0,6,0,5
+QCA Deco E4R,370,platform/905-no-l2-cache-runtime-check.patch,e253f1ce255fb9a0136a7e537d6b1b3cfd5f5840,0,0,0,1
+QCA Deco E4R,371,platform/906-QCA-MIPS-ath79-aph131-reh132-machines.patch,1849885035709a3d01c33948a310e1c2a6c58372,0,5,0,3
+QCA Deco E4R,372,platform/907-QCA-MIPS-ath79-db120-vhyfi-machines.patch,60c4234a4e1d882a8366961f31720ecaecef8d31,0,4,0,3
+QCA Deco E4R,373,platform/908-QCA-MIPS-ath79-enable-mach-generic-dt.patch,01b11e2c1b9134340aa1512c766f5072cbd69644,0,7,0,3
+QCA Deco E4R,374,platform/909-QCA-MIPS-ath79-add-cus531-support.patch,71bdd7a4c24bc090bcecfe6b156eb12f415ac6d5,0,0,0,6
+QCA Deco E4R,375,platform/910-r4k_mips-efficient-cache-blast.patch,fbb0d41dfca92408308240a4af979f1bea883d29,0,0,0,1
+QCA Deco E4R,376,platform/942-ag71xx-add-devtree-bindings.patch,e9094ed3fe9d3a2121f10825e9ef37860a450808,0,0,0,1
+QCA Deco E4R,377,platform/951-netdev-align-NET_SKB_PAD-for-our-platform.patch,f56bb339da02c745bf50326f839a4f95b68f8f71,0,0,0,1
+QCA Deco E4R,378,platform/954-netdev-inline-kfree_skbmem.patch,c46f09b06733c7d5dcae094b04245a8893b4f0ea,0,1,0,1
+QCA Deco E4R,379,platform/955-hashtable-introduce-a-small-and-naive-hashtable.patch,00dd30d813e88133db1fcee174476127a84fea18,0,0,0,1
+QCA Deco E4R,380,platform/956-Fix-DDR-CPU-clk-rate-wrap-around.patch,e6a0723839cb941f5a1881ca7da5d28abc43dc4d,0,0,0,1
+QCA Deco E4R,381,platform/957-MIPS-crashkernel-reservation.patch,b51f0efe41996b382efbd28edc821a47b8671dd2,0,0,0,1
+QCA Deco E4R,382,platform/957-MIPS-kexec-indirection.patch,a582577002b1957229851464afa662c2c8ac97e0,0,0,0,1
+QCA Deco E4R,383,platform/975-perf-don-t-use-sscanf-as.patch,da2fb30e155ad279b7a7433d2f96b1b4cf49f1e6,0,0,0,1
+QCA Deco E4R,384,platform/985-QCA-MIPS-ath79-wdt-dynamic-action-select.patch,5c5d7a03d6c38238a921dc20266457df4269c946,0,0,0,1
+QCA Deco E4R,385,platform/987-QCA-MIPS-ath97-wlan-fw-dump-buffer-support.patch,5f4acd96b573d7c34b7fe9048099f5485d0e621c,0,0,0,1
+QCA Deco E4R,386,platform/988-QCA-MIPS-ath79-wdt-reboot-dump.patch,32241993d215778153f74c479ce8842e63c32162,0,0,0,1
+QCA Deco E4R,387,platform/989-add-skb-recycler-hooks.patch,4f4b850980310a6126b1642cc32caa9d45dc14cd,0,0,0,4
+QCA Deco E4R,388,platform/990-MIPS-ath79-add-pll-register-define-for-qca9558.patch,2f2b88cf61e98d1fb5879d37e2484502d4a36f57,0,0,0,1
+QCA Deco E4R,389,platform/991-QCA-MIPS-ath79-wdt-ftrace-dump.patch,9aefa37b8aa17077a16266d11492dae2ce17ad50,0,0,0,1
+QCA Deco E4R,390,platform/995-QCA-MIPS_ftrace_enable_tasklet_name.patch,be4b8a68135c3c45d364975170a79d7f1240fdda,0,0,0,2
+QCA Deco E4R,391,platform/996-QCA-MIPS-ath79-add-AP137-support.patch,9c04ecad6f2bb08afb63908107409c9c8db55ee1,2,0,0,3
+QCA Deco E4R,392,platform/997-QCA-MIPS-AP135-Target-offload.patch,fe21e86f5e1f753eb05b57d7c199a464c6431cf7,0,0,0,2
+QCA Deco E4R,393,platform/997-QCA-MIPS-AP151-Ethernet-LED-change.patch,8a63ca0d8ce1afe34b053d70e947ac1400ef35dc,0,0,0,1
+QCA Deco E4R,394,platform/997-QCA-MIPS-SPI-Nand-Mx-Wb-Support.patch,c2f64b028a11812bde29de81a78da447cba4a91e,0,0,0,3
+QCA Deco E4R,395,platform/998-MIPS-ftrace-timestamp-fix.patch,d14f5dfad6ddffb2738b1c33343c27872147209f,0,0,0,4
+QCA Deco E4R,396,platform/998-QCA-MIPS-mem-size-from-boot.patch,8ce1b43288f538a089a594e16e6aa8926fd86fe2,0,0,0,2
+QCA Deco E4R,397,platform/999-MIPS-vlan-mem-leak-fix.patch,f16ab58703317b0f265fb52973756d7804147a68,0,0,0,1
+QCA Deco E4R,398,platform/999-ath79-sprintf-changed-to-scnprintf.patch,f3b7a4939c9c04f93dfa75e50d30d0b0d88538ca,0,0,0,1
+QCA Deco E4R,399,platform/9990-MIPS-skb-recycler-disabled.patch,dfca946a15b00f58b96f1075cc08aaa6f93fe261,0,0,0,1
+QCA Deco E4R,400,platform/9991-MIPS-ath79-add-SoC-detection-code-for-QCN550X.patch,8c4016864f478591d2571f5cda5a3571f4012614,0,0,0,13
+QCA Deco E4R,401,platform/9991-QCA-MIPS-ath79-add-APJET01-support.patch,81c3a89d0e8cf1a213b888fa09a7c2def5760bc9,0,0,0,3
+QCA Deco E4R,402,platform/9991-openwrt-bridge_optimize_netfilter_hooks.patch,c39b501193120201a82078ea3cad9c9413f888fc,0,0,0,7
+QCA Deco E4R,403,platform/9992-Enable-hyfi-bridge-changes-3.3.8-kernel.patch,685e1bb0a26eb4401ea94645109552f8bd326a62,0,0,0,3
+QCA Deco E4R,404,platform/9993-add_hwgenerator_randomness.patch,2d979df00c4d182c1fc2839309dd409ebe3054fd,1,0,0,2
+Teltonika RUTX,1,0080-v6.9-smp-Avoid-setup_max_cpus_namespace_collision_shadowing.patch,a9ac399bcb4e10dffce2502d9a2a4b1d5c71785c,0,0,0,0
+Teltonika RUTX,2,065-v6.10-compiler_types.h-Define-__retain.patch,982b6baede094ce7a95bdfe9ca58185d794c91fa,0,0,0,0
+Teltonika RUTX,3,066-v6.10-bpf-Harden-__bpf_kfunc-against-linker-removal.patch,f7e4f4391de87431d1483295650654cade00114a,0,0,0,0
+Teltonika RUTX,4,300-v6.7-arm64-swiotlb-Reduce-the-default-size-if-no-ZONE_DMA.patch,6ede4d32a1aed175b4157fae928de68d74f850bb,0,0,0,0
+Teltonika RUTX,5,301-v6.9-kernel.h-removed-REPEAT_BYTE-from-kernel.h.patch,d76c5629400aff1247ce1169d40a3bc3fa7e8907,0,0,0,0
+Teltonika RUTX,6,302-v6.9-kernel.h-Move-upper_-_bits-and-lower_-_bits-to-wordp.patch,48c58c1ca2fbfb8dc54253565fb5154b7bb0a1eb,0,0,0,0
+Teltonika RUTX,7,310-v6.7-mips-kexec-fix-the-incorrect-ifdeffery-and-dependenc.patch,6d3c7d04fe91e19d3b004768ae3873520ddf7458,0,0,0,0
+Teltonika RUTX,8,320-v6.11-mips-bmips-rework-and-cache-CBR-addr-handling.patch,21eaa3d6cb2d65f76279b9c5af29fda18ff05f92,0,0,0,0
+Teltonika RUTX,9,321-v6.11-mips-bmips-setup-make-CBR-address-configurable.patch,10a710a31d74b4d330baa274c0cbf18cad4e091f,0,0,0,0
+Teltonika RUTX,10,322-v6.11-mips-bmips-enable-RAC-on-BMIPS4350.patch,2af45df2592e900af56c09d5335ccfc9ce3f4ae4,0,0,0,0
+Teltonika RUTX,11,400-v6.9-mtd-rawnand-brcmnand-Support-write-protection-settin.patch,090e72d007265272b41719fb12aad2876ddd57be,0,0,0,0
+Teltonika RUTX,12,401-v6.9-dt-bindings-mtd-add-basic-bindings-for-UBI.patch,811994861c592e712f10e1e402ecbac9b21dbf89,0,0,0,0
+Teltonika RUTX,13,402-v6.9-dt-bindings-mtd-ubi-volume-allow-UBI-volumes-to-prov.patch,a3943387fb22c42e25fa97f4cb10011cedd18107,0,0,0,0
+Teltonika RUTX,14,403-v6.9-mtd-ubi-block-use-notifier-to-create-ubiblock-from-p.patch,f89330cd10567c0c265987735a3ab8d58ab7899b,0,0,0,0
+Teltonika RUTX,15,404-v6.9-mtd-ubi-attach-from-device-tree.patch,ec7b6c3686c116b0f8ee30a6759ff388b7891f13,0,0,0,0
+Teltonika RUTX,16,405-v6.9-mtd-ubi-introduce-pre-removal-notification-for-UBI-v.patch,fb76ffc4431e3d1367f174b02b6a2abc9e158252,0,0,0,0
+Teltonika RUTX,17,406-v6.9-mtd-ubi-populate-ubi-volume-fwnode.patch,232e74da59bfb88e8f1f4d7779a7e1e9e86e44d5,0,0,0,0
+Teltonika RUTX,18,407-v6.9-mtd-ubi-provide-NVMEM-layer-over-UBI-volumes.patch,18fd1fb437b4a72cf4f96d8112504412816ba2ca,0,0,0,0
+Teltonika RUTX,19,408-v6.9-mtd-ubi-fix-NVMEM-over-UBI-volumes-on-32-bit-systems.patch,8ce2b46691e6613748abe8da0de5d6d97e466baa,0,0,0,0
+Teltonika RUTX,20,410-v6.13-01-block-add-support-for-defining-read-only-partitions.patch,fabf16a2e631359d0cbed0995c592211f15e2d89,0,0,0,0
+Teltonika RUTX,21,410-v6.13-03-block-introduce-add_disk_fwnode.patch,41b51ab215c0894898aceb87943b8f4be12ce1ad,0,0,0,0
+Teltonika RUTX,22,410-v6.13-04-mmc-block-attach-partitions-fwnode-if-found-in-mmc-c.patch,cf0d18cf06344df977cb3eff70c1f6e3937c1f3a,0,0,0,0
+Teltonika RUTX,23,410-v6.13-05-block-add-support-for-partition-table-defined-in-OF.patch,d260be168cd5bd91e761f9ec5ab241e4f54d50b1,0,0,0,0
+Teltonika RUTX,24,411-v6.7-mtd-spinand-add-support-for-FORESEE-F35SQA002G.patch,459dd4481e3a3d4140e2efbe96a797743119aa9d,0,0,0,0
+Teltonika RUTX,25,412-v6.14-mtd-spinand-add-support-for-FORESEE-F35SQA001G.patch,84b3b2afee57a00660041034a70ba9f4ef393356,0,0,0,0
+Teltonika RUTX,26,600-v6.10-net-Remove-conditional-threaded-NAPI-wakeup-based-on.patch,5fa95d40beb4bfd17d5bd50eca54a102218babfb,0,0,0,0
+Teltonika RUTX,27,601-v6.10-net-Allow-to-use-SMP-threads-for-backlog-NAPI.patch,8d08f66e45ef5e17930d0607e295e1b939465d9a,0,0,0,0
+Teltonika RUTX,28,602-v6.10-net-Use-backlog-NAPI-to-clean-up-the-defer_list.patch,0d55be37942ec1a067ddbc3218fb6dac02703257,0,0,0,0
+Teltonika RUTX,29,603-v6.10-net-Rename-rps_lock-to-backlog_lock.patch,97ba78a905f2eaff24a46ae79ecb53cf166b7db4,0,0,0,0
+Teltonika RUTX,30,610-v6.9-net-mdio-add-2.5g-and-5g-related-PMA-speed-constants.patch,9a40ea4b9089164493776c78a1cd4b893b8f2932,0,0,0,0
+Teltonika RUTX,31,611-01-v6.11-udp-Allow-GSO-transmit-from-devices-with-no-checksum.patch,14fff2f381c905d1d5da1390a3514725e53489e6,0,0,0,0
+Teltonika RUTX,32,611-02-v6.11-net-Make-USO-depend-on-CSUM-offload.patch,71075e46131a3165845d4f9d332892153a040aec,0,0,0,0
+Teltonika RUTX,33,611-03-v6.11-udp-Fall-back-to-software-USO-if-IPv6-extension-head.patch,2f75f5c3eea9f9c4cd53efebc7777666ba673ea7,0,0,0,0
+Teltonika RUTX,34,612-v6.9-net-get-stats64-if-device-if-driver-is-configured.patch,3d56cf2bb5ba9d2d77e70472691ed6d052f36b7b,0,0,0,0
+Teltonika RUTX,35,613-v7.1-net-skbuff-preserve-shared-frag-marker-during-coalescing.patch,329c72d5d459743faf08dd26a8dbd2361ca9b6fc,0,0,0,0
+Teltonika RUTX,36,614-v7.1-ipv6-account-for-fraggap-on-the-paged-allocation-path.patch,da2196fb685762599ddd0260d4d762526bbdcf15,0,2,0,0
+Teltonika RUTX,37,620-01-v6.7-page_pool-fragment-API-support-for-32-bit-arch-with-.patch,5e304651794b4af1def9d85276e053fec4f21289,0,0,0,0
+Teltonika RUTX,38,620-02-v6.7-page_pool-unify-frag_count-handling-in-page_pool_is_.patch,069aea3825da4ba8346ea26ac67e9ed0c72acedf,0,0,0,0
+Teltonika RUTX,39,630-v7.1-bridge-No-DEV_PATH_BR_VLAN_UNTAG_HW-for-dsa-foreign.patch,20b52ea8a013e98c0c8f6875e1e3308abfd3c7d1,0,4,0,0
+Teltonika RUTX,40,631-v7.3-xfrm-ah6-validate-routing-header-segments_left.patch,3ef7316f03c876ff85fbc2b87a2fde6c5d274b0f,0,4,0,0
+Teltonika RUTX,41,632-1-v6.12-netfilter-nfnetlink_queue-unbreak-SCTP-traffic.patch,51a802367777945fab2e970a803636147f402f58,0,4,0,0
+Teltonika RUTX,42,632-2-v7.3-ipv4-validate-checksum_start-before-completing-checksum.patch,060174ebbd2b61462ffbb4306f3d7ac2277dd1ab,0,2,0,0
+Teltonika RUTX,43,633-v7.3-ipv4-free-inet_opt-and-ireq_opt-after-an-RCU-grace-period.patch,d01444a55e0ac84dcc64f0c0d39541ba560c8301,0,1,0,0
+Teltonika RUTX,44,700-v6.10-net-create-a-dummy-net_device-allocator.patch,10d97f8a4fe78f5e63bf29b4331c830d1ed6c748,0,3,0,0
+Teltonika RUTX,45,702-01-v6.7-net-phy-aquantia-move-to-separate-directory.patch,be4d4ccad9dd3d973902230888ea134af9b08b1f,0,0,0,0
+Teltonika RUTX,46,707-v6.8-02-net-phy-at803x-move-disable-WOL-to-specific-at8031-p.patch,eb9172b1cca35f87bdb3ff401a5a1d9e91fceed6,0,0,0,0
+Teltonika RUTX,47,707-v6.8-03-net-phy-at803x-raname-hw_stats-functions-to-qca83xx-.patch,5a9d1764f1ba782f8c7ebf09496f18e86f089833,0,0,0,0
+Teltonika RUTX,48,707-v6.8-04-net-phy-at803x-move-qca83xx-specific-check-in-dedica.patch,f09142c5ed446dd0464844e4a1515033a74796b8,0,0,0,0
+Teltonika RUTX,49,707-v6.8-05-net-phy-at803x-move-specific-DT-option-for-at8031-to.patch,a5cc67a8c8e19c22708322045ed694e3f1d934a8,0,0,0,0
+Teltonika RUTX,50,707-v6.8-06-net-phy-at803x-move-specific-at8031-probe-mode-check.patch,9e10e000e5b9b62ae582dfa2dd7ef9e71d0f89d7,0,0,0,0
+Teltonika RUTX,51,707-v6.8-07-net-phy-at803x-move-specific-at8031-config_init-to-d.patch,c9ef6df8279818454491e24e2020af5ea210acdf,0,0,0,0
+Teltonika RUTX,52,707-v6.8-08-net-phy-at803x-move-specific-at8031-WOL-bits-to-dedi.patch,6746a4d43ca87a82d990197c08e3d997e337657b,0,0,0,0
+Teltonika RUTX,53,707-v6.8-09-net-phy-at803x-move-specific-at8031-config_intr-to-d.patch,0d284c3d2418add13758f59bf5eda5e66f306b7b,0,0,0,0
+Teltonika RUTX,54,707-v6.8-10-net-phy-at803x-make-at8031-related-DT-functions-name.patch,210949ea81b9856ed2150d705c99e665c574437d,0,0,0,0
+Teltonika RUTX,55,707-v6.8-11-net-phy-at803x-move-at8031-functions-in-dedicated-se.patch,5856b59751183314f01b5687d89d755487dc2c38,0,0,0,0
+Teltonika RUTX,56,707-v6.8-12-net-phy-at803x-move-at8035-specific-DT-parse-to-dedi.patch,0a822c6d37195ee2c0aa3a5ff7e0db7e9b839992,0,0,0,0
+Teltonika RUTX,57,707-v6.8-13-net-phy-at803x-drop-specific-PHY-ID-check-from-cable.patch,e1ba6ec2d0f2a81a2e6baaabf76ffa0ca41a3bea,0,0,0,0
+Teltonika RUTX,58,708-v6.8-01-net-phy-at803x-move-specific-qca808x-config_aneg-to-.patch,0bb3673c02c1337f8a1fbd55e8a03fcc1cb0514b,0,0,0,0
+Teltonika RUTX,59,708-v6.8-02-net-phy-at803x-make-read-specific-status-function-mo.patch,54ca3bdfc8258c768aa092af3f9e321edf449c5d,0,0,0,0
+Teltonika RUTX,60,709-v6.8-01-net-phy-at803x-remove-extra-space-after-cast.patch,8097a33e49eaf0e2f50c26720bd28d12a74deb3a,0,0,0,0
+Teltonika RUTX,61,709-v6.8-02-net-phy-at803x-replace-msleep-1-with-usleep_range.patch,b8d459108777273885343280c1e67da85bb39e23,0,0,0,0
+Teltonika RUTX,62,710-v6.8-net-phy-at803x-better-align-function-varibles-to-ope.patch,776b7bb43f711fc6a361d0572e3a83165cef5474,0,0,0,0
+Teltonika RUTX,63,711-v6.8-01-net-phy-at803x-generalize-cdt-fault-length-function.patch,d7196da46e1258314d15c86d0a4f4183884220b0,0,0,0,0
+Teltonika RUTX,64,711-v6.8-02-net-phy-at803x-refactor-qca808x-cable-test-get-statu.patch,5d38fe7e91cbb002ae4fcdd1907cbc9e41dd1825,0,0,0,0
+Teltonika RUTX,65,711-v6.8-03-net-phy-at803x-add-support-for-cdt-cross-short-test-.patch,d5793860a96863b2127c3d1a12fcb47365ac021c,0,0,0,0
+Teltonika RUTX,66,711-v6.8-04-net-phy-at803x-make-read_status-more-generic.patch,c146e502fe8c20a5df4af42b1b3ab5151dcbe99f,0,0,0,0
+Teltonika RUTX,67,712-v6.9-net-phy-at803x-add-LED-support-for-qca808x.patch,36675e7588dd88c9d6c7045504ec0729d6cc637d,0,0,0,0
+Teltonika RUTX,68,713-v6.9-01-net-phy-move-at803x-PHY-driver-to-dedicated-director.patch,ba89ecdb3cc869dde675fcd815443e6a75fbd1c8,0,0,0,0
+Teltonika RUTX,69,713-v6.9-02-net-phy-qcom-create-and-move-functions-to-shared-lib.patch,7d0e1f4a285deadcb619871edcd2411fcbaebb94,0,0,0,0
+Teltonika RUTX,70,713-v6.9-03-net-phy-qcom-deatch-qca83xx-PHY-driver-from-at803x.patch,6ac09dcb9ab922cc9ed670beeef63098718b2201,0,0,0,0
+Teltonika RUTX,71,713-v6.9-04-net-phy-qcom-move-additional-functions-to-shared-lib.patch,9c43ad13b4434f5840195b0f8b708c5714ffcc85,0,0,0,0
+Teltonika RUTX,72,713-v6.9-05-net-phy-qcom-detach-qca808x-PHY-driver-from-at803x.patch,d8092a8f3caa347a4b4366ef4156e31c3d08b7f6,0,0,0,0
+Teltonika RUTX,73,714-v6.8-01-net-phy-make-addr-type-u8-in-phy_package_shared-stru.patch,456259281f8a104182b0d907298c21ba62129c3a,0,0,0,0
+Teltonika RUTX,74,714-v6.8-02-net-phy-extend-PHY-package-API-to-support-multiple-g.patch,9a8950d8ab7c707cbd814f2440d49c62950e8fa6,0,0,0,0
+Teltonika RUTX,75,714-v6.8-03-net-phy-restructure-__phy_write-read_mmd-to-helper-a.patch,f0ca35a1f0322dd333eab8b879548ab703754670,0,0,0,0
+Teltonika RUTX,76,714-v6.8-04-net-phy-add-support-for-PHY-package-MMD-read-write.patch,d42da1b71fef39962f78ec6e8e845eee0b81843c,0,0,0,0
+Teltonika RUTX,77,715-v6.9-01-net-phy-qcom-qca808x-fix-logic-error-in-LED-brightne.patch,0a7b5358f13607489badad2f77e41024665d7451,0,0,0,0
+Teltonika RUTX,78,715-v6.9-02-net-phy-qcom-qca808x-default-to-LED-active-High-if-n.patch,e32ed7f77724155407eaa50174587db86564519c,0,0,0,0
+Teltonika RUTX,79,716-v6.9-02-net-phy-add-support-for-scanning-PHY-in-PHY-packages.patch,af2cba11df145fc58a3beb914c2cf6397241ce2b,0,0,0,0
+Teltonika RUTX,80,716-v6.9-03-net-phy-add-devm-of_phy_package_join-helper.patch,c2de8356dc1931c0e6d50c8fc2d86fdbb528463c,0,0,0,0
+Teltonika RUTX,81,716-v6.9-04-net-phy-qcom-move-more-function-to-shared-library.patch,e935725630c445678703c091c89bd59557d260b6,0,0,0,0
+Teltonika RUTX,82,716-v6.9-06-net-phy-provide-whether-link-has-changed-in-c37_read.patch,92651461276b832b82bc8737001a57e3a7b1edce,0,0,0,0
+Teltonika RUTX,83,716-v6.9-07-net-phy-qcom-add-support-for-QCA807x-PHY-Family.patch,bbf0f76d68cc8778e4c5d90612ee8c08a8750be7,0,0,0,0
+Teltonika RUTX,84,716-v6.9-08-net-phy-qcom-move-common-qca808x-LED-define-to-share.patch,cf4d74e8c523c2440e288d54b1cbaecb72c2df37,0,0,0,0
+Teltonika RUTX,85,716-v6.9-09-net-phy-qcom-generalize-some-qca808x-LED-functions.patch,da73c1d3b8981bc225b8f5e2813ece333a7e7642,0,0,0,0
+Teltonika RUTX,86,716-v6.9-10-net-phy-qca807x-add-support-for-configurable-LED.patch,3bd36f6ffe2f7a08a2f709074ab83939343541cd,0,0,0,0
+Teltonika RUTX,87,717-v6.9-net-phy-qca807x-move-interface-mode-check-to-.config.patch,53652c38fc0561ab1b685f6b3da01d2eae0c2d60,0,0,0,0
+Teltonika RUTX,88,718-v6.9-net-phy-qcom-at803x-fix-kernel-panic-with-at8031_pro.patch,9b9ce2a3cd01eb04dd96194df4442d6be8f1dc0e,0,0,0,0
+Teltonika RUTX,89,720-v6.9-net-mdio-ipq4019-add-support-for-clock-frequency-pro.patch,6749d7b0d9cb6541ff8c26080aad9f518b3ebd39,0,0,0,0
+Teltonika RUTX,90,722-v6.10-dt-bindings-arm-qcom-ids-Add-SoC-ID-for-IPQ5321.patch,b05648aeab546b802c1a81b53dd81ead71673e55,0,0,0,0
+Teltonika RUTX,91,751-01-STABLE-net-ethernet-mediatek-split-tx-and-rx-fields-in-mtk_.patch,6f9ac34b021266fc63dc6be8f6aee9b5d0531d32,0,0,0,0
+Teltonika RUTX,92,751-02-STABLE-net-ethernet-mediatek-use-QDMA-instead-of-ADMAv2-on-.patch,e7ca18a858fef72a41713bb3a4aa168bbf1783a3,0,0,0,0
+Teltonika RUTX,93,751-03-v6.4-net-ethernet-mtk_eth_soc-improve-keeping-track-of-of.patch,268971222819340be59f22e87c87110cd4f01401,0,0,0,0
+Teltonika RUTX,94,751-04-v6.4-net-ethernet-mediatek-fix-ppe-flow-accounting-for-L2.patch,9803af44fa49d5739ad021544a944fb05fa03bdb,0,0,0,0
+Teltonika RUTX,95,752-03-v6.6-net-ethernet-mtk_eth_soc-rely-on-mtk_pse_port-defini.patch,e8b9bba1d8377f2154d45f3da76ff277f9c408e4,0,0,0,0
+Teltonika RUTX,96,752-05-v6.7-net-ethernet-mtk_wed-do-not-assume-offload-callbacks.patch,b9d3582a73cf7d081a381230b4b44ad3aef4bae8,0,0,0,0
+Teltonika RUTX,97,752-06-v6.7-net-ethernet-mtk_wed-introduce-versioning-utility-ro.patch,dc692b49687fc4f359ac6c0300678dc9f4fdb367,0,0,0,0
+Teltonika RUTX,98,752-07-v6.7-net-ethernet-mtk_wed-do-not-configure-rx-offload-if-.patch,02ef4e6401615adf09f0aa725976d16322363409,0,0,0,0
+Teltonika RUTX,99,752-08-v6.7-net-ethernet-mtk_wed-rename-mtk_rxbm_desc-in-mtk_wed.patch,618624adf76eaa09474fba15820c63c1910bffd2,0,0,0,0
+Teltonika RUTX,100,752-09-v6.7-net-ethernet-mtk_wed-introduce-mtk_wed_buf-structure.patch,15dbaf0f6f7106f652eae8c22db3392dacdf0243,0,0,0,0
+Teltonika RUTX,101,752-10-v6.7-net-ethernet-mtk_wed-move-mem_region-array-out-of-mt.patch,98d782b1d0740922b263888200e1227854270084,0,0,0,0
+Teltonika RUTX,102,752-11-v6.7-net-ethernet-mtk_wed-make-memory-region-optional.patch,48b0d02049194d37997d66eb1a0fd7cb8314e44d,0,0,0,0
+Teltonika RUTX,103,752-13-v6.7-net-ethernet-mtk_wed-add-mtk_wed_soc_data-structure.patch,8ca733f3ed0203189912522feb609352939de95e,0,0,0,0
+Teltonika RUTX,104,752-14-v6.7-net-ethernet-mtk_wed-introduce-WED-support-for-MT798.patch,aa6542a7d8b03b0002ff5ea03399ac1c2efbfbeb,0,0,0,0
+Teltonika RUTX,105,752-15-v6.7-net-ethernet-mtk_wed-refactor-mtk_wed_check_wfdma_rx.patch,aa2f952b8ae27c5c532e193753a5c7b364c0b04d,0,0,0,0
+Teltonika RUTX,106,752-16-v6.7-net-ethernet-mtk_wed-introduce-partial-AMSDU-offload.patch,f2b972bc3f0d45682fe485b7744042329826f97a,0,0,0,0
+Teltonika RUTX,107,752-17-v6.7-net-ethernet-mtk_wed-introduce-hw_rro-support-for-MT.patch,20befcc620fe6c6a50c04d5e127755006d597913,0,0,0,0
+Teltonika RUTX,108,752-18-v6.7-net-ethernet-mtk_wed-debugfs-move-wed_v2-specific-re.patch,5ea43a444569a16c7111460ab66932a3541cd359,0,0,0,0
+Teltonika RUTX,109,752-19-v6.7-net-ethernet-mtk_wed-debugfs-add-WED-3.0-debugfs-ent.patch,9730c3042fcb5e38dabd1b693d42673dae20c62f,0,0,0,0
+Teltonika RUTX,110,752-20-v6.7-net-ethernet-mtk_wed-add-wed-3.0-reset-support.patch,7dad2102aecc849be851bf598a861f700aa2eac8,0,0,0,0
+Teltonika RUTX,111,752-21-v6.7-net-ethernet-mtk_wed-fix-firmware-loading-for-MT7986.patch,3b0795c5368b7b4fb1895e54413ccc4c4d3cbf89,0,0,0,0
+Teltonika RUTX,112,752-22-v6.7-net-ethernet-mtk_wed-remove-wo-pointer-in-wo_r32-wo_.patch,c1bb3f5b020f24254c10d24c498d02a78d7eb57d,0,0,0,0
+Teltonika RUTX,113,752-23-v6.8-net-ethernet-mtk_wed-rely-on-__dev_alloc_page-in-mtk.patch,7cbf6bd7328f5f1a4673380f8f41093829393ae3,0,0,0,0
+Teltonika RUTX,114,752-24-v6.8-net-ethernet-mtk_wed-add-support-for-devices-with-mo.patch,b08f3aaaddc304fe9981d56c8568f641690c8020,0,0,0,0
+Teltonika RUTX,115,752-25-v6.10-net-ethernet-mtk_eth_soc-handle-dma-buffer-size-soc-.patch,cebe6aeea5771d2bc3d3406e055076b96226ad99,0,0,0,0
+Teltonika RUTX,116,752-26-v6.10-net-ethernet-mtk_eth_soc-ppe-add-support-for-multipl.patch,bcaf2620d9cd04665ed46b4ea3e1cea7fb7e2f94,0,0,0,0
+Teltonika RUTX,117,752-27-v6.10-net-ethernet-mtk_eth_soc-ppe-prevent-ppe-update-for-.patch,0ef6cd88b1a80aec41b46631608e69122796b970,0,0,0,0
+Teltonika RUTX,118,752-28-v6.10-net-ethernet-mediatek-Allow-gaps-in-MAC-allocation.patch,494c1fd8eee86f4b1975fd67ad19a66df2cf1898,0,0,0,0
+Teltonika RUTX,119,752-29-v6.10-net-ethernet-mtk_ppe-Change-PPE-entries-number-to-16.patch,c6b332f3706b15e18abae502d50337846862fece,0,0,0,0
+Teltonika RUTX,120,752-30-v6.10-net-ethernet-mtk_eth_soc-implement-.-get-set-_pausep.patch,055690be43e144d0f25125875682fdea63195de5,0,0,0,0
+Teltonika RUTX,121,763-v6.10-net-dsa-introduce-dsa_phylink_to_port.patch,c8f06364e9362271fbc07a657c91bc19ae4244be,0,0,0,0
+Teltonika RUTX,122,764-v6.10-net-dsa-allow-DSA-switch-drivers-to-provide-their-ow.patch,7d5fe535be964e4d6f2c4d34389bafb835633896,0,0,0,0
+Teltonika RUTX,123,765-v7.2-pppoe-reload-header-pointer-after-dev_hard_header.patch,75c591e28fe3a9fe60e70a7b72769bd0c500f205,0,1,0,0
+Teltonika RUTX,124,766-v7.3-net-tun-bound-receive-headroom.patch,e7f245773ef9eba326995046cb02140c79c9eba0,0,0,0,0
+Teltonika RUTX,125,770-net-introduce-napi_is_scheduled-helper.patch,4eae770ef464ff3b9977250afe1045349477b46a,0,1,0,0
+Teltonika RUTX,126,790-01-v6.7-net-dsa-mt7530-Convert-to-platform-remove-callback-r.patch,95c6957596dcfe69e24363ac12fd9fc223fbcc5d,0,0,0,0
+Teltonika RUTX,127,790-02-v6.7-net-dsa-mt753x-remove-mt753x_phylink_pcs_link_up.patch,d99822a2e071019a98e34aadcc6bb7fefa928a7a,0,0,0,0
+Teltonika RUTX,128,790-03-v6.7-net-dsa-mt7530-replace-deprecated-strncpy-with-ethto.patch,2da610ea42068c4f5147b1764d00631c5e670178,0,0,0,0
+Teltonika RUTX,129,790-04-v6.9-net-dsa-mt7530-support-OF-based-registration-of-swit.patch,74f6c1129c0a2f6c1de875bca0ad1a24cd65b555,0,0,0,0
+Teltonika RUTX,130,790-05-v6.9-net-dsa-mt7530-always-trap-frames-to-active-CPU-port.patch,8fab36a4aa8198605f6ff7e290fd175fa0121cc4,0,0,0,0
+Teltonika RUTX,131,790-06-v6.9-net-dsa-mt7530-use-p5_interface_select-as-data-type-.patch,3956ae453e9f71f19c2ebaacbc00074de8427ef0,0,0,0,0
+Teltonika RUTX,132,790-07-v6.9-net-dsa-mt7530-store-port-5-SGMII-capability-of-MT75.patch,43730f8aaa78eb0666c38f7478959692b2d4376a,0,0,0,0
+Teltonika RUTX,133,790-08-v6.9-net-dsa-mt7530-improve-comments-regarding-switch-por.patch,3dddbbeee8b9a18e7d9f21541a48e7e0bc94134b,0,0,0,0
+Teltonika RUTX,134,790-09-v6.9-net-dsa-mt7530-improve-code-path-for-setting-up-port.patch,9d1b155d4af63293c5a3e02bc0ec2e6cf87a87f6,0,0,0,0
+Teltonika RUTX,135,790-10-v6.9-net-dsa-mt7530-do-not-set-priv-p5_interface-on-mt753.patch,0b021f07c655a3e2e60b872677c61ddd2c2cd357,0,0,0,0
+Teltonika RUTX,136,790-11-v6.9-net-dsa-mt7530-do-not-run-mt7530_setup_port5-if-port.patch,4f93d37e96e73a207a47c17f8f1bcee356561ccb,0,0,0,0
+Teltonika RUTX,137,790-12-v6.9-net-dsa-mt7530-empty-default-case-on-mt7530_setup_po.patch,c9a57e36a374dec315c0c5d9471594cfc91a8836,0,0,0,0
+Teltonika RUTX,138,790-13-v6.9-net-dsa-mt7530-move-XTAL-check-to-mt7530_setup.patch,8058257c537477843a53637e3bcb66c60bc7e794,0,0,0,0
+Teltonika RUTX,139,790-14-v6.9-net-dsa-mt7530-simplify-mt7530_pad_clk_setup.patch,75c90b9ad585b54af578117dbe629c75cf43d77c,0,0,0,0
+Teltonika RUTX,140,790-15-v6.9-net-dsa-mt7530-call-port-6-setup-from-mt7530_mac_con.patch,2180436abac0a9f258027e0ab9f1e8c1f4737382,0,0,0,0
+Teltonika RUTX,141,790-16-v6.9-net-dsa-mt7530-remove-pad_setup-function-pointer.patch,c7e2af8ca89617dcf6bf458988408ba67e61929b,0,0,0,0
+Teltonika RUTX,142,790-17-v6.9-net-dsa-mt7530-correct-port-capabilities-of-MT7988.patch,b833522deb5b42ea11eca867a911625bf81e969e,0,0,0,0
+Teltonika RUTX,143,790-18-v6.9-net-dsa-mt7530-do-not-clear-config-supported_interfa.patch,2b12c3bc71f013c986c521e0c847255a3f71f28a,0,0,0,0
+Teltonika RUTX,144,790-19-v6.9-net-dsa-mt7530-remove-.mac_port_config-for-MT7988-an.patch,f38c0e80e8089ce77678403dad6d447d3fb54f1b,0,0,0,0
+Teltonika RUTX,145,790-20-v6.9-net-dsa-mt7530-set-interrupt-register-only-for-MT753.patch,d6eaaaf1d5a167c349d4f782917463513ae8b014,0,0,0,0
+Teltonika RUTX,146,790-21-v6.9-net-dsa-mt7530-do-not-use-SW_PHY_RST-to-reset-MT7531.patch,95bf3caaa8c757510830f10d9a0e20b13dfcfdf1,0,0,0,0
+Teltonika RUTX,147,790-22-v6.9-net-dsa-mt7530-get-rid-of-useless-error-returns-on-p.patch,e037c9883e80af948ba6dfb95422e76b756e6dd1,0,0,0,0
+Teltonika RUTX,148,790-23-v6.9-net-dsa-mt7530-get-rid-of-priv-info-cpu_port_config.patch,eef308d787ec4fcf02e04e1d7375546ada7294e4,0,0,0,0
+Teltonika RUTX,149,790-24-v6.9-net-dsa-mt7530-get-rid-of-mt753x_mac_config.patch,47b77fca52941748e2fef396b4e589069efe545d,0,0,0,0
+Teltonika RUTX,150,790-25-v6.9-net-dsa-mt7530-put-initialising-PCS-devices-code-bac.patch,84b6430937f9bb90a91cc1fb12f06521801f4568,0,0,0,0
+Teltonika RUTX,151,790-26-v6.9-net-dsa-mt7530-sort-link-settings-ops-and-force-link.patch,7632a5a9f0ea528d5f7637ee61060205b9383fda,0,0,0,0
+Teltonika RUTX,152,790-27-v6.9-net-dsa-mt7530-simplify-link-operations.patch,51ccc6935141245baf50890444b5660288c2ac9e,0,0,0,0
+Teltonika RUTX,153,790-28-v6.9-net-dsa-mt7530-disable-LEDs-before-reset.patch,af39929dba1728632644683b3af3b011d7d8a062,0,0,0,0
+Teltonika RUTX,154,790-30-v6.9-net-dsa-mt7530-prevent-possible-incorrect-XTAL-frequ.patch,c2eb3a2801628c45cd5a68f3734d3d95339906c0,0,0,0,0
+Teltonika RUTX,155,790-33-v6.10-net-dsa-mt7530-provide-own-phylink-MAC-operations.patch,15d876d29c797d55925909289759eabee3b8ed7f,0,0,0,0
+Teltonika RUTX,156,790-36-v6.10-net-dsa-mt7530-mdio-read-PHY-address-of-switch-from-.patch,896bc9914b2680198c6142cf6679943c9032b336,0,0,0,0
+Teltonika RUTX,157,790-37-v6.10-net-dsa-mt7530-simplify-core-operations.patch,d9d70f1d4df032d28bab0773f675cd949ebfb161,0,0,0,0
+Teltonika RUTX,158,790-38-v6.10-net-dsa-mt7530-disable-EEE-abilities-on-failure-on-M.patch,44cf60cf1487a6f6a4599a82326a44422223b7cf,0,0,0,0
+Teltonika RUTX,159,790-39-v6.10-net-dsa-mt7530-refactor-MT7530_PMCR_P.patch,33f9fc182f696c43f2354ee64866e4265aad175f,0,0,0,0
+Teltonika RUTX,160,790-40-v6.10-net-dsa-mt7530-rename-p5_intf_sel-and-use-only-for-M.patch,a2c191c56e7ed9e2ea77c271f8cda85d3fc98488,0,0,0,0
+Teltonika RUTX,161,790-41-v6.10-net-dsa-mt7530-rename-mt753x_bpdu_port_fw-enum-to-mt.patch,948baf58d01ead01ff9882807f282fa4aa8668ec,0,0,0,0
+Teltonika RUTX,162,790-42-v6.10-net-dsa-mt7530-refactor-MT7530_MFC-and-MT7531_CFC-ad.patch,542c8c84ce00e0fb773fc7ae6f6c127ce834c314,0,0,0,0
+Teltonika RUTX,163,790-43-v6.10-net-dsa-mt7530-refactor-MT7530_HWTRAP-and-MT7530_MHW.patch,4b1e18bccd52270a04e9308f470afd583a1b16a7,0,0,0,0
+Teltonika RUTX,164,790-44-v6.10-net-dsa-mt7530-move-MT753X_MTRAP-operations-for-MT75.patch,f7802c02dbc6fb7137497bf658cb4a2e6e89b9f9,0,0,0,0
+Teltonika RUTX,165,790-45-v6.10-net-dsa-mt7530-return-mt7530_setup_mdio-mt7531_setup.patch,1e2b965c1c8f890766a3c8ab72c0f9c895ab2f54,0,0,0,0
+Teltonika RUTX,166,790-46-v6.10-net-dsa-mt7530-define-MAC-speed-capabilities-per-swi.patch,b7c2edf4c3416e4209a3c4e7b3e8ac3188494641,0,0,0,0
+Teltonika RUTX,167,790-47-v6.10-net-dsa-mt7530-get-rid-of-function-sanity-check.patch,8a933f0066cf370440adc419e4133f75e5269bb9,0,0,0,0
+Teltonika RUTX,168,790-48-v6.10-net-dsa-mt7530-refactor-MT7530_PMEEECR_P.patch,50616f0524eb92d66f9ab3452c737548eb509622,0,0,0,0
+Teltonika RUTX,169,790-49-v6.10-net-dsa-mt7530-get-rid-of-mac_port_validate-member-o.patch,d083708548baf9ec68fd384fe86c806e412750d6,0,0,0,0
+Teltonika RUTX,170,790-50-v6.10-net-dsa-mt7530-use-priv-ds-num_ports-instead-of-MT75.patch,4173bee9a0e85312148f82b62264dddc8e955689,0,0,0,0
+Teltonika RUTX,171,790-51-v6.10-net-dsa-mt7530-do-not-pass-port-variable-to-mt7531_r.patch,5d2a815ccee3a1f7f645ae3968f1c02580d2e467,0,0,0,0
+Teltonika RUTX,172,790-52-v6.10-net-dsa-mt7530-explain-exposing-MDIO-bus-of-MT7531AE.patch,c6bc25837ffa40ed6fa3b0421f6b9f8a2c852f8b,0,0,0,0
+Teltonika RUTX,173,790-53-v6.10-net-dsa-mt7530-do-not-set-MT7530_P5_DIS-when-PHY-.patch,cee3d01728bd23bfdf06575415fc004f65d1ab3b,0,0,0,0
+Teltonika RUTX,174,790-54-v6.10-796-net-dsa-mt7530-detect-PHY-muxing-when-PHY-is-defined.patch,d369c4e05ec9ad5a527b531eb5fb64db0ebc3945,0,0,0,0
+Teltonika RUTX,175,790-55-v6.11-net-dsa-mt7530-factor-out-bridge-join-leave-logic.patch,fdba021c177c4f41010c2c9703640274f0562489,0,0,0,0
+Teltonika RUTX,176,790-56-v6.11-net-dsa-mt7530-add-support-for-bridge-port-isolation.patch,2eb7859052ded2b14a3badfa1f9172249852381f,0,0,0,0
+Teltonika RUTX,177,795-v6.7-16-r8152-use-napi_gro_frags.patch,c2bd30a191823326e3c63da73307fd45677a68fa,0,0,0,0
+Teltonika RUTX,178,798-v6.10-net-phy-air_en8811h-Add-the-Airoha-EN8811H-PHY-drive.patch,5b627cf44975c2a29467a6965c1fb565118923e6,0,0,0,0
+Teltonika RUTX,179,798-v6.10-net-usb-qmi_wwan-Leverage-core-stats-allocator.patch,528e22e9a37da57bccadee1fcb5f43ee229e858b,0,0,0,0
+Teltonika RUTX,180,799-0-v6.10-net-phy-air_en8811h-fix-some-error-codes.patch,1bd0eefe77b51231d3f5a568a1f673c675a40be2,0,0,0,0
+Teltonika RUTX,181,799-1-v6.10-net-phy-air_en8811h-fix-led.patch,e4f49b569bd4757a957a7babc016f1567614021d,0,0,0,0
+Teltonika RUTX,182,799-net-qmi_wwan-add-eg060k-support.patch,5c9df24098a4a7efcfc0cc176a195c97f99ac906,0,0,0,0
+Teltonika RUTX,183,7990-net-sfp-add-helper-to-return-the-sfp-bus-name.patch,0d9b5cf44211707415d10ab5853d89bcb7ae8b93,0,0,0,0
+Teltonika RUTX,184,7991-net-ethtool-Allow-passing-a-phy-index-for-some-comma.patch,81ded08d1999ad243e9bbf691efdde1919ee9e4c,0,0,0,0
+Teltonika RUTX,185,7992-net-phy-introduce-ethernet-link-topology-representation.patch,ff195d930954fb61ca0e0eff81578ea73083ba69,0,2,0,0
+Teltonika RUTX,186,7993-ethtool-introduce-a-command-to-list-phys-on-an-interface.patch,7a8baa4a584c0e0bc42ae806680beeeb567ef444,0,0,0,0
+Teltonika RUTX,187,800-v6.9-0001-dt-bindings-leds-Add-FUNCTION-defines-for-per-band-W.patch,bf36e19fcc7c3752d0c64a0f06e4547fcad68dfd,0,0,0,0
+Teltonika RUTX,188,800-v6.9-0002-dt-bindings-leds-Add-LED_FUNCTION_WAN_ONLINE-for-Int.patch,eabb9bbe9ad54c7f2caf925013a7f8f7f0322b39,0,0,0,0
+Teltonika RUTX,189,816-v6.7-0001-nvmem-qfprom-Mark-core-clk-as-optional.patch,cb8572ffe1e4a33cae4e9cad50ed163eb85d4240,0,0,0,0
+Teltonika RUTX,190,816-v6.7-0003-nvmem-Use-device_get_match_data.patch,84c0293982459f589a53edb4d7b62e3bc32fc147,0,0,0,0
+Teltonika RUTX,191,816-v6.7-0004-Revert-nvmem-add-new-config-option.patch,dc4fbe6bfbf750d33bf6228c5e045ffce174c004,0,0,0,0
+Teltonika RUTX,192,817-v6.9-of-property-Make-no-port-node-found-output-a-debug.patch,bc4e5e743fe53c1f463969c25374cb0b4484700b,0,0,0,0
+Teltonika RUTX,193,818-v6.8-of-device-Export-of_device_make_bus_id.patch,95e1a7b5fc187963c390f9b23c0de8b8fcbe6508,0,0,0,0
+Teltonika RUTX,194,819-v6.8-0001-nvmem-Move-of_nvmem_layout_get_container-in-another-.patch,5ac18215bfa0ab018b890377fe9c9d66d7323c35,0,0,0,0
+Teltonika RUTX,195,819-v6.8-0005-nvmem-core-Rework-layouts-to-become-regular-devices.patch,6efed65d9b97b88f749c17af1de66cdb09601840,0,0,0,0
+Teltonika RUTX,196,819-v6.8-0006-nvmem-core-Expose-cells-through-sysfs.patch,45eb390cc51aae0bf64eddaa797c9448f02afc79,0,0,0,0
+Teltonika RUTX,197,819-v6.8-0008-nvmem-layouts-refactor-.add_cells-callback-arguments.patch,2df42183bc39bd33663f3ecd594c1a990a64281e,0,0,0,0
+Teltonika RUTX,198,819-v6.8-0009-nvmem-drop-nvmem_layout_get_match_data.patch,2a7909c57127c6a5bffef3ed3dbe8a5b26b2b3c1,0,0,0,0
+Teltonika RUTX,199,820-v6.9-0002-nvmem-mtk-efuse-Register-MediaTek-socinfo-driver-fro.patch,8e7c8233e224ffe8a4f92cb2318509ba3edeb180,0,0,0,0
+Teltonika RUTX,200,820-v6.9-0005-nvmem-mtk-efuse-Drop-NVMEM-device-name.patch,c67399cb13d076b7e9bb4f0a603634aea7327b26,0,0,0,0
+Teltonika RUTX,201,820-v6.9-0006-nvmem-core-make-nvmem_layout_bus_type-const.patch,506092e359418f801059e2b42d740108010a520e,0,0,0,0
+Teltonika RUTX,202,820-v6.9-0007-nvmem-core-Print-error-on-wrong-bits-DT-property.patch,17a47a12277c1ce73575b965dba04f9e9dfdfe0e,0,0,0,0
+Teltonika RUTX,203,821-v6.10-0001-nvmem-layouts-store-owner-from-modules-with-nvmem_la.patch,418d2c82b23eb5461a4760cb2148eb8f6d002cbe,0,0,0,0
+Teltonika RUTX,204,821-v6.10-0002-nvmem-layouts-onie-tlv-drop-driver-owner-initializat.patch,b483dd243b94b3cfdc0a680036041488b1831802,0,0,0,0
+Teltonika RUTX,205,821-v6.10-0003-nvmem-layouts-sl28vpd-drop-driver-owner-initializati.patch,472a65feca0c5408c23cc2356276901d3d92e349,0,0,0,0
+Teltonika RUTX,206,821-v6.10-0006-nvmem-core-switch-to-use-device_add_groups.patch,14baafc6b877b2229e020e238a3c16ddaa286f03,0,0,0,0
+Teltonika RUTX,207,822-v6.11-0001-nvmem-add-missing-MODULE_DESCRIPTION-macros.patch,ec3fb14d60e9c597b5cf913ca83f75c6cb43f640,0,0,0,0
+Teltonika RUTX,208,822-v6.11-0006-nvmem-core-add-single-sysfs-group.patch,eae06b24042da8686938049c4caf876ad2eee734,0,0,0,0
+Teltonika RUTX,209,822-v6.11-0007-nvmem-core-remove-global-nvmem_cells_group.patch,9ec523c3b01ac9ffc3e961b60a28547c08a6ca59,0,0,0,0
+Teltonika RUTX,210,822-v6.11-0008-nvmem-core-drop-unnecessary-range-checks-in-sysfs-ca.patch,22408e52953e284d7a0283f9984bfd70d2c8caa6,0,0,0,0
+Teltonika RUTX,211,822-v6.11-0009-nvmem-Use-sysfs_emit-for-type-attribute.patch,3159efbbe7e82f18ec099f8a8b4b588715e313c9,0,0,0,0
+Teltonika RUTX,212,822-v6.11-0010-nvmem-core-Implement-force_ro-sysfs-attribute.patch,28fb544a0432593ccbe537665101e56e0d4208e8,0,0,0,0
+Teltonika RUTX,213,823-v6.12-0003-nvmem-layouts-add-U-Boot-env-layout.patch,a3b23f009afa68240b517f7f46abc411bd37f4af,0,0,0,0
+Teltonika RUTX,214,833-v6.8-leds-core-Add-more-colors-from-DT-bindings-to-led_co.patch.patch,b71df6fa5726da72405e8d56b1fa091f912f042e,0,0,0,0
+Teltonika RUTX,215,834-v6.8-leds-trigger-netdev-Extend-speeds-up-to-10G.patch,4571d7d2bf53dc6892af67a386102619639014a1,0,0,0,0
+Teltonika RUTX,216,835-v6.9-net-phy-add-support-for-PHY-LEDs-polarity-modes.patch,af3aab53792ee54f2103fb095eaff2b7ce22b08d,0,0,0,0
+Teltonika RUTX,217,841-v6.13-net-phy-support-active-high-property-for-PHY-LEDs.patch,2929af36c7853c849c87a2afb4e7ff54ab98087b,0,0,0,0
+Teltonika RUTX,218,850-v6.8-bus-mhi-host-Add-a-separate-timeout-parameter-for-wa.patch,ddde0118e8b392cf4a5ce7a489128467d7a761ec,0,0,0,0
+Teltonika RUTX,219,851-v6.8-bus-mhi-host-pci_generic-Add-SDX75-based-modem-suppo.patch,6a09e61974944a23fb148d1f39edcc7d7889920b,0,0,0,0
+Teltonika RUTX,220,852-stable-bus-mhi-host-pci_generic-constify-modem_telit_fn980_.patch,e6df7895cea3831f06d5bc7ab7bed8cb3e54b3a8,0,0,0,0
+Teltonika RUTX,221,853-v6.10-bus-mhi-host-Add-mhi_power_down_keep_dev-API-to-supp.patch,424eb2957b84300ab131e9c6fffb601b70f6901d,0,0,0,0
+Teltonika RUTX,222,870-v6.7-01-PCI-dwc-Add-host_post_init-callback.patch,d70c65225efbcc6530b4b0b6bffd4d1ca36baa5f,0,0,0,0
+Teltonika RUTX,223,870-v6.7-02-PCI-qcom-Enable-ASPM-for-platforms-supporting-1.9.0-.patch,7fdede52f49661990fa7665d8a938ba135ce2a6f,0,0,0,0
+Teltonika RUTX,224,872-v6.14-rc6-add-TI-TUSB8020B-hub-support.patch,d7fb7cac5db14ac5bbbc62dc8b32e7345a8ca941,0,0,0,0
+Teltonika RUTX,225,880-v6.14-gpio-regmap-Use-generic-request-free-ops.patch,d696acfea4d6d6d04c1f416cacc3ea841ae04016,0,0,0,0
+Teltonika RUTX,226,894-v6.8-net-ethtool-implement-ethtool_puts.patch,89ec6a181da70ca81f9dbc42bd6e4861d20533a0,0,0,0,0
+Teltonika RUTX,227,895-01-v6.8-net-phy-add-possible-interfaces.patch,e11ed602a79b958eed963aaa9c3445d869895312,0,0,0,0
+Teltonika RUTX,228,895-02-v6.8-net-phylink-use-for_each_set_bit.patch,397780f7fdf73ad6c74cddccf12fec2994bb67bc,0,0,0,0
+Teltonika RUTX,229,895-03-v6.8-net-phylink-split-out-per-interface-validation.patch,33f64e81c20f4a24f3f612a14b6cebd51764e927,0,0,0,0
+Teltonika RUTX,230,895-04-v6.8-net-phylink-pass-PHY-into-phylink_validate_one.patch,e3915f06091c859dbb89a2913b12b66b290a5c40,0,0,0,0
+Teltonika RUTX,231,895-05-v6.8-net-phylink-pass-PHY-into-phylink_validate_mask.patch,5f66869ef374ccbc899c57b74c303d9ab5496f08,0,0,0,0
+Teltonika RUTX,232,895-06-v6.8-net-phylink-split-out-PHY-validation-from-phylink_br.patch,e29503398e0d6a6553414a60c0e51d9e55df320b,0,0,0,0
+Teltonika RUTX,233,895-07-v6.8-net-phylink-use-the-PHY-s-possible_interfaces-if-pop.patch,86ed7a868ecdaf0c82a0e745838a35358c055d4a,0,0,0,0
+Teltonika RUTX,234,897-01-v6.9-net-phy-qcom-qca808x-add-helper-for-checking-for-1G-.patch,a11e8049581e0c3713b558829228fa1248defdb5,0,0,0,0
+Teltonika RUTX,235,897-02-v6.9-net-phy-qcom-qca808x-fill-in-possible_interfaces.patch,c162fc734812eaa2527b4d30a15bd268822b55df,0,0,0,0
+Teltonika RUTX,236,898-v6.7-mtd-spinand-winbond-add-support-for-serial-NAND-flash.patch,b5aeaef83572a8b4ec37e5748fe193c211ea7ccf,0,0,0,0
+Teltonika RUTX,237,899-v6.9-mtd-spinand-winbond-add-W25N04KV.patch,3e5d918c61e71074f9e49c17dbe24c6124dd3129,0,0,0,0
+Teltonika RUTX,238,900-v6.11-net-free_netdev-exit-earlier-if-dummy.patch,249657699e456c540a2a07f76bac42bd85c8504f,0,1,0,0
+Teltonika RUTX,239,901-v6.12-conmakehash-remove-non-portable-comment-header.patch,86d3492cbdfb3329f0f5b0ad79c9a33be7d9c0d8,0,0,0,0
+Teltonika RUTX,240,902-xfrm-esp-avoid-in-place-decrypt-on-shared-skb-frags.patch,0deae34bdc75e5f59609a6b969cef0deb076eac1,0,2,0,0
+Teltonika RUTX,241,903-ptrace-saner-get_dumpable-logic.patch,d7c2601c1024be0b784cb6d625d4f1f47861af12,0,0,0,0
+Teltonika RUTX,242,904-CVE-2026-43503.patch,6940ddd7d2922590391f3839a319501aa0f83908,0,2,0,0
+Teltonika RUTX,243,905-v6.16-of-reserved_mem-Add-functions-to-parse-memory-region.patch,bbede1746d49373301917fb25a68df10b3768ab9,0,0,0,0
+Teltonika RUTX,244,100-compiler.h-only-include-asm-rwonce.h-for-kernel-code.patch,e32735e6b4a2165de52c3411f1d0387f62c1e03d,0,0,0,0
+Teltonika RUTX,245,102-MIPS-only-process-negative-stack-offsets-on-stack-tr.patch,d79d03defb3ad4c987fe04c7aa81a2b8f65f314e,0,0,0,0
+Teltonika RUTX,246,103-kbuild-export-SUBARCH.patch,ea7a25d8a0c28406aa5d708c4a8d2a92a5ad7efd,0,0,0,0
+Teltonika RUTX,247,120-Fix-alloc_node_mem_map-with-ARCH_PFN_OFFSET-calcu.patch,099b07ef7aff0de38b3039baf5390fd7f112bc49,0,0,0,0
+Teltonika RUTX,248,140-jffs2-use-.rename2-and-add-RENAME_WHITEOUT-support.patch,b82f3d80129e02c3acd1d374e75be2a26efd0407,0,0,0,0
+Teltonika RUTX,249,141-jffs2-add-RENAME_EXCHANGE-support.patch,c3a528ec9026aa8bde34ed7af9b564d82aeb4823,0,0,0,0
+Teltonika RUTX,250,142-jffs2-add-splice-ops.patch,ea57158cc22ea97db094676d38f08b3eca1d4dd7,0,0,0,0
+Teltonika RUTX,251,150-bridge_allow_receiption_on_disabled_port.patch,d8fd9cdf42dce12096fdb8eee02e174781490de7,0,0,0,0
+Teltonika RUTX,252,151-net-bridge-do-not-send-arp-replies-if-src-and-target.patch,3abeacaffb863844c45398845a4c2e46ed40d13a,0,0,0,0
+Teltonika RUTX,253,203-kallsyms_uncompressed.patch,b3499fa000c4ed6d151620dd139046ae760be393,0,0,0,0
+Teltonika RUTX,254,205-backtrace_module_info.patch,34018e2c2f7420a3717cf0037bf27b848aa6b651,0,0,0,0
+Teltonika RUTX,255,240-remove-unsane-filenames-from-deps_initramfs-list.patch,9e78284ecf707bc2d03cfadcc7b0ef281588d9c2,0,0,0,0
+Teltonika RUTX,256,300-mips_expose_boot_raw.patch,ebeeb7bae703a735baf2bc8a2a63e1dfaab05f68,0,0,0,0
+Teltonika RUTX,257,301-MIPS-Add-barriers-between-dcache-icache-flushes.patch,b3cb5f0cde050255fcdd83aaa66c924993dd2c01,0,0,0,0
+Teltonika RUTX,258,302-mips_no_branch_likely.patch,669aa8143ac3a2d209de4260b535d83c830d6488,0,0,0,0
+Teltonika RUTX,259,305-mips_module_reloc.patch,6d13574b667bff05f6eb0c5a38d07b32ea6ddd51,0,0,0,0
+Teltonika RUTX,260,308-mips32r2_tune.patch,b12058053b1d63a8e436f63cdc1a733802a057c3,0,0,0,0
+Teltonika RUTX,261,310-arm_module_unresolved_weak_sym.patch,54cc9ba64767d87c89d931b70b88320db25d5e23,0,0,0,0
+Teltonika RUTX,262,330-MIPS-kexec-Accept-command-line-parameters-from-users.patch,3f553b28b34be7a292ccee52039609a777198cf8,0,0,0,0
+Teltonika RUTX,263,350-mips-kernel-fix-detect_memory_region-function.patch,3bf7ae98bf35f2cdf4483434aada998ee51ac888,0,0,0,0
+Teltonika RUTX,264,400-mtd-mtdsplit-support.patch,bd1c3a123f0f0d58619fa8dd6809ad18700cff62,0,0,0,0
+Teltonika RUTX,265,401-mtd-don-t-register-NVMEM-devices-for-partitions-with.patch,54a02d8ecd95d3a6f3934526ec5ab1a8b24b8518,0,0,0,0
+Teltonika RUTX,266,402-mtd-spi-nor-write-support-for-minor-aligned-partitions.patch,74fbc691ffe3c5c747c74f389971625214fe8361,0,0,0,0
+Teltonika RUTX,267,410-mtd-spinand-set-bitflip_threshold-to-75-of-ECC-strength.patch,814b50e19c84c825a2205ec448c668fdc452425b,0,0,0,0
+Teltonika RUTX,268,420-mtd-redboot_space.patch,5518ea71dd51f9d9c908e750cccd816ce8778027,0,0,0,0
+Teltonika RUTX,269,430-mtd-add-myloader-partition-parser.patch,35e80d6dcc95b53d56a48edc3f11e0c780649479,0,0,0,0
+Teltonika RUTX,270,450-dt-bindings-block-add-basic-bindings-for-block-devic.patch,9089ce6440e103651e22f03c02067f0177dc36bf,0,0,0,0
+Teltonika RUTX,271,451-block-partitions-populate-fwnode.patch,35b908ca6d6c31485ca3da42b95024a5a1538ff0,0,0,0,0
+Teltonika RUTX,272,452-block-add-support-for-notifications.patch,667852e38794af4aa7b76585a506bf530edf16c6,0,0,0,0
+Teltonika RUTX,273,453-block-add-new-genhd-flag-GENHD_FL_NVMEM.patch,79abcd0e6bfef04f94de22fe825fe8124ae687f8,0,0,0,0
+Teltonika RUTX,274,454-nvmem-implement-block-NVMEM-provider.patch,3c08f6dd84b485d40e1cf886c14557d96922aad6,0,0,0,0
+Teltonika RUTX,275,455-dt-bindings-mmc-mmc-card-add-block-device-nodes.patch,74e6c821ba645823bbf130f02f2b40724b37682e,0,0,0,0
+Teltonika RUTX,276,456-mmc-core-set-card-fwnode_handle.patch,323c208e7327b7796530beb4c8713162c1691ce6,0,0,0,0
+Teltonika RUTX,277,457-mmc-block-set-fwnode-of-disk-devices.patch,66f35156218e0f45d8ce7946194a530fff32e07f,0,0,0,0
+Teltonika RUTX,278,458-mmc-block-set-GENHD_FL_NVMEM.patch,7f9c512e457063cde79d03abaa97ac94feac0aee,0,0,0,0
+Teltonika RUTX,279,460-mtd-cfi_cmdset_0002-no-erase_suspend.patch,2435133fa0b0e9f2ba1e8935910ab3e089617786,0,0,0,0
+Teltonika RUTX,280,461-mtd-cfi_cmdset_0002-add-buffer-write-cmd-timeout.patch,059d9673dcb80e6da613053a07d3f80c269b0add,0,0,0,0
+Teltonika RUTX,281,465-m25p80-mx-disable-software-protection.patch,09a508b29e836f198f3f176af32259e360ac2381,0,0,0,0
+Teltonika RUTX,282,476-mtd-spi-nor-add-eon-en25q128.patch,303e488433a07a36013f46d300e68e8e9138395f,0,0,0,0
+Teltonika RUTX,283,477-mtd-spi-nor-add-eon-en25qx128a.patch,6740d1d7beb9f7b6463829d5bf1440ef6bd7f280,0,0,0,0
+Teltonika RUTX,284,479-mtd-spi-nor-add-xtx-xt25f128b.patch,945f5baf1061c0fae038ecc5dd4719dd4c685a77,0,0,0,0
+Teltonika RUTX,285,481-mtd-spi-nor-add-support-for-Gigadevice-GD25D05.patch,3fdd354e6b265acca5cdbb700c4c4cc15c3bdac0,0,0,0,0
+Teltonika RUTX,286,482-mtd-spi-nor-add-gd25q512.patch,ddd3405ae71dd9103925bf6d975a8372f5272dd7,0,0,0,0
+Teltonika RUTX,287,484-mtd-spi-nor-add-esmt-f25l16pa.patch,d5ebe20309737601278a02e9a88b44ad7e5e1115,0,0,0,0
+Teltonika RUTX,288,485-mtd-spi-nor-add-xmc-xm25qh128c.patch,e8583cc2571abc5f031833cc391b81fe8efd727b,0,0,0,0
+Teltonika RUTX,289,486-mtd-export-nand-model.patch,df591f8a0d304fd7c03346577e7decb4b16fc0ec,0,0,0,0
+Teltonika RUTX,290,487-mtd-spinand-Add-support-for-Etron-EM73D044VCx.patch,233122d7d413fbc875c260fdac4fe55cf8063bc3,0,0,0,0
+Teltonika RUTX,291,488-mtd-spi-nor-add-xmc-xm25qh64c.patch,e1e4f25e1192bc5407f21493b18f6721521cde0a,0,0,0,0
+Teltonika RUTX,292,489-mtd-spinand-winbond-add-support-for-W25N01KV.patch,b72e28a3dd1168b5fc08bcc67b5e2f6ad2ef43a9,0,0,0,0
+Teltonika RUTX,293,490-ubi-auto-attach-mtd-device-named-ubi-or-data-on-boot.patch,defde3f4269c210693f48b8fa85a1f4aa7f6ff0f,0,0,0,0
+Teltonika RUTX,294,491-ubi-auto-create-ubiblock-device-for-rootfs.patch,0b607faa5e774af39218188d650205c29f8fcc9e,0,0,0,0
+Teltonika RUTX,295,492-try-auto-mounting-ubi0-rootfs-in-init-do_mounts.c.patch,297789e5396b3e61cd41c783085389038a0cf99c,0,0,0,0
+Teltonika RUTX,296,493-ubi-set-ROOT_DEV-to-ubiblock-rootfs-if-unset.patch,367bf6598e2a997052420fbd83c6e6a7228e6ec9,0,0,0,0
+Teltonika RUTX,297,494-mtd-ubi-add-EOF-marker-support.patch,fc481462212cea54a57001c69b9040b52952d5f2,0,0,0,0
+Teltonika RUTX,298,496-dt-bindings-add-bindings-for-mtd-concat-devices.patch,01f3b9ec2da0ce13bee19df7cc57cf280a058c22,0,0,0,0
+Teltonika RUTX,299,497-mtd-mtdconcat-add-dt-driver-for-concat-devices.patch,e0cbc4508b0607433cd9a6f4c0a586122787b067,0,0,0,0
+Teltonika RUTX,300,498-mtd-spi-nor-locking-support-for-MX25L6405D.patch,1a4d5a766f2281c00e69cbeabc726bf26058ec6d,0,0,0,0
+Teltonika RUTX,301,499-add-sysfs-mnf-support.patch,a7e2c4c9c3336ffcb643f8348063e34f005752d3,0,0,0,0
+Teltonika RUTX,302,499-mtd-spi-nor-disable-16-bit-sr-for-macronix.patch,ea580a90a00a7dc7a1f5ba258234448ab0527ed7,0,0,0,0
+Teltonika RUTX,303,500-fs_cdrom_dependencies.patch,7c143584a4fb7aead5fb0f0475e6a7f7a8029097,0,0,0,0
+Teltonika RUTX,304,510-block-add-uImage.FIT-subimage-block-driver.patch,90162457f77ae295d3c83ed22c09432540692590,0,0,0,0
+Teltonika RUTX,305,511-init-bypass-device-lookup-for-dev-fit-rootfs.patch,b2b7f5eb0c32cc5468448fc2bfb640c9901b10f0,0,0,0,0
+Teltonika RUTX,306,530-jffs2_make_lzma_available.patch,aedbf9a808febe76295b5c71861ab27c2116266f,0,0,0,0
+Teltonika RUTX,307,532-jffs2_eofdetect.patch,88bb14a02a6afac48ec8a70f4c855a16b54e4108,0,0,0,0
+Teltonika RUTX,308,540-jffs2-garbage-collecting-errors-fix.patch,59701a1477e96aaecee2e6e133856f3fd117dad2,0,0,0,0
+Teltonika RUTX,309,545-jffs2-fix-whiteout-inode-leak.patch,68ce460f22d5d158538cec054e1b306af4770de9,0,0,0,0
+Teltonika RUTX,310,600-netfilter_conntrack_flush.patch,52e97e46efd320da9301ef8d12007f9fde05c3e2,0,0,0,0
+Teltonika RUTX,311,610-netfilter_match_bypass_default_checks.patch,fd22200a8484049cdd82636bb78cdb1d9caad9cc,0,0,0,0
+Teltonika RUTX,312,611-netfilter_match_bypass_default_table.patch,9f0efe4ec417ccb3006d39f73d0e2b64ba41d733,0,0,0,0
+Teltonika RUTX,313,612-netfilter_match_reduce_memory_access.patch,7f291fc0083bc8dcad2815837eb434f5423527e7,0,0,0,0
+Teltonika RUTX,314,630-packet_socket_type.patch,74acb54851a56d01437f3ac9325014c6d7769e76,0,0,0,0
+Teltonika RUTX,315,640-net-bridge-fix-switchdev-host-mdb-entry-updates.patch,8271e062ff0be2570db4bd9ab80b2e69464e39dc,0,1,0,0
+Teltonika RUTX,316,641-net-bridge-switchdev-Don-t-drop-packets-between-port.patch,531e1c99c65368fc730082808c5c13ff627fb056,0,0,0,0
+Teltonika RUTX,317,655-increase_skb_pad.patch,2c4399bb4d8acd306912272011d8f53da13ecd3b,0,0,0,0
+Teltonika RUTX,318,666-Add-support-for-MAP-E-FMRs-mesh-mode.patch,f8c4c99dfc4caad13a6e1b1b70f739b5b27eec6a,0,0,0,0
+Teltonika RUTX,319,670-ipv6-allow-rejecting-with-source-address-failed-policy.patch,6f34a5e51f60c34e591fc69aba7eafcfa40760cd,0,0,0,0
+Teltonika RUTX,320,671-net-provide-defines-for-_POLICY_FAILED-until-all-cod.patch,94416a5d70e536e505e03660dfb2327eb91171d9,0,0,0,0
+Teltonika RUTX,321,680-NET-skip-GRO-for-foreign-MAC-addresses.patch,c2704b1e8e37620c2da83a7e7837af7749f6b481,0,5,0,0
+Teltonika RUTX,322,683-of_net-add-mac-address-to-of-tree.patch,0fb02dbb67382ff622d0e9026a20023f06c18aa4,0,0,0,0
+Teltonika RUTX,323,690-net-bridge-br_vlan-fix-dsa-foreign-setup-skipping-vlan.patch,0923641805dea4210e8ba135dd56152c207674f6,0,0,0,0
+Teltonika RUTX,324,700-netfilter-nft_flow_offload-handle-netdevice-events-f.patch,bd9c484b5b5b3675a1729fc0b63e18d7e2b88c54,0,0,0,0
+Teltonika RUTX,325,701-netfilter-nf_tables-ignore-EOPNOTSUPP-on-flowtable-d.patch,642afec742c9427261cc702bec9e6755c44048b0,0,0,0,0
+Teltonika RUTX,326,702-net-ethernet-mtk_eth_soc-enable-threaded-NAPI.patch,021ed9fa73173a087c7e6e4afc965eae702e4f0a,0,0,0,0
+Teltonika RUTX,327,703-phy-add-detach-callback-to-struct-phy_driver.patch,881867791d1ded0e56bf0419fe3ac6b637523fd2,0,0,0,0
+Teltonika RUTX,328,704-netfilter-nf_tables-fix-bidirectional-offload-regres.patch,3b0df90eefb1b04e43281e4281ab86efc78931fe,0,0,0,0
+Teltonika RUTX,329,705-net-dsa-tag_mtk-add-padding-for-tx-packets.patch,f7e4e777732a81f3950e403ed7bf939fb2fc5322,0,0,0,0
+Teltonika RUTX,330,706-net-phy-populate-host_interfaces-when-attaching-PHY.patch,78e0049f05243fe7512301ca4a134184ef5d4e96,0,0,0,0
+Teltonika RUTX,331,710-bridge-add-knob-for-filtering-rx-tx-BPDU-pack.patch,ec95230ba58b4e5defdbd6114dcb6c7d8d40827b,0,0,0,0
+Teltonika RUTX,332,711-01-net-dsa-qca8k-implement-lag_fdb_add-del-ops.patch,3197aea0914b36d034229d293137c166e1eb3210,0,0,0,0
+Teltonika RUTX,333,711-02-net-dsa-qca8k-enable-flooding-to-both-CPU-port.patch,b1d9f84cfe553c93d75da986b3986f7eda0d191a,0,0,0,0
+Teltonika RUTX,334,711-03-net-dsa-qca8k-add-support-for-port_change_master.patch,9b553e77cde569b9914b1d295cbbd7669e7d006f,0,0,0,0
+Teltonika RUTX,335,712-net-dsa-qca8k-enable-assisted-learning-on-CPU-port.patch,18afa1c0725170d7e31668865bd400dc2448c18b,0,0,0,0
+Teltonika RUTX,336,713-03-arm64-dts-qcom-ipq8074-add-clock-frequency-to-MDIO-n.patch,74cce9838184e507f54321f506cdabd725f4ec7b,0,0,0,0
+Teltonika RUTX,337,731-net-permit-ieee80211_ptr-even-with-no-CFG82111-suppo.patch,1a30ee771ed1051922f914087c90590267008d90,0,0,0,0
+Teltonika RUTX,338,732-00-net-ethernet-mtk_eth_soc-compile-out-netsys-v2-code-.patch,ec6ed6e035d0ed9bfe520b06aba8954ee9a40e2f,0,0,0,0
+Teltonika RUTX,339,732-01-net-ethernet-mtk_eth_soc-work-around-issue-with-send.patch,c4f78631bb9ee043ce0fa0650064d8a36bc20e0b,0,0,0,0
+Teltonika RUTX,340,732-02-net-ethernet-mtk_eth_soc-set-NETIF_F_ALL_TSO.patch,bd7a1b96f2a2436cb8ffd0a8d230fbc1d1cb20b1,0,0,0,0
+Teltonika RUTX,341,733-01-net-ethernet-mtk_eth_soc-use-napi_build_skb.patch,dcf33bd4195be659fcd18cb1c9ff3c12bfce2d79,0,0,0,0
+Teltonika RUTX,342,734-net-ethernet-mediatek-enlarge-DMA-reserve-buffer.patch,8f2f9d3951fc3e3eb4ad21bfb6e1cf8c7ef8fb7b,0,0,0,0
+Teltonika RUTX,343,735-net-ethernet-mtk_eth_soc-fix-memory-corruption-durin.patch,5d7902b1cf796ab0cb568b4074f9b588bd2539fa,0,0,0,0
+Teltonika RUTX,344,736-net-ethernet-mtk_wed-fix-path-of-MT7988-WO-firmware.patch,c82f3512c6282b7706dc242e1d63551d2e231a18,0,0,0,0
+Teltonika RUTX,345,737-net-ethernet-mtk_eth_soc-add-paths-and-SerDes-modes-.patch,e7bba18a4674b9f55f25fdb4d05185246837af84,0,0,0,0
+Teltonika RUTX,346,738-01-net-ethernet-mtk_eth_soc-reduce-rx-ring-size-for-older.patch,8e8af0e3572970d4d1a270bd3b71d76614d00cea,0,0,0,0
+Teltonika RUTX,347,738-02-net-ethernet-mtk_eth_soc-do-not-enable-page-pool-sta.patch,953f9c42c2e66d9a77ab8c21a76fef23e326cd47,0,0,0,0
+Teltonika RUTX,348,739-01-dt-bindings-phy-mediatek-xfi-tphy-add-new-bindings.patch,1f1c40b1d915894aa8e06962e5952e70ba11ceff,0,0,0,0
+Teltonika RUTX,349,739-02-phy-add-driver-for-MediaTek-XFI-T-PHY.patch,1aa36fcd3dc4f0cccfa29fadfc8f582bc89b8464,0,0,0,0
+Teltonika RUTX,350,739-03-net-pcs-pcs-mtk-lynxi-add-platform-driver-for-MT7988.patch,b67c8a0ea0b8061b5047fb5480674cef12044ec5,0,0,0,0
+Teltonika RUTX,351,739-04-dt-bindings-net-pcs-add-bindings-for-MediaTek-USXGMI.patch,215bd2ca2ef4158fa0c52e1f350d0611f846e4b0,0,0,0,0
+Teltonika RUTX,352,739-05-net-pcs-add-driver-for-MediaTek-USXGMII-PCS.patch,4dbe1a99488c47bcdcf8dc4c68a5404e29f923e2,0,0,0,0
+Teltonika RUTX,353,771-rmnetv5_extension.patch,7a6894cc60a77560d435df3a2188692846bdc9bb,0,0,0,0
+Teltonika RUTX,354,790-bus-mhi-core-add-SBL-state-callback.patch,80d130611583ebe7453764b4a9346ac4ab1ce370,0,0,0,0
+Teltonika RUTX,355,801-gpio-gpio-cascade-add-generic-GPIO-cascade.patch,001be8183857f02c93905f6a6ce77d9d9fa8983e,0,0,0,0
+Teltonika RUTX,356,801-wl_exports.patch,5fdb684ca0bc2eecd4ab4c6949c97b758bd3ac1d,0,1,0,0
+Teltonika RUTX,357,802-OPP-Provide-old-opp-to-config_clks-on-_set_opp.patch,3da2aed0dfca68f8e2996bcdfe62e7ca1a0d47f1,0,0,0,0
+Teltonika RUTX,358,802-nvmem-u-boot-env-align-endianness-of-crc32-values.patch,29fe668f8de98aae010f2f586163e69832e0b0c7,0,0,0,0
+Teltonika RUTX,359,804-nvmem-core-support-mac-base-fixed-layout-cells.patch,3b7e38d635384400f039a558dc6262341ad25250,0,0,0,0
+Teltonika RUTX,360,810-pci_disable_common_quirks.patch,cd624c99843c903bfc54efa4f98d8cfd738293c6,0,0,0,0
+Teltonika RUTX,361,811-pci_disable_usb_common_quirks.patch,7ac5347031fa580e27c33bd443d7e5b5dec82a15,0,0,0,0
+Teltonika RUTX,362,834-ledtrig-libata.patch,3ff16fff4b7c75bb6eddb37635c1330219c1a488,0,0,0,0
+Teltonika RUTX,363,852-gpiolib_add_parsing_from_dts.patch,fd38f8ee9e7916d84780e7f5b74b9177ea2f6980,0,0,0,0
+Teltonika RUTX,364,880-01-dt-bindings-leds-add-LED_FUNCTION_MOBILE-for-mobile-.patch,3321b03f28722d895bde80de6ae743cafd639bc9,0,0,0,0
+Teltonika RUTX,365,880-02-dt-bindings-leds-add-LED_FUNCTION_SPEED_-for-link-sp.patch,ab27cd33997bf86f470e9335cbef7ff908be3cea,0,0,0,0
+Teltonika RUTX,366,890-usb-serial-add-support-for-CH348.patch,028ecf41f7e50a11ef94fd31b55b8cc3e6097b3c,0,0,0,0
+Teltonika RUTX,367,900-net-ag71xx-fix-qca9530-and-qca9550-mdio-probe.patch,f2c197d4f1e24e064329b0fbdb7d5ac06532e8df,0,0,0,0
+Teltonika RUTX,368,920-mangle_bootargs.patch,af3653d676b1adf432e48acaf4e87fe61a9f9b1b,0,0,0,0
+Teltonika RUTX,369,980-tools-thermal-tmon-Fix-compilation-warning-for-wrong.patch,6a0a19987fad6b08797578dae5fa7da5a4d65904,0,0,0,0
+Teltonika RUTX,370,995-add-TLA202X-adc-support.patch,46cae467f59d5eb8e09aafe90a7d24dedce72c53,0,0,0,0
+Teltonika RUTX,371,995-add-ch343-usb-serial-support.patch,b6126510bbfe7f4e0d4d0ed8140c447d8085c53c,0,0,0,0
+Teltonika RUTX,372,996-mtd-nand-add-W25N02KV-support.patch,7ef3cb79ce32e15ee52ecb59154cc1cf1d5f27e4,0,0,0,0
+Teltonika RUTX,373,997-add-4b-address-nor-support.patch,3d4deea37331ef85d634bab523c1982d325836d4,0,0,0,0
+Teltonika RUTX,374,998-remove-mtdblock-warn.patch,61a98fb967c307664016ded6593b5118c7a3cbbf,0,0,0,0
+Teltonika RUTX,375,200-tools_portability.patch,b8fd3b73af5944d18d9ab1d78cf423be45dcaf7e,0,0,0,0
+Teltonika RUTX,376,201-enable-segv-logs-in-arm-kernel-traps.patch,078caeab853054b018c7b89e69e6a9700afd694d,0,0,0,0
+Teltonika RUTX,377,201-flatten-module-installation.patch,6ab664e3a9b1be493fde0ce95d25308857d86600,0,0,0,0
+Teltonika RUTX,378,202-supress-spurious-orphan-warning-for-bad-blocks-inode.patch,ae8c3667f34ef2459ab99afec86682c5ced031ac,0,0,0,0
+Teltonika RUTX,379,204-module_strip.patch,133f47368410196dd08f62735348e7d55ab8f724,0,0,0,0
+Teltonika RUTX,380,205-kconfig-abort-configuration-on-unset-symbol.patch,df18507041f7bed876ea09019667ca5fe3cf26e6,0,0,0,0
+Teltonika RUTX,381,210-darwin_scripts_include.patch,b94554ffcee86d985081718a9c28c08a45d6916a,0,0,0,0
+Teltonika RUTX,382,211-darwin-uuid-typedef-clash.patch,c0e0b24e3cab1722b7729bed61301ac181fa5c72,0,0,0,0
+Teltonika RUTX,383,214-spidev_h_portability.patch,db754a29033c06edfc2773c2caac51804f06fc10,0,0,0,0
+Teltonika RUTX,384,220-arm-gc_sections.patch,eb49704ff7b4424e64bb9a67002a686607db5f88,0,0,0,0
+Teltonika RUTX,385,230-openwrt_lzma_options.patch,ca70da7e31e62cba6400fac83ed8b0245403bf40,0,0,0,0
+Teltonika RUTX,386,249-udp-tunnel-selection.patch,851c4f814c97740e786809c37cc1d7ba17110a27,0,0,0,0
+Teltonika RUTX,387,250-netfilter_depends.patch,43faa9959edf4a1e5b2f7c91b18d82cbeadce712,0,0,0,0
+Teltonika RUTX,388,251-kconfig.patch,ee29204bd1e09a0d58f98ce36adb8f90eb796b89,0,0,0,0
+Teltonika RUTX,389,253-ksmbd-config.patch,3d642e2b65e57339dc531faf5bb2e256f10ea827,0,0,0,0
+Teltonika RUTX,390,259-regmap_dynamic.patch,4ba2acab125837097fde4da00517bb807d31c3e4,0,0,0,0
+Teltonika RUTX,391,260-crypto_test_dependencies.patch,6221d0f8688dff1ccdbb1e343335129d5a350cda,0,0,0,0
+Teltonika RUTX,392,261-lib-arc4-unhide.patch,af1d2862088ce9cd717c0a23a285b892b710fdb1,0,0,0,0
+Teltonika RUTX,393,280-rfkill-stubs.patch,7a650d132eb3aec49136b735b30651b371d85f4b,0,0,0,0
+Teltonika RUTX,394,300-MIPS-r4k_cache-use-more-efficient-cache-blast.patch,f21f200136f00b13b514f1b5ff079f079ee10530,0,0,0,0
+Teltonika RUTX,395,402-mtd-blktrans-call-add-disks-after-mtd-device.patch,4a02d0bd9a172e3d8243ea04a3fb981397290651,0,0,0,0
+Teltonika RUTX,396,420-mtd-support-OpenWrt-s-MTD_ROOTFS_ROOT_DEV.patch,77f2b6a960b11280129b93247537e8508ffcca09,0,0,0,0
+Teltonika RUTX,397,421-drivers-mtd-parsers-add-nvmem-support-to-cmdlinepart.patch,965a331a1905bb6880e3a196d7958ada68a26c12,0,0,0,0
+Teltonika RUTX,398,430-mtk-bmt-support.patch,1e69ee644600ffd6da613551d1786ff78da5a498,0,0,0,0
+Teltonika RUTX,399,431-mmc-less-aggressive-secure-discard-scheduling.patch,40d02ca07cb46a33ece6945df8791554da376bdf,0,0,0,0
+Teltonika RUTX,400,432-mtd-spinand-winbond-Add-support-for-W25N02LV.patch,11ab6dcb0bd5c7e95333a26fdf7028973057a246,0,0,0,0
+Teltonika RUTX,401,500-inode-error-msg-fix.patch,0f02d2f9f2bd1336855e3d128c30d1f18300782a,0,0,0,0
+Teltonika RUTX,402,505-add-specific-gids-for-virtual-files.patch,5c9242da58e6a346f11094c8070e9c2f45b9abaf,0,0,0,0
+Teltonika RUTX,403,506-add-specific-gid-for-usb-hub-port.patch,d02d11f58aa8d80e362685ab53682ce2f46e8aef,0,0,0,0
+Teltonika RUTX,404,610-net-page_pool-try-to-free-deferred-skbs-while-waitin.patch,3b91b3f14f5fe8d65e9e8a0de3366067b543031a,0,0,0,0
+Teltonika RUTX,405,645-netfilter-connmark-introduce-set-dscpmark.patch,bb802857d6b57bafdb57b2a6b2a2fff26733a399,0,0,0,0
+Teltonika RUTX,406,650-netfilter-add-xt_FLOWOFFLOAD-target.patch,58b37db2fb9ce16b31527e8d608c6e0e46da488b,0,0,0,0
+Teltonika RUTX,407,651-wireless_mesh_header.patch,024f54d3ab32205ed497ae25855534c37726ba2e,0,0,0,0
+Teltonika RUTX,408,652-netfilter-fix-xt-flowoffload-for-late-arp.patch,e78b2d429bcb1e863dc7ec697a39db95de166790,0,0,0,0
+Teltonika RUTX,409,653-net-nf-flowtables-clear-skb-cb-on-fastpath.patch,397440f3d4be9e922844194ed675748add267bf4,0,0,0,0
+Teltonika RUTX,410,653-netfiter-add-legacy-xt_FLOWOFFLOAD-support.patch,184bcae5f4b54613b4fe423f8d37f779a230f939,0,0,0,0
+Teltonika RUTX,411,660-fq_codel_defaults.patch,c39ae4c615c0cb6fdfae7d75c3c245b24c0b5b14,0,0,0,0
+Teltonika RUTX,412,661-kernel-ct-size-the-hashtable-more-adequately.patch,64ef0736115591d293a1c75a029e200e04d936e6,0,0,0,0
+Teltonika RUTX,413,662-0-netfilter-flowtable-fix-xw-offload-timeout-computation.patch,0c038dde6ac696c8bb0b14cbd2379ffec5884aa0,0,0,0,0
+Teltonika RUTX,414,662-1-netfilter-conntrack-add-flow-offload-extension.patch,531aa44ff86722b6f90f44061868c4ee9b7027d5,0,0,0,0
+Teltonika RUTX,415,662-2-netfilter-flowtable-use-hlist-for-iterating-over-flows.patch,1ef16a25518926571c248d5b561adcee5f7a2247,0,0,0,0
+Teltonika RUTX,416,662-3-netfilter-flowtable-add-tuple-direction-bits.patch,238f9ddb6579c6260c435c6f896d3decdc603ebd,0,0,0,0
+Teltonika RUTX,417,662-4-netfilter-flowtable-single-tuple-flow_offload_add-fn.patch,1e650c54a1a207b05b2215009f646cab27e3cbc7,0,0,0,0
+Teltonika RUTX,418,662-5-netfilter-flowtable-single-tuple-nf_flow_route-struct.patch,57bee6d684e88e8913b24bb1748ae4224571ab46,0,0,0,0
+Teltonika RUTX,419,662-6-netfilter-flowtable-fixup-tuple-use-in-hw-offload-code.patch,e568aadfe0f144f3d163c839f99a447aae673f36,0,0,0,0
+Teltonika RUTX,420,662-7-netfilter-xt_FLOWOFFLOAD-support-single-dir-offload.patch,d6127158c92cc9a196da89ae9c79efa171ea7170,0,0,0,0
+Teltonika RUTX,421,663-dsa-port-isolation.patch,fe08b0c5d57165f632fb62e84a26cb73d71d7a8d,0,0,0,0
+Teltonika RUTX,422,664-01-nf-flowtable-check-XFRM-secpath-in-fastpath.patch,278e731043a7bf286908e8069ac30017db5d1a6e,0,0,0,0
+Teltonika RUTX,423,664-02-nf-flowtable-check-XFRM-secpath-in-hw-offload.patch,a49ff69acb1567820a5810a5e74b1a8a77d66df8,0,0,0,0
+Teltonika RUTX,424,664-03-nf-flowtable-check-XFRM-secpath-in-GC.patch,6e75517002b2fba9d6155e5b09129052af78b07b,0,0,0,0
+Teltonika RUTX,425,664-04-nf-xtables-FLOWOFFLAD-XFRM-collect-secpath-info.patch,ad3ddbe871c655793ede4bc3b54c18955703e1de,0,0,0,0
+Teltonika RUTX,426,665-nf-flowtable-impl-nf_flow_xfrm_it_harder.patch,690e3b97c7e0730dd15f99b81f2596efea1b5b93,0,0,0,0
+Teltonika RUTX,427,666-nf-xtables-FLOWOFFLOAD-add-XFRM-flag.patch,94ec78511ae6bd0e294f48448b1c95755ffb051d,0,0,0,0
+Teltonika RUTX,428,667-01-nf-flowtables-flow-refcounting.patch,aee0cc275dbb48ebce4f848ab19fe984417772a7,0,0,0,0
+Teltonika RUTX,429,667-02-nf-flowtables-ip-hook-tail-functions.patch,8e43ed6ddb2fffed800b90752ff5aa85ed0ec5f2,0,0,0,0
+Teltonika RUTX,430,667-03-nf-flowtables-XFRM-route-struct.patch,6591472e18da217a62474f89f20ff0fa45866e62,0,0,0,0
+Teltonika RUTX,431,667-04-net-xfrm-export-xfrm_outer_mode_output.patch,b48e8e3a3eff2ea06ec55e2cc3e8ef397cee16d3,0,0,0,0
+Teltonika RUTX,432,667-05-nf-flowtables-XFRM-output-datapath-impl.patch,bc65df112e32f943286bb137c5a2620c19081686,0,0,0,0
+Teltonika RUTX,433,667-06-nf-xtables-FLOWOFFLOAD-collect-XFRM-output-info.patch,7bdb1c4d6f1623bd675ecf1c9c871a98fe2638c5,0,0,0,0
+Teltonika RUTX,434,667-07-nf-flowtables-XFRM-output-update-dest-ip.patch,cca73bb3fa9bde1ee440f28982f7144977137d75,0,0,0,0
+Teltonika RUTX,435,667-08-nf-flowtables-XFRM-output-update-route-MTU.patch,9e95cb7482132b1204422640cdc203dae2e18567,0,0,0,0
+Teltonika RUTX,436,667-09-nf-flowtables-XFRM-output-tc-offload-stub.patch,c7715fc867a8325c1725b15efdc5a2e919c9b274,0,0,0,0
+Teltonika RUTX,437,667-10-nf-flowtables-XFRM-output-GC-check.patch,f9f0055ffc2f934cbd40253f996f6018ecdd04fb,0,0,0,0
+Teltonika RUTX,438,667-11-net-skb-increase-cb-size.patch,cb5bfc5853739b0444dc80f659e2d97fb85675fd,0,0,0,0
+Teltonika RUTX,439,667-12-net-xfrm-export-xfrm_replay_overflow.patch,32e2eb1a82a6528201f1c2dc63457380554df328,0,0,0,0
+Teltonika RUTX,440,668-01-nf-flowtables-route-specific-tuple-data.patch,ba8a293b80874a6e987e74a78d2f05655cd94730,0,0,0,0
+Teltonika RUTX,441,668-02-nf-flowtables-track-net-in-flows.patch,6ecb1c832c9a61d3a2d84fc754f5b8f636f39928,0,0,0,0
+Teltonika RUTX,442,668-03-nf-flowtables-make-ct-field-optional.patch,7b682ddefef237effd2538a4ab3f7f8bbd9605ce,0,0,0,0
+Teltonika RUTX,443,668-04-nf-flowtables-XFRM-flow-type.patch,13f127aa44c64f96fc8fa705875f1216e8a1c103,0,0,0,0
+Teltonika RUTX,444,668-05-nf-flowtables-refactor-ip-hook-fns.patch,6fd4ebc347ef1777c33cc9a89696dbc14d04f136,0,0,0,0
+Teltonika RUTX,445,668-06-nf-flowtables-ip-hook-XFRM-action.patch,de35b9a0fabf7012ed41e3adb752143f71b884e6,0,0,0,0
+Teltonika RUTX,446,668-07-nf-flowtables-XFRM-flow-creation-fns.patch,1767f3267c401fc08d4bfa415703960f404e7891,0,0,0,0
+Teltonika RUTX,447,668-08-nf-flowtables-dont-offload-non-NF_FLOW_HW-flows.patch,7e6d193a7d869df206b6109b6775857e47e00e29,0,0,0,0
+Teltonika RUTX,448,668-09-nf-xtables-add-XFRMOFFLOAD-hook.patch,53705569277f2b75dc906d373eb11656f56f1c49,0,0,0,0
+Teltonika RUTX,449,668-10-nf-xtables-FLOWOFFLOAD-dont-forward-input-with-secpath.patch,d3d5c7b723304f3fbaaa1102155fbb64debd4d1d,0,0,0,0
+Teltonika RUTX,450,669-net-xfrm-input-reset-skb-hash.patch,7f5c794d47c16dbd6242d053487d7840d7f39112,0,0,0,0
+Teltonika RUTX,451,670-sched-qdisc-prevent-qlen_notify-calls-during-generic-peek.patch,0083207191ba118564e046f0c014610b0fbf5991,0,0,0,0
+Teltonika RUTX,452,671-nf-flowtables-trim-skb-len-to-ip-len-in-fastpath.patch,86623bc2ec9ec04a566a0270c897483f4fc15202,0,0,0,0
+Teltonika RUTX,453,672-net-dsa-add-out-of-band-tagging-protocol.patch,5ecc112d505d35ca0e80e16a339db02e0871b14a,0,0,0,0
+Teltonika RUTX,454,673-net-dsa-oob-use-sk_buff-field-for-port-id.patch,4d663ab9f600fc6afc79d7b394f1c6ebf1a51341,0,0,0,0
+Teltonika RUTX,455,674-net-core-fix-RPS-proto-dissection-for-OoB-DSA-tags.patch,0e7dfb3eb21e165401324d599a66b446f81df465,0,0,0,0
+Teltonika RUTX,456,675-net-tcp4-avoid-generating-fraglist-skbs-in-gro-recei.patch,6738c49359f95a7d2af26696b42de88477dc97f5,0,0,0,0
+Teltonika RUTX,457,684-permission_and_group_update.patch,d71854876282629d22a6de833c203b527576278f,0,0,0,0
+Teltonika RUTX,458,700-swconfig_switch_drivers.patch,236601a3ce68b443226ea27495d3259a9c92aef4,0,0,0,0
+Teltonika RUTX,459,721-net-add-packet-mangeling.patch,260f66399ed3ce43ce568ee595757aeb3b67dd65,0,1,0,0
+Teltonika RUTX,460,728-quectel-usbnet-txqlen-modification.patch,cfb354b4bc8e0815345ff5fdaeb7aa6b1dbd68ed,0,0,0,0
+Teltonika RUTX,461,750-net-pcs-mtk-lynxi-workaround-2500BaseX-no-an.patch,44a32cc3aead55a4031908a1bab6265ba895c42c,0,0,0,0
+Teltonika RUTX,462,760-net-usb-r8152-add-LED-configuration-from-OF.patch,048b336d4bfac25d98fc5c6fb1bde1e022c390e4,0,0,0,0
+Teltonika RUTX,463,761-dt-bindings-net-add-RTL8152-binding-documentation.patch,3e62bedeef50ce48775ab2d8ec59fe90bffc4e16,0,0,0,0
+Teltonika RUTX,464,766-net-phy-mediatek-ge-add-LED-configuration-interface.patch,0780b9460049be8c30e4da7670e93b7ef533a3d7,0,0,0,0
+Teltonika RUTX,465,773-bgmac-add-srab-switch.patch,bb80fcf86eefc0d67f952ab942e3d6842f6f969a,0,0,0,0
+Teltonika RUTX,466,774-usb_change_mtu_workaround.patch,41c156300e81d532c905c07a4c24c9b0e7597441,0,0,0,0
+Teltonika RUTX,467,775-qmi_tx_multiplexing_aggregation.patch,39050fbbd7483bf029b0af5dfa6f9497a0a50ee5,0,0,0,0
+Teltonika RUTX,468,776-0-usbnet-qmi-wwan-dont-rx-usb-urbs.patch,e61c5d77d4e2474918d7e8248ffca539fabd1c36,0,0,0,0
+Teltonika RUTX,469,776-1-usbnet-support-rx-zerocopy-rx.patch,6400c9c36a72d1249c8fd8d54f747e6147fd7e0f,0,0,0,0
+Teltonika RUTX,470,776-2-usbnet-support-rx-fixup-on-napi.patch,b0c5f324fa545c45bd2f1e5ea5cd2332b5903aab,0,0,0,0
+Teltonika RUTX,471,776-3-usbnet-qmi-wwan-implement-rx-optimizations.patch,1b7a324dc92cc24a2a6e4c6cd4ae551f104471a9,0,0,0,0
+Teltonika RUTX,472,776-4-net-use-jhash-for-software-skb-hashes.patch,9c9a2cd71fcdef87f9dba229ac11dcb0653df197,0,0,0,0
+Teltonika RUTX,473,776-5-qmi-wwan-rx-csum-offloading.patch,0f8210e0ad5d9ff2ac3ec4abc364a1a22fc183db,0,0,0,0
+Teltonika RUTX,474,776-6-usbnet-cdc-ncm-implement-zerocopy-rx.patch,cf6abcbe4fe6b7c25b0cf3f66936b9bcc062151a,0,0,0,0
+Teltonika RUTX,475,776-7-usbnet-dont-call-rx_submit-with-reclaim-gfp.patch,1c587a13001b297eabb0cc569d2368d1f755ed95,0,0,0,0
+Teltonika RUTX,476,777-qmi_wwan-avoid-sleeping-in-rcu-on-disconnect.patch,4935cc3ea2d9f46931ceb6a04daa20f6a30546da,0,0,0,0
+Teltonika RUTX,477,778-net-core-avoid-consistentify-calls-for-RPS-hash-comp.patch,0df948697bf77b2deb8bb5c1a24235645e7ba352,0,0,0,0
+Teltonika RUTX,478,778-qmi_wwan-replace-rtnl_trylock-with-rtnl_lock.patch,5709e6d3216eaea5235c931819f79e434233ec1d,0,0,0,0
+Teltonika RUTX,479,780-usb-net-MeigLink_modem_support.patch,0c3f42e71311874e6460a7cef8e6372f67e2d6c4,0,0,0,0
+Teltonika RUTX,480,781-0-net-ethernet-mtk_ppe-init-timestamp-on-flow-creation.patch,651bc3b3096584ec71eb38b2eef8b10c223758bc,0,0,0,0
+Teltonika RUTX,481,781-1-net-ethernet-mtk_ppe-fix-repeated-binding-of-expired-flows.patch,0b7d866ae47b178fc8ff916a2a0e94996bfd8e43,0,0,0,0
+Teltonika RUTX,482,781-2-net-ethernet-mtk_ppe-fix-hash-bucket-collision-behavior.patch,1760cbf16410a4147733dcde0ad8d7df5f702c56,0,0,0,0
+Teltonika RUTX,483,781-usb-net-rndis-support-asr.patch,a007045ef25a8891c9c0604640b242e04b75f7f7,0,0,0,0
+Teltonika RUTX,484,781-usbnet-rg255c-support.patch,9d0d3326fbded2961f557bb733f91fa8051d9d4c,0,0,0,0
+Teltonika RUTX,485,782-quectel-eg915q-support.patch,a18f55c2b317819034467a61036bec6e2fbadfcd,0,0,0,0
+Teltonika RUTX,486,783-ala440-support.patch,6dce04f7509c9ed100865bfbd9a5894f5e2b9a8a,0,0,0,0
+Teltonika RUTX,487,784-EG060W-EA_modem-support.patch,7b27fb4d05e1c8fe7495aab21a5c41bf4fcae87f,0,0,0,0
+Teltonika RUTX,488,790-SFP-GE-T-ignore-TX_FAULT.patch,3654bf15a1b016153c3f26c57830f67df01d3eab,0,0,0,0
+Teltonika RUTX,489,791-net-sfp-add-quirk-enabling-2500Base-x-for-emergeopto-modules.patch,dfe0f8f9c399ddc4b4406ccb811999aec32c01e3,0,0,0,0
+Teltonika RUTX,490,798-revert-usbnet-limit-max_mtu-based-on-devices-hard_mtu.patch,54c9482640f32469fb5f62f2cd8dda401a8afba8,0,0,0,0
+Teltonika RUTX,491,799-net-phy-sfp-ignore-eeprom-checksum-failure.patch,5476b7a9a674165bece2981b10e87723dbd9038e,0,0,0,0
+Teltonika RUTX,492,800-GPIO-add-named-gpio-exports.patch,83b6229bc533dc38e7799890e22ed2ae87db3b30,0,0,0,0
+Teltonika RUTX,493,804-gpio-toggling-on-export-support.patch,c6598008e5d7f567941b2e711f262cba34122629,0,0,0,0
+Teltonika RUTX,494,804-load-firmware-from-var-directory.patch,a5eded6baeaf3be33a7cf6ba78f46f8c8eb69c5b,0,0,0,0
+Teltonika RUTX,495,805-leds-trigger-netdev-use-own-list-for-netdev-notifiers.patch,1c74e8c4b86648ea0d13c8b1240f1bdc6ff0e201,0,0,0,0
+Teltonika RUTX,496,901-debloat_sock_diag.patch,7f8d279590dbc777c9689e6d8774747ed299a99a,0,0,0,0
+Teltonika RUTX,497,902-debloat_proc.patch,dc951966698ada2eadc0d62fbd52ce4b2d6098f4,0,0,0,0
+Teltonika RUTX,498,904-debloat_dma_buf.patch,b4de34434dce3ad68dc14b8842b8d5b41a32079b,0,0,0,0
+Teltonika RUTX,499,910-kobject_uevent.patch,084a01542d9681e1fd0cb619757978d32fed71f0,0,0,0,0
+Teltonika RUTX,500,911-kobject_add_broadcast_uevent.patch,7f8fe2372830edc24bc764ded52d4d72c2e91b34,0,0,0,0
+Teltonika RUTX,501,920-device_tree_cmdline.patch,746d3b68f162c64d0a7d3cc5bbdd5d2daac2d0f6,0,0,0,0
+Teltonika RUTX,502,930-Revert-Revert-Revert-driver-core-Set-fw_devlink-on-b.patch,cc0269411a2c62f6fa6ebf11b398bf8935748cb6,0,0,0,0
+Teltonika RUTX,503,935-add-mnf-name-dependent-of-property-usage.patch,415dd160145230e963cc4092183dff6141e1c952,0,0,0,0
+Teltonika RUTX,504,936-led-timer-trigger-sync.patch,c88fb43bef21801cb43c94b05b6bb9ba2b153eba,0,0,0,0
+Teltonika RUTX,505,937-nf_conntrack_dummy_param.patch,c1182ba6bc52febaa1a662406c4a08c2b8118f66,0,0,0,0
+Teltonika RUTX,506,938-add-hw-phy-led-trigger.patch,4ba9d6f9b285c9464fdff03c2baa4e0c528d9fa2,0,0,0,0
+Teltonika RUTX,507,940-tpm_reset_gpio_fix.patch,f40f9cc2843457e642f33ce37479040ce9ddf855,0,0,0,0
+Teltonika RUTX,508,942-add_mnf_branch_incompatible.patch,7fb7c9fab20baef8994e8956129865e248e5071e,0,0,0,0
+Teltonika RUTX,509,004-v6.7-firmware-qcom_scm-disable-SDI-if-required.patch,747ba7f285005f6e33ba09c8d03d16e73e505ccf,0,0,0,0
+Teltonika RUTX,510,100-ARM-dts-qcom-ipq4019-add-label-to-SCM.patch,23d8745bdef15562e75c24d01f934e764926a815,0,0,0,0
+Teltonika RUTX,511,104-clk-fix-apss-cpu-overclocking.patch,a2d9fac1ec249ba4b63fad48e6c3803a1095a2c3,0,0,0,0
+Teltonika RUTX,512,105-mtd-nand-add-Gigadevice-GD5F2GQ4XB-support.patch,a0aba67ee471fd4b573ac20616360b73a2f6ea08,0,0,0,0
+Teltonika RUTX,513,107-mtd-nand-change-xtx-ooblayout.patch,0b58344c98f4dc6fac2c694f3adfc61f46acef32,0,0,0,0
+Teltonika RUTX,514,300-clk-qcom-ipq4019-add-ess-reset.patch,8c2dba457c195485086f3b623110fc01be1a00dc,0,0,0,0
+Teltonika RUTX,515,301-arm-compressed-add-appended-DTB-section.patch,0448574e7e5e0eec38d6978d767ec3c26ba10972,0,0,0,0
+Teltonika RUTX,516,302-arm-compressed-set-ipq40xx-watchdog-to-allow-boot.patch,4939c564700700803d70f6b0dd1cec2eb4014ac4,0,0,0,0
+Teltonika RUTX,517,311-qcom-ipq-add-bootconfig-driver.patch,36265c8eb3bec5c1e35425e76c373f95df79b216,0,0,0,0
+Teltonika RUTX,518,400-mmc-sdhci-sdhci-msm-use-sdhci_set_clock-instead-of-s.patch,7bba4d7111b6fdbd41632a292a45df3a998a3488,0,0,0,0
+Teltonika RUTX,519,401-mmc-sdhci-msm-comment-unused-sdhci_msm_set_clock.patch,3acfe9a3609d4223ebc8b664231f7198bad9c06c,0,0,0,0
+Teltonika RUTX,520,422-firmware-qcom-scm-fix-SCM-cold-boot-address.patch,1c8cfb298115b4cba473e47b609e9b18cc67f46b,0,0,0,0
+Teltonika RUTX,521,444-mtd-nand-rawnand-add-support-for-Toshiba-TC58NVG0S3H.patch,91919b28948906065f015e0337f23352effb01de,0,0,0,0
+Teltonika RUTX,522,500-jffs2-Dont-add-summary-entry-when-MTD-write-fails.patch,aa0a5a763264fa77f3683bec53e83ea13686f0f6,0,0,0,0
+Teltonika RUTX,523,700-net-ipqess-introduce-the-Qualcomm-IPQESS-driver.patch,413d7cec7c66178831d894079d7c72091f2b1893,0,0,0,0
+Teltonika RUTX,524,702-dts-ipq4019-add-PHY-switch-nodes.patch,a0e88e00921f6ffbdffa19e9fe596808b3ea3818,0,0,0,0
+Teltonika RUTX,525,702-net-ipqess-Add-out-of-band-DSA-tagging-support.patch,d273ef2656d8eeec36c83b016a665988acb21cc2,0,0,0,0
+Teltonika RUTX,526,703-net-IPQ4019-needs-rfs-vlan_tag-callbacks-in.patch,02b3b0332d0ee1544b7967fa2b5a092604214704,0,0,0,0
+Teltonika RUTX,527,703-net-qualcomm-ipqess-release-IRQ-s-on-network-device-.patch,1ad96ecd87b43f2712953d54be5cbb5e4026e4e4,0,0,0,0
+Teltonika RUTX,528,704-net-qualcomm-ipqess-enable-threaded-NAPI-by-default.patch,a366a51465778e23d52aca9ba0c841cdc7b41ee8,0,0,0,0
+Teltonika RUTX,529,705-ARM-dts-qcom-ipq4019-Add-description-for-the-IPQESS-.patch,6b66393d827b3234031bc432593fcf9f3dc2a476,0,0,0,0
+Teltonika RUTX,530,705-net-add-qualcomm-ar40xx-phy.patch,d97b0dffdd4fbd95a579736572be36c80109d54d,0,0,0,0
+Teltonika RUTX,531,706-dt-bindings-net-add-QCA807x-PHY.patch,dfb8d692abe8a0248814e1a223957c6d61422db2,0,0,0,0
+Teltonika RUTX,532,706-net-dsa-qca8k-add-IPQ4019-built-in-switch-support.patch,9bd5ca515ee5d748e73a1b75538623d1da02ebe1,0,0,0,0
+Teltonika RUTX,533,707-net-phy-Add-Qualcom-QCA807x-driver.patch,4ff17c8342ee2df8e7bde400db72c5534fdd2d3e,0,0,0,0
+Teltonika RUTX,534,708-arm-dts-ipq4019-QCA807x-properties.patch,379bf1960065ea5e68f2a18f601cf9c4406b358e,0,0,0,0
+Teltonika RUTX,535,710-net-add-qualcomm-essedma-ethernet-driver.patch,d50bae3cf5622a1fa5616703eff059c861534c88,0,0,0,0
+Teltonika RUTX,536,711-dts-ipq4019-add-ethernet-essedma-node.patch,45f5627c61aa21e859e08ee2f016b2c9bbc012d4,0,0,0,0
+Teltonika RUTX,537,711-net-qualcomm-ipqess-fix-TX-timeout-errors.patch,149208aa69da250449037fbe454dc53c261c63d6,0,0,0,0
+Teltonika RUTX,538,714-qca8075-report-combo-link-state-to-netdev.patch,72cc77cce97644853108899b03902f3da72d059e,0,0,0,0
+Teltonika RUTX,539,721-qca807x_disable_eee_adv.patch,b41f492a029c174e0c32007be17ea33de4b34795,0,0,0,0
+Teltonika RUTX,540,722-net-qualocomm-edma-remove-early-rx-low-priotiry-packet-drop.patch,ad39b86a0911d7418e8c02ff2e47d2195767c186,0,0,0,0
+Teltonika RUTX,541,723-net-qualcomm-edma-disable-rss.patch,f03cee04503d7fb8bc7a7ac4118ec3ce8294d67f,0,0,0,0
+Teltonika RUTX,542,724-net-qualcomm-edma-check-proto-for-rxcsum.patch,07fce9607ec8a7ba47a118a17e222ceaad88fe7e,0,0,0,0
+Teltonika RUTX,543,800-xhci-Use-more-event-ring-segment-table-entries.patch,caaeced082e6709200714a1d1b07827f8c8257c9,0,0,0,0
+Teltonika RUTX,544,850-soc-add-qualcomm-syscon.patch,7cd473b24eb299213b01ece3d8b7d8b018b3f9fe,0,0,0,0
+Teltonika RUTX,545,851-spi-qup-revert-fix-PIO-DMA-transfers.patch,04c3c47280aed07a85a2674b0d82fc59b32bb955,0,0,0,0
+Teltonika RUTX,546,865-net-qualcomm-qsdk-support.patch,e1eeab72de300d49db365537520120ca9d8221d0,0,1,0,0
+Teltonika RUTX,547,868-qcom-wdt-sw-timer.patch,6accb4e1dbd37395e615575743d112849601d409,0,0,0,0
+Teltonika RUTX,548,900-dts-ipq4019-ap-dk01.1.patch,c17732384a2752d675452b8ce6ed12fe384cbcd2,0,0,0,0
+Teltonika RUTX,549,902-dts-ipq4019-ap-dk04.1.patch,1f0585843b89ec22a3116c1d712900a68a6f99b7,0,0,0,0
+Teltonika RUTX,550,910-Revert-firmware-qcom_scm-Clear-download-bit-during-r.patch,ab56c24a4d1c3099d657d19fd840b8ccff6911c2,0,0,0,0
+Teltonika RUTX,551,933-add-new-xtx-nand-rev.patch,2afc88ee8c1a47e1c75fdbbb77945c4b64784706,0,0,0,0

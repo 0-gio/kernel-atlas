@@ -1,0 +1,132 @@
+[
+  {
+    "label": "Lantiq TD-W89/9980",
+    "version": "2.6.32.32",
+    "targets": 430,
+    "matched": {
+      "cd39d53395faf0b6781b63df12c953676d6533fe": 403,
+      "d186f127cf70f85d85f5d6bef8868305e972bd50": 403,
+      "df070a8a80068955afbe439d0783e12764987b29": 403
+    },
+    "checked_preimages": 0,
+    "stages": [
+      {
+        "stage": "generic-2.6/files",
+        "tree": "4b0874a7204dc45cf75d09b1768af47a1edc79cc",
+        "count": 108
+      },
+      {
+        "stage": "ltqcpe/files",
+        "tree": "5e3c56763ffa70e09e79284992201829f26606a9",
+        "count": 628
+      },
+      {
+        "stage": "generic patches",
+        "tree": "c48733800f07ab371a591d0cb499aa26f0c8da05",
+        "count": 117
+      },
+      {
+        "stage": "platform patches",
+        "tree": "c764cc7b290a377ecc1abf27534e98dacb0671cd",
+        "count": 50
+      }
+    ],
+    "releases": [
+      "4f98031d446c",
+      "904ba492dada",
+      "b31ce43e8ba2"
+    ]
+  },
+  {
+    "label": "Lantiq Archer VR200",
+    "version": "2.6.32.42",
+    "targets": 547,
+    "matched": {
+      "83b56065b673764f5fce5eb6d48d30a2c9325329": 506
+    },
+    "checked_preimages": 0,
+    "stages": [
+      {
+        "stage": "generic-2.6/files",
+        "tree": "050b6e6dd97f69c72cf1f3a2485d48cb50b386be",
+        "count": 111
+      },
+      {
+        "stage": "ltqcpe/files-2.6.32",
+        "tree": "a8462ce2c7a2b38ef94f1bff8248d4b421a0cf56",
+        "count": 670
+      },
+      {
+        "stage": "generic patches",
+        "tree": "4b68c374f885e916c3bb4db231d7e916d53c5134",
+        "count": 141
+      },
+      {
+        "stage": "platform patches",
+        "tree": "ba420606583656e7590600b42d9666f6c753ae9b",
+        "count": 109
+      }
+    ],
+    "releases": [
+      "9b968a5a4612"
+    ]
+  },
+  {
+    "label": "QCA Deco E4R",
+    "version": "3.3.8",
+    "targets": 455,
+    "matched": {
+      "124032699b4f65f81282d1d6f2c37dd6f800b774": 417
+    },
+    "checked_preimages": 975,
+    "stages": [
+      {
+        "stage": "generic/files",
+        "tree": "bca5116fd255d85a774de23de7f2a76d09adc8b7",
+        "count": 309
+      },
+      {
+        "stage": "ar71xx/files",
+        "tree": "b700fa080ac878a141e2090bc88a06e38b4aa2b6",
+        "count": 143
+      },
+      {
+        "stage": "generic patches",
+        "tree": "032f6ff14c76ee231dfd06451240bb6e3559c6ef",
+        "count": 187
+      },
+      {
+        "stage": "platform patches",
+        "tree": "0c19c706e77defefb75bf7e224535ae437ee1d32",
+        "count": 217
+      }
+    ],
+    "releases": [
+      "2f8dfc282d2a"
+    ]
+  },
+  {
+    "label": "Teltonika RUTX",
+    "version": "6.6.137",
+    "targets": 588,
+    "matched": {
+      "ab69bd7d5d8abf691bd3bc68dd8326fd4460e100": 588
+    },
+    "checked_preimages": 0,
+    "stages": [
+      {
+        "stage": "recovered prerequisites",
+        "tree": "0cc0bf2e428548fe98b4c23b46c34e58ae35ac88",
+        "count": 6
+      },
+      {
+        "stage": "ordered patches",
+        "tree": "50617a1335ecb50f7f7a5d12611dece0ddec55ef",
+        "count": 551
+      }
+    ],
+    "releases": [
+      "a8bc3c9deb24"
+    ]
+  }
+]
