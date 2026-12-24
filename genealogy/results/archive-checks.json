@@ -1,0 +1,51 @@
+{
+  "tp_link": {
+    "GPL_ArcherSeries/board955x/dsl_remote/version.make": "a8464354a22b91dc4d17d92b5281b8b380f1230070d5e7a067514355fadafa85",
+    "model_qca_qca9561/sdk/ILQ_1_2_Post-CS_0_0_036_1/include/kernel-defaults.mk": "e45502dab605caca4617c116bd5492dc6463ba25793b03ec3af3dc84ae568f02",
+    "model_qca_qca9561/sdk/ILQ_1_2_Post-CS_0_0_036_1/target/linux/ar71xx/Makefile": "ff173fc49a5e8839dc81944ca3f5bed2e9c31c477d9320b7fe3902764f41f6ed",
+    "model_qca_qca9561/sdk/ILQ_1_2_Post-CS_0_0_036_1/target/linux/ipq806x/Makefile": "9a7851bae2ed16a617eaf3a2ac4f4c619165c3746bc0bbf90907fb5fccff9f7e",
+    "model_qca_qca9561/sdk/ILQ_1_2_Post-CS_0_0_036_1/.config": "0081b00d27e8d1730bd08b2a3012925451144fd5654555a5ed25a2297ff67027"
+  },
+  "fritzbox_5690_pro": {
+    "archive": "sources/linux-headers-3.18.24/linux-3.18.24.tar.xz",
+    "sha256": "ed54cf8c3ac6b95fc17b07b3a236bc42719c96fee08fe696cabfb5b8e07f8c1b",
+    "identical_to": "b12403044336e7d567f309eb443aa9acf76380af",
+    "entries": 48000
+  },
+  "e7350": {
+    "tree": "e2e3a5232c8364feec75238a5313970890893f94",
+    "rules": {
+      "E7350_v1.0.00.024_GPL/.config": "3fe4d0f93decf150f0342dabf02c1b201ffe1c671abef385d3bec1b1cc61b923",
+      "E7350_v1.0.00.024_GPL/include/quilt.mk": "bc7edee52a3482804cf28a81d7f9749557b3e2713c773b4391891cf47b18c2c2",
+      "E7350_v1.0.00.024_GPL/include/kernel-version.mk": "42cdab2497de683f592445f8bb4233ecfa81939ce0f24d4783978cc1d0b5ad6e",
+      "E7350_v1.0.00.024_GPL/include/kernel-defaults.mk": "c2d2131ecec7f2eeb1aa27cc65775e9e65651d4e4b451439b6c294035dd52b74",
+      "E7350_v1.0.00.024_GPL/scripts/patch-kernel.sh": "61fbc00206aaf5880ca5f61d4b80aa9bd22ed43af29d62e203c6b444f40957ea",
+      "E7350_v1.0.00.024_GPL/target/linux/ramips/Makefile": "dc17c4d408e69691d84961d88e1f6501c75d271f0419c793d69fed5e6c575520"
+    },
+    "paths": 424,
+    "stages": {
+      "publication": {
+        "present": 237,
+        "sha256": "3977820f1aed48c71aaed25d1732575e830de76364f1e722b3066b31b9a9100f"
+      },
+      "E7350_v1.0.00.024_GPL/target/linux/generic/files/": {
+        "present": 348,
+        "sha256": "0bde95627fa2686843f0ce5b054c276e12a1377f1ad09412bf5ee80cce72b306"
+      },
+      "E7350_v1.0.00.024_GPL/target/linux/ramips/files/": {
+        "present": 382,
+        "sha256": "2a8c8ca959a1f0bc0baa70dcf9e3a58280faae16875eba6bccc09dd08cad5abf"
+      },
+      "E7350_v1.0.00.024_GPL/target/linux/generic/patches-4.4/": {
+        "present": 401,
+        "sha256": "2a46fa59578d0bfaaa32bff438676d9d0a5117b01916c27089e76124dd909453"
+      },
+      "E7350_v1.0.00.024_GPL/target/linux/ramips/patches-4.4/": {
+        "present": 421,
+        "sha256": "d133bdd63db4e68fe78f401334a5923ed4e7445ede67b49aa23404893e740fa8"
+      }
+    },
+    "patches": 164,
+    "with_fuzz": 15
+  }
+}

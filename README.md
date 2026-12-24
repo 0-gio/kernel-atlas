@@ -9,6 +9,12 @@ A missing component means the extractor did not identify a full source tree.
 
 ## Source histories
 
+Browse the [Linux genealogy](genealogy/README.md) by manufacturer, device or
+kernel release. It covers all 810 Linux associations and provides comparison
+branches for the 470 previously unresolved trees. The [method](genealogy/METHOD.md)
+distinguishes identical upstream trees, patch replays, common changes and
+comparison baselines. The original publication tags remain the build inputs.
+
 Browse the component indexes for [Linux](https://github.com/0-gio/linux/tree/atlas),
 [BusyBox](https://github.com/0-gio/busybox/tree/atlas),
 [iproute2](https://github.com/0-gio/iproute2/tree/atlas) and

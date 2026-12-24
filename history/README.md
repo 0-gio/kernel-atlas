@@ -1,5 +1,10 @@
 # Source history evidence
 
+This page records the migration as it happened. For the subsequent Linux work,
+see the [genealogy](../genealogy/README.md) and [association index](../genealogy/results/associations.csv).
+The original mapping and parentless source commits are preserved so old builds
+still point to the same inputs.
+
 [Archive](archive.csv) records the source commit, package, configuration record and historical CI job for every component at the [frozen catalogue](https://github.com/0-gio/kernel-atlas/tree/archive/ingestion/catalogue). The record column is a Git revision and path. It preserves all configuration digests, including shared profiles, and original tree IDs for omitted generated indexes. The config column names an explicit profile digest when present. The component repositories retain the old histories under the tags `archive/ingestion/main` and, where applicable, `archive/ingestion/packages`.
 
 ## How to read the evidence
@@ -20,7 +25,7 @@ Run `git diff --no-renames --shortstat A B` in the archived Linux repository. Th
 | ASUS RT-AC65U 611d905 | Linksys E5600 74f9db3 | 14229 | 1908179 | 206945 |
 | FRITZ!Box 7590 08.25 72996e81a1 | 08.51 942d64bbcb | 215 | 15377 | 7908 |
 
-The ASUS trees share the src-ra-5010 path and differ in TCP code, binary objects and build rules. Their similarity supports grouping them for investigation. Neither archive supplies the shared SDK parent. The AVM comparison includes changes in configurations, device trees and kernel code. Firmware sequence alone cannot establish Git ancestry. Keep both pairs unresolved until a base can be demonstrated.
+The ASUS trees share the src-ra-5010 path and differ in TCP code, binary objects and build rules. Their similarity supports grouping them for investigation. Neither archive supplies the shared SDK parent. The AVM comparison includes changes in configurations, device trees and kernel code. Firmware sequence alone cannot establish Git ancestry. The later [ASUS](../genealogy/versions/3.10.14.md) and [AVM](../genealogy/versions/4.9.337.md) comparisons give each pair a synthetic shared base. The historical SDK parents remain unknown.
 
 ## Reproduction
 

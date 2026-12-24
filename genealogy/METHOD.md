@@ -2,6 +2,17 @@
 
 The input is the Linux subset of [the frozen migration mapping](../history/mapping.csv) at catalogue revision `90dba489b4d3d66812d36ef4f4be9e47cfc2cd55`. Each association also has to match its component in [releases](../releases). The unit of reconstruction is a **Git tree**. Several releases can publish one tree, and one release can publish kernels for different processors.
 
+## Verify the published graph
+
+From the root of this catalogue branch, a commit-only clone is enough to check the 810 release tags, 523 new branch tips and recorded parents and tree IDs. This requires Git and Python 3.11 or later. The deeper checks below also read source files.
+
+```sh
+git clone --bare --filter=tree:0 https://github.com/0-gio/linux.git ../linux-check.git
+python3 genealogy/check.py genealogy/results --repo ../linux-check.git
+```
+
+The branch list contains 470 publication tips, 48 common bases, four patch replays and one kernel.org archive snapshot. The [device guides](README.md#find-a-device) map each model to its source. A branch name ends with a tree ID prefix when it identifies a publication. The [ten individual archive reviews](CASES.md) record additional evidence from outside the source trees.
+
 ## Establish the Linux reference
 
 [stable.csv](stable.csv) pins 3,114 release tags and their peeled commit IDs from [gregkh/linux](https://github.com/gregkh/linux). The comparison set includes mainline releases from v2.6.12 through v6.7 and stable patch releases for the series represented in the catalogue at the time of the scan. For the five oldest publications, [linux24.csv](linux24.csv) pins the [kernel.org archives](https://cdn.kernel.org/pub/linux/kernel/v2.4/) from 2.4.15 through 2.4.19. We checked SHA-256 against the kernel.org manifest. The 2.4.17 reference is a synthetic archive snapshot. We do not connect it to an invented historical Git parent.
@@ -68,11 +79,11 @@ python3 genealogy/build.py plan ../rebuild/data
 diff -qr genealogy/data ../rebuild/data
 ```
 
-Run the following with the recipe revision identified by the results checked out. The synthetic author string is deliberately generic. Every synthetic timestamp uses the recipe commit time. Git parents carry dependency order. Unmodified Linux tags retain the original commits and metadata.
+Use the [pinned revision](results/recipe.txt) when generating the Git commits. The synthetic author string is deliberately generic. Every synthetic timestamp uses the recipe commit time. Git parents carry dependency order. Unmodified Linux tags retain the original commits and metadata.
 
 ```sh
 python3 genealogy/test_genealogy.py
-python3 genealogy/build.py build ../rebuild/results
+python3 genealogy/build.py build ../rebuild/results --revision "$(cat genealogy/results/recipe.txt)"
 python3 genealogy/check.py ../rebuild/results --local-only --deep
 python3 genealogy/build.py metrics ../rebuild/results
 ```
@@ -80,3 +91,5 @@ python3 genealogy/build.py metrics ../rebuild/results
 `build.py install ../rebuild/results` creates local `genealogy/` branches in one Git transaction, refusing conflicts. No command above pushes refs or changes release tags. Run `check.py` without `--local-only` against a bare Linux clone with the published branches and release tags. Its default mode only requires commits and tags, so a fresh `--filter=tree:0` clone works. The deep check compares source scores and exact intersections in a full sibling repository.
 
 The line counts use Git's Myers algorithm without rename detection, external diff drivers, text conversion or the indent heuristic. Binary files count as files with no textual additions or deletions. The source subset uses the same path predicate as release scoring. Net release comparisons and individual layer changes are separate because additions and deletions on successive edges need not add up to the net diff.
+
+To compare a rebuild with this release, compare `recipe.txt`, `refs.csv`, `stages.csv`, `trees.csv` and `changes.csv` in the two results directories. In a full sibling Linux repository with local branch names, run `python3 genealogy/index.py` to regenerate the association index and guides, then `python3 genealogy/check_index.py` to check their links against the publication records and Git objects.
