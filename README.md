@@ -9,6 +9,10 @@ A missing component means the extractor did not identify a full source tree.
 
 ## Source histories
 
+Build the [interactive Kernel Atlas explorer](explorer/README.md) to compare
+trees on a shared skyline, inspect each reconstructed layer, and follow
+the evidence back to its release records and Linux commits.
+
 Browse the [Linux genealogy](genealogy/README.md) by manufacturer, device or
 kernel release. It covers all 810 Linux associations and provides comparison
 branches for the 470 previously unresolved trees. The [method](genealogy/METHOD.md)

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Inspect the changes and shared ancestry of 477 published kernel trees across 68 reference baselines. Explore source layers, compare trees and open their exact Git records."
+    />
+    <title>Kernel genealogy · Kernel Atlas</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M0 0H32V32H0z'/%3E%3Cpath fill='white' d='M5 25V13h4v12zm6 0V5h4v20zm6 0V9h4v16zm6 0V17h4v8z'/%3E%3C/svg%3E"
+    />
+    <style>
+      /* STYLE */
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#main" data-action="skip">Skip to the explorer</a>
+    <header class="mast">
+      <div class="frame mastrow">
+        <a class="brand" href="#" data-action="home" aria-label="Kernel Atlas home">
+          <svg class="mark" viewBox="0 0 36 36" width="36" height="36" aria-hidden="true">
+            <path
+              fill="currentColor"
+              d="M1 32V15h5v17zm7 0V4h5v28zm7 0V9h5v23zm7 0V20h5v12zm7 0V13h5v19z"
+            /></svg
+          >Kernel Atlas
+        </a>
+        <nav class="nav" aria-label="Views">
+          <a data-action="view" data-key="skyline" href="#skyline"><i data-icon="skyline"></i>Skyline</a>
+          <a data-action="view" data-key="catalogue" href="#catalogue"><i data-icon="list"></i>Catalogue</a>
+          <a data-action="view" data-key="compare" href="#compare"><i data-icon="compare"></i>Compare</a>
+        </nav>
+        <div class="tools">
+          <button data-action="guide" aria-label="Reading guide" class="plain" title="Reading guide (?)">
+            <i data-icon="help"></i><span>Guide</span>
+          </button>
+          <a
+            href="https://github.com/0-gio/kernel-atlas/tree/@@REV@@/genealogy"
+            class="plain"
+            aria-label="Genealogy on GitHub"
+            target="_blank"
+            rel="noopener"
+            ><i data-icon="github"></i><span>GitHub</span><i class="out" data-icon="out"></i
+          ></a>
+        </div>
+      </div>
+    </header>
+    <main class="frame" id="main" tabindex="-1">
+      <div id="lead">
+        <div class="heading">
+          <h1 id="title">Kernel genealogy</h1>
+          <div class="meta" id="meta"></div>
+        </div>
+        <div id="searchbar">
+          <button
+            class="search-trigger"
+            data-action="search"
+            aria-label="Search devices, versions, or commits"
+          >
+            <i data-icon="search"></i><span>Search devices, versions, commits</span><kbd>/</kbd>
+          </button>
+          <button class="button" id="filter-btn" data-action="filters" aria-haspopup="dialog">
+            <i data-icon="sliders"></i>Filters<span id="filter-count"></span>
+          </button>
+        </div>
+        <div id="compare-actions" hidden></div>
+      </div>
+      <div id="chips" hidden></div>
+      <div id="workspace"></div>
+      <footer>
+        <span>Kernel Atlas</span><span class="divider">/</span
+        ><a id="method" target="_blank" rel="noopener">Reconstruction method<i data-icon="out"></i></a
+        ><span class="spacer"></span>
+        <a class="plain" id="offline" href="index.html" download="kernel-atlas.html" hidden>
+          <i data-icon="download"></i>Save offline
+        </a>
+        <button class="plain" data-action="svg" aria-label="Export skyline as SVG">
+          <i data-icon="download"></i><span>Export </span>SVG
+        </button>
+        <button class="plain" data-action="download" aria-label="Export release records as CSV">
+          <i data-icon="download"></i><span>Export </span>CSV
+        </button>
+      </footer>
+    </main>
+    <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+    <div id="popup" popover="manual"></div>
+    <div id="tooltip" role="tooltip" hidden></div>
+    <div id="status" role="status" aria-live="polite"></div>
+    <noscript
+      >JavaScript is required to explore the skyline.
+      <a href="https://github.com/0-gio/kernel-atlas/tree/@@REV@@/genealogy"
+        >Open the static catalogue.</a
+      ></noscript
+    >
+    <script type="application/json" id="data">
+      @@DATA@@
+    </script>
+    <script type="text/plain" id="font-licenses">
+      @@LICENSES@@
+    </script>
+    <script>
+      /* APP */
+    </script>
+  </body>
+</html>
